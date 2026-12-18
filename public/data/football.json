@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T21:02:22.922Z",
+  "updatedAt": "2026-12-18T02:02:38.391Z",
   "news": {
     "corumsporhaber": [
       {
@@ -8,18 +8,6 @@
         "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbEg1QWxlLXViaC1kREI5Yk1JT193VmVuSFpHb2M1T1YxWDZPc0dwdU1scDYyMlpaNmlMQ2FNNzRMQjRxdTJ5bU1XQkItWlc0bnhoaF81bmZ6Q2FMOGJxOWozX2VMVE5SSWg0MWpIRTlFQ1dWa0JDYWxLR01JNTRSbTFvc0llSDctOW5DSkQ1MkZ0UzRMMm5JdDN1MFNHNjVmc3hTZnU5YUh5dTF1Vzh0VGRNOVhGd29ra21TVHhpcHE?oc=5",
         "date": "Thu, 17 Dec 2026 20:12:00 GMT",
         "source": "Cumhuriyet",
-        "flag": "🔴⚫",
-        "lang": "tr",
-        "category": "corumsporhaber",
-        "feedImage": null,
-        "image": "https://upload.wikimedia.org/wikipedia/tr/3/37/%C3%87orum_FK.png"
-      },
-      {
-        "title": "Domenico Tedesco'nun Türkiye'ye dönüşüyle ilgili beklenen açıklama geldi",
-        "summary": "Domenico Tedesco'nun Türkiye'ye dönüşüyle ilgili beklenen açıklama geldi Gazete Duvar",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZ1g4X2ltWTZIZ0J6TTZOQzFMYTJ4WTMtendnU2twN05UWUVtX29lNTNhWFZHUUlxb09PZHFadm9CaktrZmhxZnRQLWdCVVF1eld6akg3X1pXQUFLMnkyOHM2MWEzOG9wSEJpZnJDQjQ5Z1NEeVFFeFlVZ2RDVWFNRXVnMzR6TmhrbVljOWEwSzZGQUlONDlMWXFnVDlMbHR0dUJGRHdRQmV4U1hNZmpyUC1ON0ZiUQ?oc=5",
-        "date": "Thu, 17 Dec 2026 20:02:09 GMT",
-        "source": "Gazete Duvar",
         "flag": "🔴⚫",
         "lang": "tr",
         "category": "corumsporhaber",
@@ -40,7 +28,7 @@
       },
       {
         "title": "Burak Yılmaz'ın ardından Çorum FK'da peş peşe ayrılıklar",
-        "summary": "Burak Yılmaz'ın ardından Çorum FK'da peş peşe ayrılıklar Son Dakika Çorum FK’de Burak Yılmaz’ın yerine iki aday Gazete Duvar Çorum FK'nın iki teknik direktör adayı! Fenerbahçe ve Trabzonspor'un eski hocaları Haber 7",
+        "summary": "Burak Yılmaz'ın ardından Çorum FK'da peş peşe ayrılıklar Son Dakika Burak Yılmaz ile yollar ayrılmıştı: Çorum FK'de teknik direktörlüğe 2 aday Cumhuriyet Çorum FK yeni hocasını arıyor Çorum Haber Gazetesi",
         "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPYTZnLXR4YnZuMGttT0swSG12UXB0T2phVkVZQ1ZPMVkycFFhNWVhNlBaSGUwRHB3ZUxqVm9idnpRUVpRYXJmMkVtZFR6U2gwN3ozRmdENU8tWXh2aDNxa2dObTZCM2xVYVpfUU5oWExXNWl0clZEclhYTndKc3dfYnpPYVpyQVJaTENVc3JYaGZfMHRI?oc=5",
         "date": "Thu, 17 Dec 2026 16:34:13 GMT",
         "source": "Son Dakika",
@@ -51,35 +39,11 @@
         "image": "https://upload.wikimedia.org/wikipedia/tr/3/37/%C3%87orum_FK.png"
       },
       {
-        "title": "Çağdaş Atan'dan Çorum FK maçı değerlendirmesi",
-        "summary": "Çağdaş Atan'dan Çorum FK maçı değerlendirmesi Ensonhaber",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSWVWYTZod1cwaldXVnk5bml4VXdFUlh4VFlfR1lDVU1VNmppYXdzc3B6a0FFVDNLbmpkV1dFU1hGc1RBdk1YOTkxa1l3ZS1QVWxFMXcxV2g4SFdBU3F2NG9ackloSzlpVUZSV0hTaS1jOWFKS0FrMUpKbGp4T3h6Q3EwczEzWU0?oc=5",
-        "date": "Thu, 17 Dec 2026 15:44:39 GMT",
-        "source": "Ensonhaber",
-        "flag": "🔴⚫",
-        "lang": "tr",
-        "category": "corumsporhaber",
-        "feedImage": null,
-        "image": "https://upload.wikimedia.org/wikipedia/tr/3/37/%C3%87orum_FK.png"
-      },
-      {
-        "title": "Çorum FK Gençlerbirliği maçı hazırlıklarını sürdürdü",
-        "summary": "Çorum FK Gençlerbirliği maçı hazırlıklarını sürdürdü Karabük Postası",
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWDFUYTFFdHJaR1RsSENhZ2ZqemxMUVozUGtaRUdvTXpuLTR3MXpUMk5UbE9JSVRCc3ZhdGxYYVd6NVBnWUdWZDRvM3BPYlM2U0dRcEZoY01ld0stLUJ6M0JVRjJ5SDY2b3RnV3NFTWhwajBCa1VYblRRN18tVE1vMlNYeDZCUQ?oc=5",
-        "date": "Thu, 17 Dec 2026 14:33:34 GMT",
-        "source": "Karabük Postası",
-        "flag": "🔴⚫",
-        "lang": "tr",
-        "category": "corumsporhaber",
-        "feedImage": null,
-        "image": "https://upload.wikimedia.org/wikipedia/tr/3/37/%C3%87orum_FK.png"
-      },
-      {
-        "title": "Çorum FK yeni hocasını arıyor",
-        "summary": "Çorum FK yeni hocasını arıyor Çorum Haber Gazetesi",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBvd29TMzByakJsOG9yZGFtYnRLZXp3dEMxdXctUVpEa3RZdEF1cThVT28zbEVxYkV5SEJ2Yk1PNUEtSUp1eERfdVpFU1Bzb3pJUkNPRjZOcXF3UFVaaXZSNXdn?oc=5",
-        "date": "Thu, 17 Dec 2026 14:29:00 GMT",
-        "source": "Çorum Haber Gazetesi",
+        "title": "Çorum FK'nın iki teknik direktör adayı! Fenerbahçe ve Trabzonspor'un eski hocaları",
+        "summary": "Çorum FK'nın iki teknik direktör adayı! Fenerbahçe ve Trabzonspor'un eski hocaları Haber 7",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZmJtUHRISHdyNm92SEkzX3A4c0I0dEswMTliQzAxYi1rNFNmV3ROUS1zQVBocWZaa3JJVE5lRURmV0RnamdmNXdmQm5fbFhjUXlyanRRd2NTeXhGUGcwa3ZhTnpfc1ZseXhYbWczU3FtMGhXMlo0a1NUSWV0RFdjUHRqaFpqRUxrWG9XWTEtZ3g1dzYxa3RsZ2NVbU5NWFdiLU02a1BsNC0ta0FUcDhxUXBSNm1GWGtFa0Q2bUFuamZPVGNmR3fSAcwBQVVfeXFMUEd0enJNNkx6LUxYVGZ3SHozR3gyUnoySVpSN0NHVDlhZkNHaG5SZ0xHY1pzUWVtWVZYTDRHa0RrVDlWc1ZmYVRvWkVES0xhb1REaFVGZ1d2TzZLbXAzX01ncncyYUZSZkVOaE5GbjlKTHVpclJpWHduUEVreDlVSnBtWGg4VmdUM0g5Nm1EZUxBcUlrX1lrWmd5bWZNT1docnlWaGlOR25QNEFKLXJFbE5COG9GbjNXZTF4QldGVnpUb3BwWXVOYThvTTQt?oc=5",
+        "date": "Thu, 17 Dec 2026 16:18:00 GMT",
+        "source": "Haber 7",
         "flag": "🔴⚫",
         "lang": "tr",
         "category": "corumsporhaber",
@@ -123,6 +87,18 @@
         "image": "https://upload.wikimedia.org/wikipedia/tr/3/37/%C3%87orum_FK.png"
       },
       {
+        "title": "Çorum FK Gençlerbirliği maçı hazırlıklarını sürdürdü İhlas Haber Ajansı",
+        "summary": "Çorum FK Gençlerbirliği maçı hazırlıklarını sürdürdü İhlas Haber Ajansı İhlas Haber Ajansı",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNEYtRk53TUdCUUNHNUlLZmxDTlpDRDJhSV92RHQ0dXlpVWxiNWRMU3ZCOUlNNXpTMFItOFRXT0NjcGFMQXlrMkFsN0RXdVM0ZzkxclJlcUhEWGJHR2h6MFM3dF9qSno3RTNZS0tKREZzX2hQR0hJS0xQclpBWVJzRUNJSExiS3ZwS0tUVjVXT3ktZ2R0aVdoVHROWGZJRnBtaV9J?oc=5",
+        "date": "Thu, 17 Dec 2026 13:10:45 GMT",
+        "source": "İhlas Haber Ajansı",
+        "flag": "🔴⚫",
+        "lang": "tr",
+        "category": "corumsporhaber",
+        "feedImage": null,
+        "image": "https://upload.wikimedia.org/wikipedia/tr/3/37/%C3%87orum_FK.png"
+      },
+      {
         "title": "Atan, Çorum FK karşısında iç sahada kazanmayı hedeflediklerini belirtti",
         "summary": "Atan, Çorum FK karşısında iç sahada kazanmayı hedeflediklerini belirtti Son Dakika",
         "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPN2Y3bndOMVA5SWM3Sll1aXM1VzY1MVJJYTBVUEVBRWEtMGI2MDJUeHFYM2lvQS1hRlpyc1VWNjB1UnJpS1JmMWZhc0FJWDZyVDdTQm5XVDhiXy1NcHJtcnlDT2tsdVc0LUxvcDBpMmxqMWxYMW5ydmNBVTFKMmNPZGM0cV9WYXdqTTMzSnpFMGkwS183MFE?oc=5",
@@ -135,10 +111,10 @@
         "image": "https://upload.wikimedia.org/wikipedia/tr/3/37/%C3%87orum_FK.png"
       },
       {
-        "title": "Gençlerbirliği'nde Çağdaş Atan, Arca Çorum FK maçı öncesi kazanma hedefini anlattı",
-        "summary": "Gençlerbirliği'nde Çağdaş Atan, Arca Çorum FK maçı öncesi kazanma hedefini anlattı Son Dakika",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMFVrZFJfSVk3cjZrMVpCb3E0dmh6eFF1UW9DVHV4LVAyN3c3Um5DOVVuRHN0bGJld1pONGQ1RWplRi10Ry1xTVNDQ2NGbWRIUkY1WUVoeEo2Y0JJWkxHMlhLaGY3VnBURkppNmFtd0JwWmh6S1c3eHQ1bnZSZGlpMlRIbjNlclpTVXJCdG5FelZDbmN1VUVvYzZZWlXSAZsBQVVfeXFMTWZSQWtnSElDLTE3cnRLUkdaYzNya2x6ZjhKNWlyQmhtVWwwVGVWX0RRLWdPbjFPV2JnNnp5UmwyMnlDQUZWZmg0MkQ5X21BUUlSQ1ZQaW1keGhJTU1WQjlYQlN4V2VWaDFLQkpuSzNMdG9wQ0NvMWRmYlNBOEhZa2cyZkxieTlNSFlJajB6a1p1MHZaVHQ5V1JiTDQ?oc=5",
-        "date": "Thu, 17 Dec 2026 12:22:53 GMT",
+        "title": "Günün spor haberi! Tedesco Süper Lig'e geri dönüyor",
+        "summary": "Günün spor haberi! Tedesco Süper Lig'e geri dönüyor Son Dakika",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORG9RRTBBUXdaUXBKVjBGSWhpa3BGdjhXaFYtbG5BRFA2dVEyYkx2aS1BLTBSbDMwRUZ3YTUwOVBHbWhHcnM0VzZLc2xaUVU3bko3QndkOGhaclhXbFBpUWZWajRKdHpzUDBuclE4YmFNLTNqWS12RDJ3ZWJEdXFzOFhaNHhPTDY5RGRXWGtuLXZVZUE2N29veFItb1rSAZsBQVVfeXFMT2JvNlFlUDA5MkZIYjdIeFlpQ3R6ekl1WlVfcTRwTkpXWWxfTUFvOFpCTlQyQVM1VmttaFd4cmViZDZoRW5SclhiMkZMTVM4MExFWC1wcWxzNmtrNjVwUXVVejJkRlMyQ251d1hpaHUwN1l2a3U1cmVYTlR3N3RJWmxaMi1RVk8ycXhES3kwZGVvLVR2d0t0bDMwd0U?oc=5",
+        "date": "Thu, 17 Dec 2026 11:39:27 GMT",
         "source": "Son Dakika",
         "flag": "🔴⚫",
         "lang": "tr",
@@ -152,18 +128,6 @@
         "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQzdVb014WWNSOFRpZWF5NGplVnBvREU2R1ZRN0JjVzhXLWRPOUtQZTJLQUIydnJfUjlYR3lYdVpxT3JRWWcySDdhU25CRDVodEQtSUNQY3Z2OWJDeHNQS3k2VjBRODJtb0JRNHBRTUlWTHgwRnU3WklyWmM4VmIySHR4S19OaXpqdE9IWEkzcGhzSVBHTGUzOUtKVdIBmgFBVV95cUxQMW1CaFFrNGtyd1pLNEtaTkRBWXY4TU5hcW1vMXFJTzF5bFZRZEd4QVJHZi1DUUl1UHFtU1F3d3JTeXVMSGhwelIyUU1PREFrUkZDVzdKQzNiVkI1RmxiTVY1VzdDZ3I5Y1k5WkZTRjEzbVJEZnRQeUF3amh1YXk5NzZka3JLeDVTSjNPZVB4WFUtZ256VFRpMmd3?oc=5",
         "date": "Thu, 17 Dec 2026 11:31:40 GMT",
         "source": "Son Dakika",
-        "flag": "🔴⚫",
-        "lang": "tr",
-        "category": "corumsporhaber",
-        "feedImage": null,
-        "image": "https://upload.wikimedia.org/wikipedia/tr/3/37/%C3%87orum_FK.png"
-      },
-      {
-        "title": "Burak Yılmaz ile yollar ayrılmıştı: Çorum FK'de teknik direktörlüğe 2 aday",
-        "summary": "Burak Yılmaz ile yollar ayrılmıştı: Çorum FK'de teknik direktörlüğe 2 aday Cumhuriyet",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTmlhdFI3R0Q5ai1nS1I3emcwc2xwek9HY2gzVzh0aEhEdlBFYWNJQWkwTkQ1SGpaSnY5ajdaRVh4WUpfZml1M212QlZkbElLSXpKaHpvVWJMZ0N3RkpObTFKZWJvbHV5Nk5OWDZZdkdRc3ctTjBrSkdfQ2V0ZWtkMGxVOGlKV19IY3VmeUtSM1FxcjE3YTlHUVZCOVlZbEVhQWU4eEdjYzlPQVFNVkRkOU1JOXU4cEU?oc=5",
-        "date": "Thu, 17 Dec 2026 08:02:00 GMT",
-        "source": "Cumhuriyet",
         "flag": "🔴⚫",
         "lang": "tr",
         "category": "corumsporhaber",
@@ -208,10 +172,22 @@
       },
       {
         "title": "Çorum FK, Gençlerbirliği maçı hazırlıklarına devam etti - Süper Lig",
-        "summary": "Çorum FK, Gençlerbirliği maçı hazırlıklarına devam etti - Süper Lig Mynet Çorum FK Gençlerbirliği hazırlıklarına hocasız devam etti Çorum Hakimiyet Çorum FK Gençlerbirliği maçı hazırlıklarını sürdürdü İhlas Haber Ajansı İhlas Haber Ajansı",
+        "summary": "Çorum FK, Gençlerbirliği maçı hazırlıklarına devam etti - Süper Lig Mynet Gençlerbirliği'nde Çağdaş Atan, Arca Çorum FK maçı öncesi kazanma hedefini anlattı Son Dakika Son Dakika Spor Haberi | Çağdaş Atan: Çorum FK maçını kazanmak istiyoruz CNN Türk",
         "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbHhyNjlhcXd3S2h3ZEo5ZXVVZjRkVGdtNXFaTlU5MXNMU2FxbHVDTURLdmJOWWRiUDlHU0dxTzA2Q2p3dVVaMUw2LTNnYnBrOFBYSkxRQlhIYlpkUHhzQXBxZG1kcEdRci1RWUplZU5KbDZyRkhIamE1TkFld2YxMzllaTlzOU1Vc3ZGdC1GcDQ4R3Mw0gGXAUFVX3lxTE1xRnYxbGpYb0w1TG9HUjViTTg5S2hKNkpuUmVLaGVuM1kxeVY1ZzR0VXJ4dl85aEMtMXFCZkd1Q2lRVTNqU1VaaXQ4MTdoUHhXTWFueE42NUgyUWdicnJfYmtoLWNPYjZyVVNrZzBqUU43Vy11TlRUS3dqNXZXVU5wZno0LVF1UnhIQWVReU9GTDRiN1kySmc?oc=5",
         "date": "Wed, 16 Dec 2026 17:56:30 GMT",
         "source": "Mynet",
+        "flag": "🔴⚫",
+        "lang": "tr",
+        "category": "corumsporhaber",
+        "feedImage": null,
+        "image": "https://upload.wikimedia.org/wikipedia/tr/3/37/%C3%87orum_FK.png"
+      },
+      {
+        "title": "Çorum FK'da deprem! Giden gidene",
+        "summary": "Çorum FK'da deprem! Giden gidene Çorum Haber Gazetesi",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBrVW5xcmlmcE81STBNNy1VbnEtN1ZFNW82bVYtNm5EZkdwbDBRX1YzY1d3ZDdzZkoyYVRnY19FanJkVGpTVXhtam5HMWp5SEs2M1k4SHV2RFNuM3VHX3o2SW1yWQ?oc=5",
+        "date": "Wed, 16 Dec 2026 12:26:00 GMT",
+        "source": "Çorum Haber Gazetesi",
         "flag": "🔴⚫",
         "lang": "tr",
         "category": "corumsporhaber",
@@ -291,18 +267,6 @@
         "image": "https://upload.wikimedia.org/wikipedia/tr/3/37/%C3%87orum_FK.png"
       },
       {
-        "title": "Çorum FK'de Tam ve Soley dönemi sona erdi",
-        "summary": "Çorum FK'de Tam ve Soley dönemi sona erdi TRTSpor",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQT24yeVV4d0pieXhwSzFNNGdYaHZ4Q0RIcTRuMmtyOGFBcDlUZEtvU1VKeDRZTnhGUWo1T2toSWt3cXR3M2J3V2lkOGtVblVuMXhkN25VclJzQjNJLW1CRzBWUklad05EZFdGTldieFlGM3BfVmJuLWdUZG5IME1RZF84aV9MMlpXUWEybkZNSjNUbU0?oc=5",
-        "date": "Wed, 16 Dec 2026 04:53:00 GMT",
-        "source": "TRTSpor",
-        "flag": "🔴⚫",
-        "lang": "tr",
-        "category": "corumsporhaber",
-        "feedImage": null,
-        "image": "https://upload.wikimedia.org/wikipedia/tr/3/37/%C3%87orum_FK.png"
-      },
-      {
         "title": "Çorum FK'da ayrılık rüzgarı esiyor",
         "summary": "Çorum FK'da ayrılık rüzgarı esiyor TRTSpor",
         "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOR21tUllHV0syZS1LM282Z0EwVzNQd0UxM2RvTlAzeG9qWXJsTDdhalEwVWl3bjZWd3plM3F1UVVEYkpMSVQzbzJMb1o5alhOQW1mYUdkUUx4WElIeFRKaERSUzdQcGRWbVRPWllNYlRKZklELWExR1RXczgyQ043X2NaXzNrdThaeVE?oc=5",
@@ -361,6 +325,42 @@
         "category": "corumsporhaber",
         "feedImage": null,
         "image": "https://upload.wikimedia.org/wikipedia/tr/3/37/%C3%87orum_FK.png"
+      },
+      {
+        "title": "Valilik açıkladı: Çorum FK-Amedspor maçında 'bayrak' iddialarıyla ilgili inceleme",
+        "summary": "Valilik açıkladı: Çorum FK-Amedspor maçında 'bayrak' iddialarıyla ilgili inceleme Sözcü Gazetesi",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONDVFYjFSTGNtODBWM0tfWjQyV2tVQU1Sc1RjdnBmS0FDUy1FMGluY0FjbXBsck9ZT21fOFlaR0lUdHVZLURSSnM0c0ctTTdSZWpnTGFoQmt5VmdrQ25NME03eHNtYVhSQWNULWhBZkxvaXFmVEl0ejBUdWF3dHlfVVlETk9IQi16VjQ3U0hmQzJDSnYx?oc=5",
+        "date": "Sat, 12 Dec 2026 12:37:00 GMT",
+        "source": "Sözcü Gazetesi",
+        "flag": "🔴⚫",
+        "lang": "tr",
+        "category": "corumsporhaber",
+        "feedImage": null,
+        "image": "https://upload.wikimedia.org/wikipedia/tr/3/37/%C3%87orum_FK.png"
+      },
+      {
+        "title": "ÖZET | Arca Çorum FK 0 4 Amedspor",
+        "summary": "ÖZET | Arca Çorum FK 0 4 Amedspor beinsports.com.tr",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5rU2FSSzNPRTg0T1VUYS00bnc5bGtfTFFhNjdJVWd2WVpTOHhibndXZXM4eTR4c3JBVHhQSnd6eHZXdmVYdF9wMzBPRWtTUl9oSXRERFI0M3ozWUw1U00wQjZFelDSAWxBVV95cUxQdUQ5djM3VGhGMl9XRUdJVUJGenREZjdZSHhXcnVrRUwyMHhrMUNxU3BUQmwyVHNKdW5BTEdMc3lSV1ViSXJMMFlrcTZMeThtVmJGNEZDenZnSzRVeFZZT1NtRkY1NjlLM1Npdno?oc=5",
+        "date": "Fri, 11 Dec 2026 19:49:18 GMT",
+        "source": "beinsports.com.tr",
+        "flag": "🔴⚫",
+        "lang": "tr",
+        "category": "corumsporhaber",
+        "feedImage": null,
+        "image": "https://upload.wikimedia.org/wikipedia/tr/3/37/%C3%87orum_FK.png"
+      },
+      {
+        "title": "Çorum FK: 0 - Amed SK: 4 | MAÇ SONUCU, ÖZETİ ve GOLLERİ",
+        "summary": "Çorum FK: 0 - Amed SK: 4 | MAÇ SONUCU, ÖZETİ ve GOLLERİ Habertürk",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMlVaRjdaOWNfUXZHVDNjUWwwcW5raktncS1STi1qODdId2xwUkpOLUFab3hEcDZQUG52UnMzZGk5QW9BQ0hvR0ZDMFZYR3YzZTRzcGZCZEJ5ZnRDMks2QnY3ZEhwdXFwbEZaS0pCQk54UUZIZVZKZVZXZnV2a3ZJMkpkUFdqWWdsYWptYS1QNnI?oc=5",
+        "date": "Fri, 11 Dec 2026 18:56:28 GMT",
+        "source": "Habertürk",
+        "flag": "🔴⚫",
+        "lang": "tr",
+        "category": "corumsporhaber",
+        "feedImage": null,
+        "image": "https://upload.wikimedia.org/wikipedia/tr/3/37/%C3%87orum_FK.png"
       }
     ],
     "milli": [],
@@ -379,32 +379,6 @@
         "image": "https://iasbh.tmgrup.com.tr/6d2970/1200/675/0/0/1036/583?u=https://isbh.tmgrup.com.tr/sbh/2026/12/17/fenerbahce-kasimpasa-maci-hazirliklarini-tamamladi-1797534797682.jpg"
       },
       {
-        "title": "TFF 1'inci Lig’in erteleme maçında kazanan yok",
-        "summary": "TFF 1'inci Lig’in 17’inci haftasının erteleme maçında Mardin 1969 Spor, evinde konuk ettiği SMS Grup Sarıyer ile 1-1 berabere kaldı.Devamı için tıklayınız",
-        "link": "https://www.sabah.com.tr/spor/futbol/2026/12/17/tff-1inci-ligin-erteleme-macinda-kazanan-yok",
-        "date": "Thu, 17 Dec 2026 19:54:09 +0300",
-        "source": "Sabah Spor",
-        "flag": "🇹🇷",
-        "lang": "tr",
-        "cat": "tr",
-        "feedImage": "https://iasbh.tmgrup.com.tr/3d1eb8/1200/675/0/49/2048/1201?u=https://isbh.tmgrup.com.tr/sbh/2026/12/17/tff-1inci-ligin-erteleme-macinda-kazanan-yok-1797526424726.jpg",
-        "category": "superlig",
-        "image": "https://iasbh.tmgrup.com.tr/3d1eb8/1200/675/0/49/2048/1201?u=https://isbh.tmgrup.com.tr/sbh/2026/12/17/tff-1inci-ligin-erteleme-macinda-kazanan-yok-1797526424726.jpg"
-      },
-      {
-        "title": "Profesyonel lig maçlarında Abdullah Kiğılı için saygı duruşunda bulunulacak",
-        "summary": "Türkiye Futbol Federasyonu (TFF), 18-21 Aralık tarihleri arasında oynanacak tüm profesyonel lig maçlarında, Abdullah Kiğılı için saygı duruşunda bulunulacağını duyurdu.Devamı için tıklayınız",
-        "link": "https://www.sabah.com.tr/spor/futbol/2026/12/17/profesyonel-lig-maclarinda-abdullah-kigili-icin-saygi-durusunda-bulunulacak",
-        "date": "Thu, 17 Dec 2026 18:07:18 +0300",
-        "source": "Sabah Spor",
-        "flag": "🇹🇷",
-        "lang": "tr",
-        "cat": "tr",
-        "feedImage": "https://iasbh.tmgrup.com.tr/bcdcd8/1200/675/0/213/2048/1365?u=https://isbh.tmgrup.com.tr/sbh/2026/12/17/profesyonel-lig-maclarinda-abdullah-kigili-icin-saygi-durusunda-bulunulacak-1797520027880.jpg",
-        "category": "superlig",
-        "image": "https://iasbh.tmgrup.com.tr/bcdcd8/1200/675/0/213/2048/1365?u=https://isbh.tmgrup.com.tr/sbh/2026/12/17/profesyonel-lig-maclarinda-abdullah-kigili-icin-saygi-durusunda-bulunulacak-1797520027880.jpg"
-      },
-      {
         "title": "İrfan Can Eğribayat'tan stat zeminlerine eleştiri",
         "summary": "Gençlerbirliği'nin kalecisi İrfan Can Eğribayat, Süper Lig'de 2-1 yenildikleri Kocaelispor maçında yediği golden sonra zeminle ilgili tepkisini hatırlatarak \"Bu kadar kaliteli oyuncuların geldiği ve paraların harcandığı ligimizde zeminlerin bu durumu hoş değil.\" dedi.",
         "link": "https://www.hurriyet.com.tr/sporarena/irfan-can-egribayattan-stat-zeminlerine-elestiri-43417751",
@@ -416,19 +390,6 @@
         "feedImage": "https://image.hurimg.com/i/hurriyet/90/620x350/6b23e4c85b4c3821c6cea60d.jpg",
         "category": "superlig",
         "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b23e4c85b4c3821c6cea60d.jpg"
-      },
-      {
-        "title": "Galatasaray, Alanyaspor maçının hazırlıklarını sürdürdü",
-        "summary": "Galatasaray, Süper Lig’in 16’ncı haftasında cumartesi günü saat 19.00’da sahasında Corendon Alanyaspor ile oynayacağı maçın hazırlıklarını bugün yaptığı antrenmanla devam etti.Devamı için tıklayınız",
-        "link": "https://www.sabah.com.tr/spor/futbol/2026/12/17/galatasaray-alanyaspor-macinin-hazirliklarini-surdurdu",
-        "date": "Thu, 17 Dec 2026 15:18:59 +0300",
-        "source": "Sabah Spor",
-        "flag": "🇹🇷",
-        "lang": "tr",
-        "cat": "tr",
-        "feedImage": "https://iasbh.tmgrup.com.tr/6141e1/1200/675/0/204/960/744?u=https://isbh.tmgrup.com.tr/sbh/2026/12/17/galatasaray-alanyaspor-macinin-hazirliklarini-surdurdu-1797509903755.jpg",
-        "category": "superlig",
-        "image": "https://iasbh.tmgrup.com.tr/6141e1/1200/675/0/204/960/744?u=https://isbh.tmgrup.com.tr/sbh/2026/12/17/galatasaray-alanyaspor-macinin-hazirliklarini-surdurdu-1797509903755.jpg"
       },
       {
         "title": "Onvo Antalyaspor-Trabzonspor maçının ardından flaş değerlendirme",
@@ -459,6 +420,45 @@
     ],
     "transfer": [
       {
+        "title": "RB Leipzig rule out January transfer for Arsenal-linked Nusa",
+        "summary": "Arsenal have been dealt a blow ahead of any potential pursuit of Antonio Nusa in January after RB Leipzig made it clear they want to keep the winger for the rest of the season",
+        "link": "https://www.espn.com/soccer/story/_/id/50813013/rb-leipzig-arsenal-antonio-nusa-transfer",
+        "date": "Thu, 17 Dec 2026 20:16:52 EST",
+        "source": "ESPN FC",
+        "flag": "⚽",
+        "lang": "en",
+        "cat": "en",
+        "feedImage": null,
+        "category": "transfer",
+        "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1217%2Fr1761390_1296x729_16%2D9.jpg"
+      },
+      {
+        "title": "Papers: Man Utd consider ex-Inter chief Ausilio for sporting director role",
+        "summary": "The top stories and transfer rumours from Friday's newspapers...",
+        "link": "https://www.skysports.com/football/news/12040/13625170/man-utd-transfer-news-former-inter-milan-chief-piero-ausilio-among-names-considered-for-sporting-director-role-paper-talk",
+        "date": "Thu, 17 Dec 2026 23:52:00 GMT",
+        "source": "Sky Sports",
+        "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+        "lang": "en",
+        "cat": "en",
+        "feedImage": null,
+        "category": "transfer",
+        "image": "https://e0.365dm.com/26/08/1600x900/skysports-paper-talk-football_7317647.jpg?20260809160824&amp;outputformat&#x3D;webp"
+      },
+      {
+        "title": "ESPN ScoutCenter: Who could Bayern sign to replace the injured Kane?",
+        "summary": "Bayern Munich have struggled without star striker Harry Kane up front, but who could come in to replace him in the short- and long-term?",
+        "link": "https://www.espn.com/soccer/story/_/id/50796781/scoutcenter-bayern-striker-transfer-options-harry-kane",
+        "date": "Thu, 17 Dec 2026 18:01:00 EST",
+        "source": "ESPN FC",
+        "flag": "⚽",
+        "lang": "en",
+        "cat": "en",
+        "feedImage": null,
+        "category": "transfer",
+        "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1216%2Fr1760654_1296x729_16%2D9.jpg"
+      },
+      {
         "title": "Meet Will Lankshear: Hyped as 'the next Kane,' and with more goals than Haaland",
         "summary": "Middlesbrough striker Will Lankshear is the name on everyone's lips ahead of the January transfer window. But could he step up to the Premier League?",
         "link": "https://www.espn.com/soccer/story/_/id/50788188/transfers-spurs-middlesbrough-lankshear-kane-haaland",
@@ -473,7 +473,7 @@
       },
       {
         "title": "Transfer rumors, news: Man United eye Dortmund defender Schlotterbeck",
-        "summary": "Borussia Dortmund center back Nico Schlotterbeck is on the radar of Manchester United. Transfer Talk has the latest.",
+        "summary": "Manchester United are exploring a loan deal for center back Mohamed Simakan. Transfer Talk has the latest.",
         "link": "https://www.espn.com/soccer/story/_/id/50807551/transfer-rumors-news-man-united-schlotterbeck-dortmund",
         "date": "Thu, 17 Dec 2026 11:32:29 EST",
         "source": "ESPN FC",
@@ -482,7 +482,7 @@
         "cat": "en",
         "feedImage": null,
         "category": "transfer",
-        "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0613%2Fr1672541_1296x729_16%2D9.jpg"
+        "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1217%2Fr1761335_1296x729_16%2D9.jpg"
       },
       {
         "title": "Galatasaray ve Beşiktaş transfer yarışında! Sevilla kararını verdi",
@@ -511,19 +511,6 @@
         "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b23efd3640bbb504c80d3c1.jpg"
       },
       {
-        "title": "ESPN ScoutCenter: Who could Bayern sign to replace the injured Kane?",
-        "summary": "Bayern Munich have struggled without star striker Harry Kane up front, but who could come in to replace him in the short- and long-term?",
-        "link": "https://www.espn.com/soccer/story/_/id/50796781/scoutcenter-bayern-striker-transfer-options-harry-kane",
-        "date": "Thu, 17 Dec 2026 08:04:34 EST",
-        "source": "ESPN FC",
-        "flag": "⚽",
-        "lang": "en",
-        "cat": "en",
-        "feedImage": null,
-        "category": "transfer",
-        "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1216%2Fr1760654_1296x729_16%2D9.jpg"
-      },
-      {
         "title": "Fenerbahçe'ye 36 milyonluk golcü! İtalya'da duyurdular",
         "summary": "Fenerbahçe, ara transfer sezonunda golcü transferi yapmak istiyor. Bu bağlamda sarı lacivertliler, İtalya'dan sürpriz bir isme yöneldi.",
         "link": "https://www.hurriyet.com.tr/sporarena/fenerbahceye-36-milyonluk-golcu-italyada-duyurdular-43417608",
@@ -550,58 +537,6 @@
         "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b23d4b45b4c3821c6cea574.jpg"
       },
       {
-        "title": "Fenerbahçe'nin gözden çıkardığı Lukaku'ya bir talip daha! Ayrılığa yeşil ışık yaktı, görüşmeler başladı",
-        "summary": "Fenerbahçe'de sezon başında transfer edilen ancak performansıyla hayal kırıklığı yaratan ve ara transfer döneminde takımdan ayrılmasına kesin gözüyle bakılan Romelu Lukaku'yu Olimpik Lyon talip oldu. Fransız devi, Belçikalı golcü ile görüşmelere başladı. İşte detaylar...",
-        "link": "https://www.hurriyet.com.tr/sporarena/fenerbahcenin-gozden-cikardigi-lukakuya-bir-talip-daha-gorusmeler-basladi-43417447",
-        "date": "Thu, 17 Dec 2026 11:05:00 Z",
-        "source": "Hürriyet",
-        "flag": "🇹🇷",
-        "lang": "tr",
-        "cat": "tr",
-        "feedImage": "https://image.hurimg.com/i/hurriyet/90/620x350/6b23c172640bbb504c80d20a.jpg",
-        "category": "transfer",
-        "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b23c172640bbb504c80d20a.jpg"
-      },
-      {
-        "title": "Pep Guardiola’dan Filistin’e anlamlı destek!",
-        "summary": "Daha önce de Filistin halkına desteklerde bulunan ve dünyaya mesaj veren ünlü teknik direktör Pep Guardiola, bir anlamlı harekete daha imza attı.Devamı için tıklayınız",
-        "link": "https://www.sabah.com.tr/spor/futbol/2026/12/17/pep-guardioladan-filistine-anlamli-destek",
-        "date": "Thu, 17 Dec 2026 13:05:52 +0300",
-        "source": "Sabah Spor",
-        "flag": "🇹🇷",
-        "lang": "tr",
-        "cat": "tr",
-        "feedImage": "https://iasbh.tmgrup.com.tr/9a8d24/1200/675/0/311/1366/1081?u=https://isbh.tmgrup.com.tr/sbh/2026/12/17/pep-guardioladan-filistine-anlamli-destek-1797501888798.jpg",
-        "category": "transfer",
-        "image": "https://iasbh.tmgrup.com.tr/9a8d24/1200/675/0/311/1366/1081?u=https://isbh.tmgrup.com.tr/sbh/2026/12/17/pep-guardioladan-filistine-anlamli-destek-1797501888798.jpg"
-      },
-      {
-        "title": "Kerem Aktürkoğlu'na teklif geliyor! Bonservis belli oldu",
-        "summary": "Fenerbahçe'nin milli futbolcusu Kerem Aktürkoğlu için Suudi kulübü devreye girmeye hazırlanıyor.",
-        "link": "https://www.hurriyet.com.tr/sporarena/kerem-akturkogluna-teklif-geliyor-bonservis-belli-oldu-43417340",
-        "date": "Thu, 17 Dec 2026 09:56:00 Z",
-        "source": "Hürriyet",
-        "flag": "🇹🇷",
-        "lang": "tr",
-        "cat": "tr",
-        "feedImage": "https://image.hurimg.com/i/hurriyet/90/620x350/6b23b1b1640bbb504c80d159.jpg",
-        "category": "transfer",
-        "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b23b1b1640bbb504c80d159.jpg"
-      },
-      {
-        "title": "Can Palmer salvage his season with Chelsea?",
-        "summary": "Can Chelsea's Cole Palmer salvage his disappointing season after showing signs of a return to form, asks chief football writer Phil McNulty?",
-        "link": "https://www.bbc.co.uk/sport/football/articles/cm702pze6r5no?at_medium=RSS&at_campaign=rss",
-        "date": "Thu, 17 Dec 2026 07:13:29 GMT",
-        "source": "BBC Sport",
-        "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-        "lang": "en",
-        "cat": "en",
-        "feedImage": null,
-        "category": "transfer",
-        "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/3afe/live/84b50c00-f891-11f1-8c6e-a14b8e065084.jpg"
-      },
-      {
         "title": "The 100 best female footballers 2026: what we learned from the data",
         "summary": "Bayern’s success is recognised as Arsenal representation plummets in the year’s ranking The 100 best female footballers in the world 2026 Sixty of the 100 best female footballers in the world from 2025 retained their place among the elite in 2026. Another 16 of the current crop appeared in 2024 or earlier, with a further 20 having picked up votes in the past without cracking the top 100. The list is not wildly different from previous years, even with 24 debutants. Yet below the surface there are clubs, leagues and countries that have seen their share of the pie grow or shrink significantly since 2025. Continue reading...",
         "link": "https://www.theguardian.com/football/2026/dec/11/the-100-best-female-footballers-2026-what-we-learned-from-the-data",
@@ -613,37 +548,76 @@
         "feedImage": "https://i.guim.co.uk/img/media/8fd543eac241188a8dd288546115f01841d4dd9d/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=1e056bd7da3b7562d8cb6411270b43d5",
         "category": "transfer",
         "image": "https://i.guim.co.uk/img/media/8fd543eac241188a8dd288546115f01841d4dd9d/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=1e056bd7da3b7562d8cb6411270b43d5"
+      },
+      {
+        "title": "Barış Alper Yılmaz'ın babasından flaş transfer açıklaması!",
+        "summary": "Galatasaray'ın başarılı futbolcusu Barış Alper Yılmaz'ın geleceği büyük merak konusu haline gelirken yıldız ismin babasından dikkat çeken bir transfer açıklaması geldi. İşte o sözler...Devamı için tıklayınız",
+        "link": "https://www.fotomac.com.tr/galatasaray/2025/05/31/baris-alper-yilmazin-babasindan-flas-transfer-aciklamasi",
+        "date": "Sat, 31 May 2025 11:06:21 +0300",
+        "source": "Fotomaç",
+        "flag": "🇹🇷",
+        "lang": "tr",
+        "cat": "tr",
+        "feedImage": "https://iaftm.tmgrup.com.tr/91a580/1200/675/0/0/1320/742?u=https://iftm.tmgrup.com.tr/2025/05/31/baris-alper-yilmazin-babasindan-flas-transfer-aciklamasi-1748678696062.jpg",
+        "category": "transfer",
+        "image": "https://iaftm.tmgrup.com.tr/91a580/1200/675/0/0/1320/742?u=https://iftm.tmgrup.com.tr/2025/05/31/baris-alper-yilmazin-babasindan-flas-transfer-aciklamasi-1748678696062.jpg"
+      },
+      {
+        "title": "TRANSFER HABERİ | Avrupa'da Uğurcan Çakır düellosu! Trabzonspor'un kapısını çaldılar",
+        "summary": "Trabzonspor'da özellikle bu sezon gösterdiği performans ile beğeni toplayan Uğurcan Çakır, Avrupa takımlarının radarına girdi. Fransız basını, bordo mavili ekibin kapısının yetenekli eldiven için çalındığını...Devamı için tıklayınız",
+        "link": "https://www.fotomac.com.tr/trabzonspor/2025/05/31/transfer-haberi-avrupada-ugurcan-cakir-duellosu-trabzonsporun-kapisini-caldilar",
+        "date": "Sat, 31 May 2025 10:11:50 +0300",
+        "source": "Fotomaç",
+        "flag": "🇹🇷",
+        "lang": "tr",
+        "cat": "tr",
+        "feedImage": "https://iaftm.tmgrup.com.tr/3b2cc9/1200/675/0/18/1500/861?u=https://iftm.tmgrup.com.tr/2025/05/31/transfer-haberi-avrupada-ugurcan-cakir-duellosu-trabzonsporun-kapisini-caldilar-1748675078934.jpeg",
+        "category": "transfer",
+        "image": "https://iaftm.tmgrup.com.tr/3b2cc9/1200/675/0/18/1500/861?u=https://iftm.tmgrup.com.tr/2025/05/31/transfer-haberi-avrupada-ugurcan-cakir-duellosu-trabzonsporun-kapisini-caldilar-1748675078934.jpeg"
       }
     ],
     "worldcup": [
       {
-        "title": "Belgium consider legal action over Balogun's World Cup ban reprieve",
-        "summary": "FIFA said it was \"surprised\" by the Belgium FA's statement that it was considering legal action as it continues to push for answers over the Folarin Balogun case.",
-        "link": "https://www.espn.com/soccer/story/_/id/50808810/belgium-fifa-folarin-balogun-ban",
-        "date": "Thu, 17 Dec 2026 12:33:02 EST",
+        "title": "FIFA confirms Netflix U.S. broadcast rights for 2030, '34 World Cups",
+        "summary": "FIFA officially announced Thursday that Netflix won the U.S. rights to stream the 2030 and 2034 men's World Cups.",
+        "link": "https://www.espn.com/soccer/story/_/id/50813725/fifa-netflix-us-broadcast-2030-2034-world-cups",
+        "date": "Thu, 17 Dec 2026 20:16:52 EST",
         "source": "ESPN FC",
         "flag": "⚽",
         "lang": "en",
         "cat": "en",
         "feedImage": null,
         "category": "worldcup",
-        "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0718%2Fr1691026_1296x729_16%2D9.jpg"
+        "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0827%2Fr1707823_1296x729_16%2D9.jpg"
       },
       {
-        "title": "Belgian FA considers legal action against Fifa over Balogun",
-        "summary": "The Belgian FA says it will \"seek external legal expertise\" after failing to receive answers over the suspended ban for US striker Folarin Balogun at the World Cup.",
-        "link": "https://www.bbc.co.uk/sport/football/articles/crlyee33l4x1o?at_medium=RSS&at_campaign=rss",
-        "date": "Thu, 17 Dec 2026 11:05:43 GMT",
+        "title": "Netflix wins US rights for 2030 & 2034 World Cups",
+        "summary": "Netflix wins the rights to show the 2030 and 2034 men's World Cups in the United States.",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cmy9771elvwjo?at_medium=RSS&at_campaign=rss",
+        "date": "Thu, 17 Dec 2026 23:09:32 GMT",
         "source": "BBC Sport",
         "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
         "lang": "en",
         "cat": "en",
         "feedImage": null,
         "category": "worldcup",
-        "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/0bf1/live/3ab6d9e0-7898-11f1-9510-1546718f668b.jpg"
+        "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/6985/live/ca0f5de0-fa6d-11f1-b251-97881f74b4c7.jpg"
       }
     ],
     "magazine": [
+      {
+        "title": "Liverpool draw Palace, Man City to face Everton in Carabao Cup semis",
+        "summary": "Record 10-time winners Liverpool will take on Crystal Palace in the semifinals of the Carabao Cup, while holders Man City will face Everton.",
+        "link": "https://www.espn.com/soccer/story/_/id/50812205/carabao-cup-semifinal-draw-2026-2027-liverpool-man-city-everton",
+        "date": "Thu, 17 Dec 2026 20:16:52 EST",
+        "source": "ESPN FC",
+        "flag": "⚽",
+        "lang": "en",
+        "cat": "en",
+        "feedImage": null,
+        "category": "magazine",
+        "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0810%2Fr1700000_1296x729_16%2D9.jpg"
+      },
       {
         "title": "‘Football was the one that I was willing to take all the risks for’: Brad Friedel on his long path to Shrewsbury",
         "summary": "Former USA goalkeeper on a rich and varied career, internal politics at Spurs and his new sporting director role And you’ve confirmed you’re happy to stay here for 30 years, right? The one-liner is intended as a comedic callback to earlier in an engaging conversation with Shrewsbury’s recently appointed sporting director, Brad Friedel. However, his response offers insight into his commitment to the League Two club. “Yeah, why not?” he says deadpan, albeit with glistening eyes. “Perfect. I have a British passport. I can stay.” Friedel is six weeks into the gig, having arrived as part of Biscayne ST LLC’s acquisition of an 87.4% shareholding from the 85-year-old Roland Wycherley. “Hopefully, we are lucky enough to be here 30 years and things are successful,” Friedel had said 20 minutes earlier in reference to Wycherley’s 30 years as owner and chair. “It would be wonderful to have that long a tenure.” Continue reading...",
@@ -660,140 +634,49 @@
     ],
     "general": [
       {
-        "title": "Fenerbahçe'den Kerem Aktürkoğlu iddialarına yanıt!",
-        "summary": "Fenerbahçe, Matteo Guendouzi ile Kerem Aktürkoğlu arasında olay yaşandığı yönündeki iddialara yanıt verdi.",
-        "link": "https://www.hurriyet.com.tr/sporarena/fenerbahceden-kerem-akturkoglu-iddialarina-yanit-43418074",
-        "date": "Thu, 17 Dec 2026 20:24:54 Z",
-        "source": "Hürriyet",
-        "flag": "🇹🇷",
-        "lang": "tr",
-        "cat": "tr",
-        "feedImage": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2444f8052c311acfb5ea8a.jpg",
-        "category": "general",
-        "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2444f8052c311acfb5ea8a.jpg"
-      },
-      {
-        "title": "Eczacıbaşı 2027 CEV Şampiyonlar Ligi'nde 3'te 3 yaptı",
-        "summary": "Eczacıbaşı Peron İstanbul, 2027 CEV Kadınlar Şampiyonlar Ligi D Grubu üçüncü maçında sahasında İtalya temsilcisi Savino Del Bene Scandicci’yi 3-1 mağlup ederek 3'te 3 yaptı.Devamı için tıklayınız",
-        "link": "https://www.sabah.com.tr/spor/tum-sporlar/2026/12/17/eczacibasi-2027-cev-sampiyonlar-liginde-3te-3-yapti",
-        "date": "Thu, 17 Dec 2026 23:07:08 +0300",
-        "source": "Sabah Spor",
-        "flag": "🇹🇷",
-        "lang": "tr",
-        "cat": "tr",
-        "feedImage": "https://iasbh.tmgrup.com.tr/cb2ebe/1200/675/0/213/2048/1365?u=https://isbh.tmgrup.com.tr/sbh/2026/12/17/eczacibasi-2027-cev-sampiyonlar-liginde-3te-3-yapti-1797537981401.jpg",
-        "category": "general",
-        "image": "https://iasbh.tmgrup.com.tr/cb2ebe/1200/675/0/213/2048/1365?u=https://isbh.tmgrup.com.tr/sbh/2026/12/17/eczacibasi-2027-cev-sampiyonlar-liginde-3te-3-yapti-1797537981401.jpg"
-      },
-      {
-        "title": "VakıfBank, Uni Opole'e set vermedi",
-        "summary": "VakıfBank, CEV Kadınlar Şampiyonlar Ligi A Grubu'nda evinde karşılaştığı Polonya'nın Uni Opole takımını 3-0 mağlup etti.Devamı için tıklayınız",
-        "link": "https://www.sabah.com.tr/spor/tum-sporlar/2026/12/17/vakifbank-uni-opolee-set-vermedi",
-        "date": "Thu, 17 Dec 2026 22:15:52 +0300",
-        "source": "Sabah Spor",
-        "flag": "🇹🇷",
-        "lang": "tr",
-        "cat": "tr",
-        "feedImage": "https://iasbh.tmgrup.com.tr/6f6d02/1200/675/0/86/2048/1237?u=https://isbh.tmgrup.com.tr/sbh/2026/12/17/vakifbank-uni-opolee-set-vermedi-1797534934025.jpg",
-        "category": "general",
-        "image": "https://iasbh.tmgrup.com.tr/6f6d02/1200/675/0/86/2048/1237?u=https://isbh.tmgrup.com.tr/sbh/2026/12/17/vakifbank-uni-opolee-set-vermedi-1797534934025.jpg"
-      },
-      {
-        "title": "Police called after masked man invades Bayern Munich’s training ground",
-        "summary": "He is barefoot and demands to speak to Joshua Kimmich He ‘had a firelighter in his hand’ according to reports Police, fire services and an ambulance were at Bayern Munich’s training ground on Thursday after a masked man climbed a floodlight and reportedly demanded to speak to Joshua Kimmich. Sky Sport News in Germany broadcast footage showing a masked man with no shoes at least 10 metres up the floodlight overlooking the field where the Bayern players had been training. The reporter Torben Hoffmann said the man “absolutely wanted to speak to Joshua Kimmich”, and that the midfielder and the Bayern head coach, Vincent Kompany, had attempted to talk him down. Continue reading...",
-        "link": "https://www.theguardian.com/football/2026/dec/17/police-called-after-masked-man-invades-bayern-munichs-training-ground",
-        "date": "Thu, 17 Dec 2026 18:33:56 GMT",
-        "source": "The Guardian",
-        "flag": "🗞️",
-        "lang": "en",
-        "cat": "en",
-        "feedImage": "https://i.guim.co.uk/img/media/1af8b99e79226dbcbf063e97eb1d529a3b94b3fc/308_0_4098_3278/master/4098.jpg?width=140&quality=85&auto=format&fit=max&s=dc8fb04df1830f771ce281e614461f8b",
-        "category": "general",
-        "image": "https://i.guim.co.uk/img/media/1af8b99e79226dbcbf063e97eb1d529a3b94b3fc/308_0_4098_3278/master/4098.jpg?width=140&quality=85&auto=format&fit=max&s=dc8fb04df1830f771ce281e614461f8b"
-      },
-      {
-        "title": "Fury's manager believes he'll fight on and eyes AJ rematch",
-        "summary": "Tyson Fury’s manager Spencer Brown believes the British heavyweight will fight on and that a rematch with Anthony Joshua could be possible at Wembley next summer.",
-        "link": "https://www.skysports.com/boxing/news/12040/13624997/tyson-furys-manager-believes-british-heavyweight-boxer-will-fight-on-and-could-rematch-anthony-joshua-at-wembley-in-summer-2027",
-        "date": "Thu, 17 Dec 2026 18:20:00 GMT",
-        "source": "Sky Sports",
-        "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-        "lang": "en",
-        "cat": "en",
-        "feedImage": null,
-        "category": "general",
-        "image": "https://e0.365dm.com/26/12/1600x900/skysports-tyson-fury-boxing_7435829.jpg?20261217165629&amp;outputformat&#x3D;webp"
-      },
-      {
-        "title": "Police rush to Bayern's training ground after masked man climbs floodlight",
-        "summary": "Police and fire services were at Bayern Munich's training ground on Thursday after a masked man climbed a floodlight and reportedly demanded to speak to Joshua Kimmich.",
-        "link": "https://www.espn.com/soccer/story/_/id/50810299/bayern-munich-police-training-masked-man",
-        "date": "Thu, 17 Dec 2026 12:33:02 EST",
+        "title": "Mitrovic downplays Revolution's past finals heartbreak ahead of MLS Cup",
+        "summary": "New England Revolution coach Marko Mitrovic said every club exists to win MLS Cup as his team looks to claim the trophy for the first time Friday against the Vancouver Whitecaps after falling short in its five previous finals appearances.",
+        "link": "https://www.espn.com/soccer/story/_/id/50812977/mitrovic-downplays-new-england-revolution-finals-heartbreak-mls-cup",
+        "date": "Thu, 17 Dec 2026 20:16:52 EST",
         "source": "ESPN FC",
         "flag": "⚽",
         "lang": "en",
         "cat": "en",
         "feedImage": null,
         "category": "general",
-        "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2018%2F1019%2Fr449201_1296x729_16%2D9.jpg"
+        "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1217%2Fr1761363_1296x729_16%2D9.jpg"
       },
       {
-        "title": "Dallas to host Concacaf Gold Cup final on July 11",
-        "summary": "The 2027 Concacaf Gold Cup final will be held at AT&T Stadium in Arlington, Texas on July 11, Concacaf president Victor Montagliani confirmed on Thursday.",
-        "link": "https://www.espn.com/soccer/story/_/id/50810418/dallas-host-concacaf-gold-cup-final-july-11",
-        "date": "Thu, 17 Dec 2026 12:33:02 EST",
+        "title": "Sorensen defends Whitecaps' turf, predicts 'electric' final with Revs",
+        "summary": "Vancouver Whitecaps manager Jesper Sorensen defended his home venue's use of an artificial surface, saying, \"things are different for a reason,\" before predicting an electric atmosphere for the final on Friday.",
+        "link": "https://www.espn.com/soccer/story/_/id/50812017/sorensen-defends-whitecaps-turf-field-predicts-electric-final-revs",
+        "date": "Thu, 17 Dec 2026 20:16:52 EST",
         "source": "ESPN FC",
         "flag": "⚽",
         "lang": "en",
         "cat": "en",
         "feedImage": null,
         "category": "general",
-        "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0714%2Fr1689254_1296x729_16%2D9.jpg"
+        "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1217%2Fr1761366_1296x729_16%2D9.jpg"
       },
       {
-        "title": "Orlando City hires Club América icon André Jardine to coach through 2030",
-        "summary": "Three-time Liga MX champion manager André Jardine was hired to coach MLS club Orlando City through 2030 on Thursday.",
-        "link": "https://www.espn.com/soccer/story/_/id/50809781/mls-orlando-city-andre-jardin-coach-2030",
-        "date": "Thu, 17 Dec 2026 12:33:02 EST",
+        "title": "FIFA 'surprised' by Belgium weighing legal action over Balogun case",
+        "summary": "FIFA said it was \"surprised\" by the Belgium FA's statement that it was considering legal action as it continues to push for answers over the Folarin Balogun case.",
+        "link": "https://www.espn.com/soccer/story/_/id/50808810/belgium-fifa-folarin-balogun-ban",
+        "date": "Thu, 17 Dec 2026 20:16:52 EST",
         "source": "ESPN FC",
         "flag": "⚽",
         "lang": "en",
         "cat": "en",
         "feedImage": null,
         "category": "general",
-        "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0604%2Fr1667880_1296x729_16%2D9.jpg"
-      },
-      {
-        "title": "Fire's Lewandowski wishes he could 'help' Bayern amid injury crisis",
-        "summary": "Chicago Fire striker Robert Lewandowski has said he would gladly return to Bayern Munich to help solve their injury crisis.",
-        "link": "https://www.espn.com/soccer/story/_/id/50810204/chicago-fire-robert-lewandowski-bayern-munich",
-        "date": "Thu, 17 Dec 2026 12:33:02 EST",
-        "source": "ESPN FC",
-        "flag": "⚽",
-        "lang": "en",
-        "cat": "en",
-        "feedImage": null,
-        "category": "general",
-        "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1129%2Fr1752869_1296x729_16%2D9.jpg"
-      },
-      {
-        "title": "Scholes backs Rooney on underperforming Man United players: 'Well past their best'",
-        "summary": "Paul Scholes says several Manchester United players are \"well past their best\" but believes Mauricio Pochettino's under-pressure side will have enough to avoid relegation from the Premier League.",
-        "link": "https://www.espn.com/soccer/story/_/id/50809148/paul-scholes-rooney-man-united-fernandes-shaw-rashford",
-        "date": "Thu, 17 Dec 2026 12:33:02 EST",
-        "source": "ESPN FC",
-        "flag": "⚽",
-        "lang": "en",
-        "cat": "en",
-        "feedImage": null,
-        "category": "general",
-        "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1217%2Fr1761159_1296x729_16%2D9.jpg"
+        "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0718%2Fr1691026_1296x729_16%2D9.jpg"
       },
       {
         "title": "🎅Haaland teases Man United fan while dressed as Santa",
         "summary": "Manchester City striker Erling Haaland got into the festive spirit by dressing up as Santa Claus -- and couldn't resist taking a cheeky dig at Manchester United.",
         "link": "https://www.espn.com/soccer/story/_/id/50807896/erling-haaland-man-united-santa-claus-man-city",
-        "date": "Thu, 17 Dec 2026 12:33:02 EST",
+        "date": "Thu, 17 Dec 2026 20:16:52 EST",
         "source": "ESPN FC",
         "flag": "⚽",
         "lang": "en",
@@ -803,69 +686,160 @@
         "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1217%2Fr1761083_1296x729_16%2D9.jpg"
       },
       {
-        "title": "Fernandes sums up Man Utd's shot problem as White unlocks Arsenal",
-        "summary": "",
-        "link": "https://www.skysports.com/football/news/12040/13624811/bruno-fernandes-sums-up-man-utds-shooting-problem-as-ben-whites-overlaps-unlock-arsenals-attack-the-radar",
-        "date": "Thu, 17 Dec 2026 17:25:00 GMT",
-        "source": "Sky Sports",
-        "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+        "title": "Premier League: 10 things to look out for this weekend",
+        "summary": "Buoyant Hull head for City, Sunderland’s Malick Fofana needs time, and Chelsea will have a dead-ball plan for Villa It might be instructive to hear the views of Newcastle’s away fans on the proposal to leave St James’ Park. Brentford left Griffin Park in 2020 and have rarely looked back, even if fans may hark back to the old place, with its pubs on all four corners. Although these clubs have a different outlook, Newcastle’s the haughtier legacy, the west London side are five places above their visitors from a one-club city. The gap is only three points, as, barring the now habitual flop in the Tyne-Wear derby, Newcastle have been on a decent run, starting with a draw at Arsenal, followed by victories against Brighton and Manchester United, and last week’s 3-0 sweep of Ipswich. At Portman Road, Newcastle made a fast start, scoring all their goals within the first 10 minutes. In winning 2-0 at Fulham, Brentford did similar, scoring twice in the opening 12 minutes. John Brewin Brentford v Newcastle, Saturday 12.30pm (all times GMT). Manchester City v Hull, Saturday 3pm Bournemouth v Coventry, Saturday 3pm Continue reading...",
+        "link": "https://www.theguardian.com/football/2026/dec/18/premier-league-10-things-to-look-out-for-this-weekend",
+        "date": "Fri, 18 Dec 2026 00:01:51 GMT",
+        "source": "The Guardian",
+        "flag": "🗞️",
         "lang": "en",
         "cat": "en",
-        "feedImage": null,
+        "feedImage": "https://i.guim.co.uk/img/media/8e40a1c998c8d2a23ca9091384adc1a31a9b7fd5/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=6b0a40735adf5ddcbf5b8b006e9de99e",
         "category": "general",
-        "image": "https://e0.365dm.com/26/12/1600x900/skysports-bruno-fernandes-ben-white_7435832.png?20261217170354&amp;outputformat&#x3D;webp"
+        "image": "https://i.guim.co.uk/img/media/8e40a1c998c8d2a23ca9091384adc1a31a9b7fd5/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=6b0a40735adf5ddcbf5b8b006e9de99e"
       },
       {
-        "title": "CANLI | Kızılyıldız-Trabzonspor Konferans Ligi maçı! İlk yarı sona erdi",
-        "summary": "Trabzonspor, UEFA Konferans Ligi'nin 6. ve son haftasında deplasmanda Sırbistan'ın Kızılyıldız takımı ile karşılaşıyor. Bordo-mavili takım, mücadeleyi kazanarak ligi ilk 8 içinde bitirmeyi hedefliyor....Devamı için tıklayınız",
-        "link": "https://www.sabah.com.tr/spor/futbol/2026/12/17/canli-kizilyildiz-trabzonspor-konferans-ligi-maci-ilk-yari-oynaniyor",
-        "date": "Thu, 17 Dec 2026 20:12:43 +0300",
+        "title": "UEFA Konferans Ligi'nde toplu sonuçlar",
+        "summary": "UEFA Konferans Ligi'nde 6. hafta maçları sona erdi.Devamı için tıklayınız",
+        "link": "https://www.sabah.com.tr/spor/futbol/2026/12/17/uefa-konferans-liginde-toplu-sonuclar",
+        "date": "Fri, 18 Dec 2026 02:38:00 +0300",
         "source": "Sabah Spor",
         "flag": "🇹🇷",
         "lang": "tr",
         "cat": "tr",
-        "feedImage": "https://iasbh.tmgrup.com.tr/7bad16/1200/675/0/0/2048/1152?u=https://isbh.tmgrup.com.tr/sbh/2026/12/17/canli-kizilyildiz-trabzonspor-konferans-ligi-maci-ilk-yari-oynaniyor-1797539256841.jpg",
+        "feedImage": "https://iasbh.tmgrup.com.tr/f97d90/1200/675/0/0/864/486?u=https://isbh.tmgrup.com.tr/sbh/2026/12/18/uefa-konferans-liginde-toplu-sonuclar-1797550661085.jpeg",
         "category": "general",
-        "image": "https://iasbh.tmgrup.com.tr/7bad16/1200/675/0/0/2048/1152?u=https://isbh.tmgrup.com.tr/sbh/2026/12/17/canli-kizilyildiz-trabzonspor-konferans-ligi-maci-ilk-yari-oynaniyor-1797539256841.jpg"
+        "image": "https://iasbh.tmgrup.com.tr/f97d90/1200/675/0/0/864/486?u=https://isbh.tmgrup.com.tr/sbh/2026/12/18/uefa-konferans-liginde-toplu-sonuclar-1797550661085.jpeg"
       },
       {
-        "title": "Fenerbahçe, Kasımpaşa maçına hazır!",
-        "summary": "Fenerbahçe, Kasımpaşa maçının hazırlıklarını tamamladı.",
-        "link": "https://www.hurriyet.com.tr/sporarena/fenerbahce-kasimpasa-macina-hazir-43417950",
-        "date": "Thu, 17 Dec 2026 16:44:11 Z",
+        "title": "Albert Riera: \"Bugün oyuncularımızın öz güveni sayesinde kazandık\"",
+        "summary": "UEFA Konferans Ligi'nin 6. ve son haftasında Trabzonspor'u 2-1 yenen Sırbistan'ın Kızılyıldız takımının teknik direktörü Albert Riera, oyuncularının öz güveni sayesinde kazandıklarını söyledi.Devamı için tıklayınız",
+        "link": "https://www.sabah.com.tr/spor/futbol/2026/12/17/albert-riera-bugun-oyuncularimizin-oz-guveni-sayesinde-kazandik",
+        "date": "Fri, 18 Dec 2026 02:36:07 +0300",
+        "source": "Sabah Spor",
+        "flag": "🇹🇷",
+        "lang": "tr",
+        "cat": "tr",
+        "feedImage": "https://iasbh.tmgrup.com.tr/6102f4/1200/675/0/28/2048/1182?u=https://isbh.tmgrup.com.tr/sbh/2026/12/18/albert-riera-bugun-oyuncularimizin-oz-guveni-sayesinde-kazandik-1797550548325.jpg",
+        "category": "general",
+        "image": "https://iasbh.tmgrup.com.tr/6102f4/1200/675/0/28/2048/1182?u=https://isbh.tmgrup.com.tr/sbh/2026/12/18/albert-riera-bugun-oyuncularimizin-oz-guveni-sayesinde-kazandik-1797550548325.jpg"
+      },
+      {
+        "title": "Tim Jabol-Folcarelli: 'Buraya ilk 8 için gelmiştik, bunu başardık'",
+        "summary": "Trabzonspor'da Sidny Lopes Cabral ve Tim Jabol-Folcarelli, Kızılyıldız maçından sonra açıklamalarda bulundu.",
+        "link": "https://www.hurriyet.com.tr/sporarena/tim-jabol-folcarelli-buraya-ilk-8-icin-gelmistik-bunu-basardik-43418158",
+        "date": "Thu, 17 Dec 2026 23:02:18 Z",
         "source": "Hürriyet",
         "flag": "🇹🇷",
         "lang": "tr",
         "cat": "tr",
-        "feedImage": "https://image.hurimg.com/i/hurriyet/90/620x350/6b241138052c311acfb5e975.jpg",
+        "feedImage": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2469f8052c311acfb5ebe9.jpg",
         "category": "general",
-        "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b241138052c311acfb5e975.jpg"
+        "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2469f8052c311acfb5ebe9.jpg"
       },
       {
-        "title": "Tribe 'loved every minute' of Test debut - and wants photo of first-ball bruise",
-        "summary": "Surprise England debutant Asa Tribe said he \"loved every minute\" of his Test bow against South Africa in Johannesburg as the visitors' new era under head coach Stephen Fleming had a mixed start.",
-        "link": "https://www.skysports.com/cricket/news/12040/13624985/asa-tribe-england-22-year-old-test-debutant-loved-every-minute-of-half-century-against-south-africa",
-        "date": "Thu, 17 Dec 2026 16:33:00 GMT",
-        "source": "Sky Sports",
-        "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-        "lang": "en",
-        "cat": "en",
-        "feedImage": null,
+        "title": "Thomas Reis: 'Fenerbahçe maçında yaptığımız hatayı yaptık'",
+        "summary": "Trabzonspor Teknik Direktörü Thomas Reis, Kızılyıldız maçından sonra açıklamalarda bulundu.",
+        "link": "https://www.hurriyet.com.tr/sporarena/thomas-reis-fenerbahce-macinda-yaptigimiz-hatayi-yaptik-43418149",
+        "date": "Thu, 17 Dec 2026 22:45:51 Z",
+        "source": "Hürriyet",
+        "flag": "🇹🇷",
+        "lang": "tr",
+        "cat": "tr",
+        "feedImage": "https://image.hurimg.com/i/hurriyet/90/620x350/6b24661d052c311acfb5ebaf.jpg",
         "category": "general",
-        "image": "https://e0.365dm.com/26/12/1600x900/skysports-asa-tribe-england_7435822.jpg?20261217165102&amp;outputformat&#x3D;webp"
+        "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b24661d052c311acfb5ebaf.jpg"
       },
       {
-        "title": "Fan protests, relegation fears - Lazio are Serie A's surprise leaders",
-        "summary": "With the fans boycotting their home matches and the team suffering a humiliating cup exit, Lazio were a team in crisis. Now they are top of Serie A and aiming for their first title since 2000.",
-        "link": "https://www.bbc.co.uk/sport/football/articles/cmn0d6wep3eko?at_medium=RSS&at_campaign=rss",
-        "date": "Thu, 17 Dec 2026 16:29:22 GMT",
+        "title": "Thomas Reis kırmızı kart gördü",
+        "summary": "Trabzonspor, UEFA Konferans Ligi'nin 6. ve son haftasında Sırbistan'ın Kızılyıldız takımına 2-1 mağlup olmasına karşın doğrudan son 16 turuna yükseldi. Bordo-mavili takımın teknik direktörü Thomas Reis...Devamı için tıklayınız",
+        "link": "https://www.sabah.com.tr/spor/futbol/2026/12/17/thomas-reis-kirmizi-kart-gordu",
+        "date": "Fri, 18 Dec 2026 01:44:06 +0300",
+        "source": "Sabah Spor",
+        "flag": "🇹🇷",
+        "lang": "tr",
+        "cat": "tr",
+        "feedImage": "https://iasbh.tmgrup.com.tr/42bfb4/1200/675/0/65/2048/1217?u=https://isbh.tmgrup.com.tr/sbh/2026/12/18/thomas-reis-kirmizi-kart-gordu-1797547406234.jpg",
+        "category": "general",
+        "image": "https://iasbh.tmgrup.com.tr/42bfb4/1200/675/0/65/2048/1217?u=https://isbh.tmgrup.com.tr/sbh/2026/12/18/thomas-reis-kirmizi-kart-gordu-1797547406234.jpg"
+      },
+      {
+        "title": "Tim Jabol-Folcarelli: \"7. sırada bitirmeyi başardık, mutluyuz\"",
+        "summary": "Trabzonspor'da Tim Jabol-Folcarelli, Kızılyıldız'a 2-1 kaybettikleri karşılaşmanın ardından açıklamalarda bulundu.Devamı için tıklayınız",
+        "link": "https://www.sabah.com.tr/spor/futbol/2026/12/17/tim-jabol-folcarelli-7-sirada-bitirmeyi-basardik-mutluyuz",
+        "date": "Fri, 18 Dec 2026 01:41:51 +0300",
+        "source": "Sabah Spor",
+        "flag": "🇹🇷",
+        "lang": "tr",
+        "cat": "tr",
+        "feedImage": "https://iasbh.tmgrup.com.tr/b09681/1200/675/0/168/2048/1320?u=https://isbh.tmgrup.com.tr/sbh/2026/12/18/tim-jabol-folcarelli-1797547270044.jpg",
+        "category": "general",
+        "image": "https://iasbh.tmgrup.com.tr/b09681/1200/675/0/168/2048/1320?u=https://isbh.tmgrup.com.tr/sbh/2026/12/18/tim-jabol-folcarelli-1797547270044.jpg"
+      },
+      {
+        "title": "Thomas Reis: \"Fenerbahçe maçındaki hatayı yaptık\"",
+        "summary": "Trabzonspor Teknik Direktörü Thomas Reis, Kızılyıldız'a 2-1 kaybettikleri karşılaşmanın ardından açıklamalarda bulundu.Devamı için tıklayınız",
+        "link": "https://www.sabah.com.tr/spor/futbol/2026/12/17/thomas-reis-fenerbahce-macindaki-hatayi-yaptik",
+        "date": "Fri, 18 Dec 2026 01:38:28 +0300",
+        "source": "Sabah Spor",
+        "flag": "🇹🇷",
+        "lang": "tr",
+        "cat": "tr",
+        "feedImage": "https://iasbh.tmgrup.com.tr/d1ae47/1200/675/0/0/1704/958?u=https://isbh.tmgrup.com.tr/sbh/2026/12/18/thomas-reis-fenerbahce-macindaki-hatayi-yaptik-1797547085320.jpg",
+        "category": "general",
+        "image": "https://iasbh.tmgrup.com.tr/d1ae47/1200/675/0/0/1704/958?u=https://isbh.tmgrup.com.tr/sbh/2026/12/18/thomas-reis-fenerbahce-macindaki-hatayi-yaptik-1797547085320.jpg"
+      },
+      {
+        "title": "Man City to face Everton, Liverpool land Palace in EFL Cup semis",
+        "summary": "Holders Manchester City will face Everton in the semi-finals of the Carabao Cup, with Liverpool taking on Crystal Palace.",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cklyeeld5eg3o?at_medium=RSS&at_campaign=rss",
+        "date": "Thu, 17 Dec 2026 22:30:26 GMT",
         "source": "BBC Sport",
         "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
         "lang": "en",
         "cat": "en",
         "feedImage": null,
         "category": "general",
-        "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/05fd/live/8044ea30-f89d-11f1-bf9a-b5a2f62eb40e.jpg"
+        "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/72ad/live/7f70b710-fa5a-11f1-8842-a7f17367fb32.jpg"
+      },
+      {
+        "title": "Carabao Cup semis confirmed with a possible Merseyside derby final!",
+        "summary": "An all-Merseyside Carabao Cup final is possible after Everton and Liverpool were kept apart in the semi-final draw.",
+        "link": "https://www.skysports.com/football/news/12040/13624995/carabao-cup-semi-final-draw-everton-play-man-city-liverpool-draw-crystal-palace-in-last-four",
+        "date": "Thu, 17 Dec 2026 22:21:00 GMT",
+        "source": "Sky Sports",
+        "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+        "lang": "en",
+        "cat": "en",
+        "feedImage": null,
+        "category": "general",
+        "image": "https://e0.365dm.com/26/08/1600x900/skysports-carabao-cup-trophy_7311954.jpg?20260801184714&amp;outputformat&#x3D;webp"
+      },
+      {
+        "title": "Trabzonspor'da Thomas Reis kırmızı kart gördü!",
+        "summary": "Trabzonspor Teknik Direktörü Thomas Reis, Kızılyıldız maçının 90+1. dakikasında kırmızı kart gördü.",
+        "link": "https://www.hurriyet.com.tr/sporarena/trabzonsporda-thomas-reis-kirmizi-kart-gordu-43418117",
+        "date": "Thu, 17 Dec 2026 22:09:00 Z",
+        "source": "Hürriyet",
+        "flag": "🇹🇷",
+        "lang": "tr",
+        "cat": "tr",
+        "feedImage": "https://image.hurimg.com/i/hurriyet/90/620x350/6b245dca052c311acfb5eb17.jpg",
+        "category": "general",
+        "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b245dca052c311acfb5eb17.jpg"
+      },
+      {
+        "title": "Barry scores twice as Everton ease into Carabao Cup semi-finals",
+        "summary": "Thierno Barry scored twice as Everton cruised to a 4-0 win at Fleetwood Town to set up a Carabao Cup semi-final tie with holders Manchester City.",
+        "link": "https://www.skysports.com/football/fleetwood-town-vs-everton/report/579049",
+        "date": "Thu, 17 Dec 2026 21:55:00 GMT",
+        "source": "Sky Sports",
+        "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+        "lang": "en",
+        "cat": "en",
+        "feedImage": null,
+        "category": "general",
+        "image": "https://e0.365dm.com/26/12/1600x900/skysports-thierno-barry-everton_7436069.jpg?20261217211405&amp;outputformat&#x3D;webp"
       }
     ]
   },
@@ -7361,6 +7335,150 @@
             "D"
           ]
         }
+      },
+      {
+        "id": 565908,
+        "homeId": 4,
+        "awayId": 15,
+        "home": "Dortmund",
+        "away": "Mainz",
+        "homeCrest": "https://crests.football-data.org/4.png",
+        "awayCrest": "https://crests.football-data.org/15.png",
+        "date": "2027-01-08T19:30:00Z",
+        "status": "TIMED",
+        "timeframe": "upcoming",
+        "score": null,
+        "halfTime": null,
+        "fullHome": null,
+        "fullAway": null,
+        "halfHome": null,
+        "halfAway": null,
+        "winner": null,
+        "venue": null,
+        "referee": null,
+        "stage": "REGULAR_SEASON",
+        "group": null,
+        "matchday": 15,
+        "league": "BL1",
+        "leagueName": "Bundesliga",
+        "leagueFlag": "🇩🇪",
+        "homeForm": [
+          "W",
+          "W",
+          "W",
+          "L",
+          "D"
+        ],
+        "awayForm": [
+          "L",
+          "W",
+          "W",
+          "L",
+          "L"
+        ],
+        "homeGoalAvg": "1.8",
+        "awayGoalAvg": "1.6",
+        "headToHead": {
+          "homeWins": 0,
+          "draws": 2,
+          "awayWins": 0,
+          "total": 10
+        },
+        "analysis": {
+          "winProbability": {
+            "home": 57,
+            "draw": 16,
+            "away": 27
+          },
+          "favorite": "home",
+          "text": "Ev sahibi Dortmund, son 5 maçta 3 galibiyetle formda ve %57 ile favori görünüyor. Mainz gol ortalaması yüksek (1.6) ancak savunmada zorlanıyor.",
+          "homeForm": [
+            "W",
+            "W",
+            "W",
+            "L",
+            "D"
+          ],
+          "awayForm": [
+            "L",
+            "W",
+            "W",
+            "L",
+            "L"
+          ]
+        }
+      },
+      {
+        "id": 564809,
+        "homeId": 285,
+        "awayId": 82,
+        "home": "Elche",
+        "away": "Getafe",
+        "homeCrest": "https://crests.football-data.org/285.png",
+        "awayCrest": "https://crests.football-data.org/82.png",
+        "date": "2027-01-08T20:00:00Z",
+        "status": "TIMED",
+        "timeframe": "upcoming",
+        "score": null,
+        "halfTime": null,
+        "fullHome": null,
+        "fullAway": null,
+        "halfHome": null,
+        "halfAway": null,
+        "winner": null,
+        "venue": null,
+        "referee": null,
+        "stage": "REGULAR_SEASON",
+        "group": null,
+        "matchday": 19,
+        "league": "PD",
+        "leagueName": "La Liga",
+        "leagueFlag": "🇪🇸",
+        "homeForm": [
+          "D",
+          "L",
+          "L",
+          "D",
+          "L"
+        ],
+        "awayForm": [
+          "L",
+          "L",
+          "D",
+          "L",
+          "L"
+        ],
+        "homeGoalAvg": "0.6",
+        "awayGoalAvg": "0.0",
+        "headToHead": {
+          "homeWins": 0,
+          "draws": 3,
+          "awayWins": 0,
+          "total": 10
+        },
+        "analysis": {
+          "winProbability": {
+            "home": 78,
+            "draw": 8,
+            "away": 14
+          },
+          "favorite": "home",
+          "text": "Ev sahibi avantajını kullanan Elche, %78 ihtimalle bu maçın favorisi. Getafe deplasmanda son maçlarda istikrarsız bir görüntü veriyor.",
+          "homeForm": [
+            "D",
+            "L",
+            "L",
+            "D",
+            "L"
+          ],
+          "awayForm": [
+            "L",
+            "L",
+            "D",
+            "L",
+            "L"
+          ]
+        }
       }
     ],
     "past": [
@@ -11038,38 +11156,6 @@
         "league": "BL1",
         "leagueName": "Bundesliga",
         "leagueFlag": "🇩🇪",
-        "homeForm": null,
-        "awayForm": null,
-        "homeGoalAvg": null,
-        "awayGoalAvg": null,
-        "headToHead": null
-      },
-      {
-        "id": 560662,
-        "homeId": 73,
-        "awayId": 63,
-        "home": "Tottenham",
-        "away": "Fulham",
-        "homeCrest": "https://crests.football-data.org/73.png",
-        "awayCrest": "https://crests.football-data.org/63.png",
-        "date": "2026-12-03T20:00:00Z",
-        "status": "FINISHED",
-        "timeframe": "past",
-        "score": "1-1",
-        "halfTime": "0-1",
-        "fullHome": 1,
-        "fullAway": 1,
-        "halfHome": 0,
-        "halfAway": 1,
-        "winner": "DRAW",
-        "venue": null,
-        "referee": "Paul Tierney",
-        "stage": "REGULAR_SEASON",
-        "group": null,
-        "matchday": 13,
-        "league": "PL",
-        "leagueName": "Premier League",
-        "leagueFlag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
         "homeForm": null,
         "awayForm": null,
         "homeGoalAvg": null,
