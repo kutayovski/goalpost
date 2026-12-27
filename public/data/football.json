@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T02:24:02.706Z",
+  "updatedAt": "2026-12-27T11:39:55.093Z",
   "news": {
     "corumsporhaber": [
       {
@@ -8,6 +8,18 @@
         "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQlQwb2ZDaVBIYktMbGFxOGVIYlhWd1pGRm85TnVaYkVTQUR3M2l0WEhRTVpLazRSTmFvbVhVRXZFdkF6WEVuTVF0VDZxTHI4bm9LZWhfeEExOXlkb0xmY3lSXzFmdE5jT0w1NUJTUXcxa1g3RzZUV0VYU21yQkxZal9fNzF6YjRlR2pEaGd0TDN2dw?oc=5",
         "date": "Sun, 27 Dec 2026 02:01:10 GMT",
         "source": "Hürriyet",
+        "flag": "🔴⚫",
+        "lang": "tr",
+        "category": "corumsporhaber",
+        "feedImage": null,
+        "image": "https://upload.wikimedia.org/wikipedia/tr/3/37/%C3%87orum_FK.png"
+      },
+      {
+        "title": "Çorum FK'da Altıntop hesabı ABD'deki oturum iznine takıldı",
+        "summary": "Çorum FK'da Altıntop hesabı ABD'deki oturum iznine takıldı Yayla Haber",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcmFPV01hTVktdzA4X2xzMkF5THhZbXU3RmR3bjF5dEo2RHRKczlIQ1JCSm1uMWZ5MEJlOUtiTTRxd3dRUEtGdFMzQllnWHBxajRxakQ1QVpuemlhakZnY19JUGpuSTRqUlRiSmFSYTMtZXJuNmIzekpBRnlYR2dRWXkzOEc5Mnk4NEp4TXF5VQ?oc=5",
+        "date": "Sat, 26 Dec 2026 18:27:00 GMT",
+        "source": "Yayla Haber",
         "flag": "🔴⚫",
         "lang": "tr",
         "category": "corumsporhaber",
@@ -40,7 +52,7 @@
       },
       {
         "title": "Süper Lig’e hoca dayanmadı: Hoca kıyımında zirvede Çorum FK ile birlikte iki takım daha var",
-        "summary": "Süper Lig’e hoca dayanmadı: Hoca kıyımında zirvede Çorum FK ile birlikte iki takım daha var Çorum Haber Gazetesi Flaş gelişme! Çorum FK’da Altıntop defteri kapanıyor mu? Çorum Hakimiyet Çorum FK’ye Alman çalıştırıcı Fotomaç",
+        "summary": "Süper Lig’e hoca dayanmadı: Hoca kıyımında zirvede Çorum FK ile birlikte iki takım daha var Çorum Haber Gazetesi",
         "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNN2hUNlYwRWduNjRxd1VyVVNmUGxSaDdsd090SWVveDQ2dEtrUnFiblNmSUtQLW95eEwtLUJzZGpyaHJNTDU2OXR3VDlETjhVb0x0b3Zvdm1ZU09yNnlLMWVCa0U2NnNFd0htMkZfb3dyOC1DRzFMWFE3aDhxMnVSUk9BVW44bDFBcGtOR2QtVWFLOGlObUNUamt2NEtwelRxOGZBeTZWTGZscnVOemJPTGtR?oc=5",
         "date": "Sat, 26 Dec 2026 10:20:00 GMT",
         "source": "Çorum Haber Gazetesi",
@@ -51,11 +63,11 @@
         "image": "https://upload.wikimedia.org/wikipedia/tr/3/37/%C3%87orum_FK.png"
       },
       {
-        "title": "Çorum FK-Trabzonspor maçı hangi gün? Saat kaçta, hangi statta oynanacak, hangi kanalda yayınlanacak?",
-        "summary": "Çorum FK-Trabzonspor maçı hangi gün? Saat kaçta, hangi statta oynanacak, hangi kanalda yayınlanacak? Milli Gazete",
-        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTUhTamRyZ1FiOUs1THpTNkE4Y2xXdU95SDltQ2taS3R1OENNTURranpRUFNROF90ejZXWlRKeG0yWk1CVlphNFNLTDl4YWg3TjlFU3B6WlVVZFlYY0RpR1ZpS29ZZ2lXY1hLNTREUHc4SVJ2ZGFqa3Flb2I4VU5MdVlwblJXUXBDMFYzZHZYSHFtcjByTWNZUGR6SXhJcnBFX0tXSEVQYlYtYlYtTDE4RktteEdXT1I2bFJrM2FKTlBOTHcwbHc?oc=5",
-        "date": "Sat, 26 Dec 2026 05:50:00 GMT",
-        "source": "Milli Gazete",
+        "title": "Başkan Balçık gemileri yaktı! Transferde bombalar yakında patlayacak",
+        "summary": "Başkan Balçık gemileri yaktı! Transferde bombalar yakında patlayacak Çorum Hakimiyet",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcEVFZ1NoVlF3TFJGWW9XUW8wSVIxTk9vQkJZN1YtclNIZmhqdXVlMU5fQjN3dV9scmV1T1BmaEJhazNhdDE1UkJvcXJ2NXUzNVB6MTdnYVJPWXZpWEJHSXRVbFpxeGhlc3daMEcwX2tTTS1LX3BLMHF2TlVDeHlJeUlPSHRBSk8wV3pTWEVleXdNVFVCVGhMZ3doVmMtWmc?oc=5",
+        "date": "Fri, 25 Dec 2026 15:26:00 GMT",
+        "source": "Çorum Hakimiyet",
         "flag": "🔴⚫",
         "lang": "tr",
         "category": "corumsporhaber",
@@ -75,11 +87,35 @@
         "image": "https://upload.wikimedia.org/wikipedia/tr/3/37/%C3%87orum_FK.png"
       },
       {
+        "title": "Kuralar çekildi! İşte Çorum FK'nın Ziraat Türkiye Kupası rakibi...",
+        "summary": "Kuralar çekildi! İşte Çorum FK'nın Ziraat Türkiye Kupası rakibi... Çorum Haber Gazetesi",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQmRmRnNJa1I3emhhbnczN2VoOXVhUXpEOW9LSGk2dW9FbUc0OHVURGFiZTJSS25PaGhmSkVqRERXS0ZYQ1RiRUV6bkJRd3VKYXpyRS1QTUtWZk1IVUN0MXFfSHJMRDJpa0V6YjR3bFV4ZG5DSm1wQjZCMGR5N0dITWE2SVh0OHg5UEpWaQ?oc=5",
+        "date": "Fri, 25 Dec 2026 12:25:00 GMT",
+        "source": "Çorum Haber Gazetesi",
+        "flag": "🔴⚫",
+        "lang": "tr",
+        "category": "corumsporhaber",
+        "feedImage": null,
+        "image": "https://upload.wikimedia.org/wikipedia/tr/3/37/%C3%87orum_FK.png"
+      },
+      {
         "title": "TRABZONSPOR'UN KUPADA SON 16 TURUNDAKİ RAKİBİ ÇORUM FK OLDU!",
         "summary": "TRABZONSPOR'UN KUPADA SON 16 TURUNDAKİ RAKİBİ ÇORUM FK OLDU! Karadeniz Gazetesi",
         "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPX3ZVN2NGTENrSTM0bW9lZV9kVDlEY3hBX1E2ZGdETjZqTDd0Q2J1SmJCSV9TMHh3OU90MHdCNW84aERqbHpfZVowdFZRMHZqLVNYUkl4bUdMVVgxTXpYSklpV1BiTmxORGZJd2tpNjRjbmo1TWpsOEhlYmVhQmRCOEt3LVczOXUtaVBqcmN3aXJMS1F3QmJYLTVJR0ZHNnRWSE44eVdYeHdGZi00?oc=5",
         "date": "Fri, 25 Dec 2026 12:20:00 GMT",
         "source": "Karadeniz Gazetesi",
+        "flag": "🔴⚫",
+        "lang": "tr",
+        "category": "corumsporhaber",
+        "feedImage": null,
+        "image": "https://upload.wikimedia.org/wikipedia/tr/3/37/%C3%87orum_FK.png"
+      },
+      {
+        "title": "Ziraat Türkiye Kupası Son 16 Turu’nda Trabzonspor’un Rakibi Arca Çorum FK Oldu!",
+        "summary": "Ziraat Türkiye Kupası Son 16 Turu’nda Trabzonspor’un Rakibi Arca Çorum FK Oldu! Günebakış Gazetesi Trabzon",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSnJkN2lIcWhsVktrOHNGZlAtQTA1bFdTeGVObnpTaG1FWVg0OEs5S1I0Mkd5eXlHRl9GRG51czdHamhORjZlY2dheXU1cHp5NkJCTnBjaG5COEpmM21TVWJEU0x3ZWVXT2tsbGFEMDBlQkltVTNzWTdQc2NwbnpwUWdYRWN0UmM2RmQzZTFqcHNWcWRyTUl1M2NPQWRWaWtwbTZUQWJ1eDJmd3ZrcnNqWFBOdkvSAboBQVVfeXFMUFBHUEhWM2dYRWQtWXM2SUkwM2RqVzNQSnVqTG5jVTF2RTRlZUVxcVlBNHh5cVBMSXcyTUFCRGJ4T3ZSWm5vekNYeTRBMGpFWE1oSk5qMFROVEhTM0luc2xZVzRqTDFYVTBUeFlRWXFvVHFBQ3VjQ01MZE03bU9qY1BmeW1wZ2VMLWRWMXZTelp6ZVZjTDItMHlWZU5BZEhiMncwVXlySlBOM3pRRFpja203OU1WMnhKem93?oc=5",
+        "date": "Fri, 25 Dec 2026 12:20:00 GMT",
+        "source": "Günebakış Gazetesi Trabzon",
         "flag": "🔴⚫",
         "lang": "tr",
         "category": "corumsporhaber",
@@ -99,8 +135,20 @@
         "image": "https://upload.wikimedia.org/wikipedia/tr/3/37/%C3%87orum_FK.png"
       },
       {
+        "title": "Çorum FK’ye Alman çalıştırıcı",
+        "summary": "Çorum FK’ye Alman çalıştırıcı Fotomaç",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdEoxb241UnN4NGhzXzdEWnRLaUFDSTEtSWdXSDNqZF9ZdVNQbVBRc2dsRGNVLVozSkhmRGNZOFd4cXpPS2phUVRZdU1OOWZ4eWFndkRiM3NBdWNFWWxBZGRSZUoxcmt0U0o5dmhsWWlXU0hnakxrcE9ERkV0NnBqetIBhgFBVV95cUxORUJZOWZlQUJOY3NZbmExRWNUZUhOZDVGbEZRSkVSRXlIWXhENkNDNGJoU3NjTk9PRHpLaHVDcEJhdG1iZE9IYXFkNm9HN1FBZDA1YUlXQWNKMzkybmFya0tQQVB6azF2XzN1T0pIdmo3alhmQTdTZW1SS1d3REFsRE8wenRLZw?oc=5",
+        "date": "Fri, 25 Dec 2026 03:50:22 GMT",
+        "source": "Fotomaç",
+        "flag": "🔴⚫",
+        "lang": "tr",
+        "category": "corumsporhaber",
+        "feedImage": null,
+        "image": "https://upload.wikimedia.org/wikipedia/tr/3/37/%C3%87orum_FK.png"
+      },
+      {
         "title": "Göztepe 0-1 Arca Çorum FK (MAÇ ÖZETİ)",
-        "summary": "Göztepe 0-1 Arca Çorum FK (MAÇ ÖZETİ) A Spor Göztepe - Arca Çorum FK | CANLI Fotomaç Çorum FK, Göztepe'yi eledi! Stanimir Stoilov çıldırdı Gazete Vatan",
+        "summary": "Göztepe 0-1 Arca Çorum FK (MAÇ ÖZETİ) A Spor",
         "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOemV1WDNzNVE1MUo5RXJYZFhnODBfWDh1bF9qOTNmTTg4VUVhU2lOY09zMkpRZzhJQ1hYU1hKOXVzeWZ5dGZ0cWkwMThqV0dGTVYxMHdXQ2E5MlAzX2t1ckVEWmd1VVJuR1VvU1R1cnA4dkhkWVM5aGoyLThleXFrS3lMZXlkREkxM245X2F3M3FTQzREZk4wNGtEVG9qUQ?oc=5",
         "date": "Thu, 24 Dec 2026 17:42:21 GMT",
         "source": "A Spor",
@@ -111,11 +159,11 @@
         "image": "https://upload.wikimedia.org/wikipedia/tr/3/37/%C3%87orum_FK.png"
       },
       {
-        "title": "(ÖZET) Çorum FK uzatmalarda kazandı! Adını üst tura yazdırdı | Göztepe - Çorum FK maç sonucu: 0-1",
-        "summary": "(ÖZET) Çorum FK uzatmalarda kazandı! Adını üst tura yazdırdı | Göztepe - Çorum FK maç sonucu: 0-1 Fanatik",
-        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZ0xRRV9hOC1vT2FRRFVOWnZvcVdSUUJydUhCel9LS0xfT3N0bTIyWVU1RUZ5aDg2dXl4cFFaYXp6aHZVc3otTWdvVG5GakFRSG11dV9qOGlaN2VFeEp1cVBRMUVrWWtvYnA0ZzdCTjRSVk1EXzhqZEhyN25aYXQ2OWxfTHRfc2Z5d0VLMExPLWJJa25iMlR4S1E0UU9YZVVCODczTmVDS3FiT1ZzLXFxU1B3RERTOG5tRmZSVTduNlYzRi15T2pEREJvZFlGUQ?oc=5",
-        "date": "Thu, 24 Dec 2026 17:07:31 GMT",
-        "source": "Fanatik",
+        "title": "Çorum FK, Türkiye Kupası'nda tur biletini uzatmada kaptı",
+        "summary": "Çorum FK, Türkiye Kupası'nda tur biletini uzatmada kaptı NTVSpor",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObk5abnUyRE5Jc3QwTF92Zi1nT2lUQlNqdHhlQ2VlZVRmTFhFX1RWNFBHLXM3UU9lQ2RsbFp5OVktQUJyMmlEUWFLN2dMU1VhQUhjaUs2NE11OXVoYkdTSWd0Qkx6MmFhdnBMUVpPeEt5ZTBGWXB0cDh5SzRPWjZER3JCSlR1MHJTREtydS1ZOGRjQi1aM2lR0gGcAUFVX3lxTE5GdnBITm91ZUlLUGxuT3hHdHZFaWNTb1I0YmZSRVhxZkNoc2hxQTE4a0YyTVhqeXJtWGFyR05GRi1WSk5rN1Y1NUdHWnF2ZC1iNVNKOXlqeUZ0d256RExIaWZSOEJqRG05ZHBlS0JVMFcwN1lhQlRtdFh2TnJDWEtxdmd3MnNOZDRXc1RFY2lUX1J4VUhBT3gxdjJVZA?oc=5",
+        "date": "Thu, 24 Dec 2026 17:03:18 GMT",
+        "source": "NTVSpor",
         "flag": "🔴⚫",
         "lang": "tr",
         "category": "corumsporhaber",
@@ -135,23 +183,11 @@
         "image": "https://upload.wikimedia.org/wikipedia/tr/3/37/%C3%87orum_FK.png"
       },
       {
-        "title": "Konyaspor'a müjdeli haber",
-        "summary": "Konyaspor'a müjdeli haber Konya Yeni Haber",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE50MUN1UUxCNnlyUFdKM1F6cTh6MHFzbnZrQ1l3ZFBwdloyNURCanFkdnkwcENoWi1oN2hfZkpjWEpLbTZXeS1saHk0bVhRWEppM3hDZ0tWY0Y0dXROTWZLTkpjalkzVHFjQXNTRVVhbWI?oc=5",
-        "date": "Thu, 24 Dec 2026 16:50:44 GMT",
-        "source": "Konya Yeni Haber",
-        "flag": "🔴⚫",
-        "lang": "tr",
-        "category": "corumsporhaber",
-        "feedImage": null,
-        "image": "https://upload.wikimedia.org/wikipedia/tr/3/37/%C3%87orum_FK.png"
-      },
-      {
-        "title": "Çorum FK, Göztepe'yi uzatmalarda devirdi: Son 16 turuna yükseldi",
-        "summary": "Çorum FK, Göztepe'yi uzatmalarda devirdi: Son 16 turuna yükseldi Cumhuriyet",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRGdqTXFSZ3BUWE9UeEgzc2tnTmI4Q0hzNGlhMTY2ODE4ek1VUHlxc3g0aUJuNUd4c3hyaWt4NGdiWGNfYnU4ZUUyanRob2d6eDlEZ3drR1g2NU00N21meUZXS1R0Qlh2S0JUVWVuang4UmFYUVVKenZfbG14aVByUVZXb2pzc3dBNGJha1Y3VkVqWEFkVzkzMEZ6Um56anVvc21sTW1kTW0?oc=5",
-        "date": "Thu, 24 Dec 2026 16:50:00 GMT",
-        "source": "Cumhuriyet",
+        "title": "Göztepe - Arca Çorum FK: 0-1",
+        "summary": "Göztepe - Arca Çorum FK: 0-1 DHA | Demirören Haber Ajansı",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBfYUhUTEw3SlVBS0NQQTAyYzZfcjZVNlpHRG8yUE5fVmZjNzJLb1ZCbjZOTEV6eTlyQndFMnEtOE9HaWc0ZzJCZGhFZENKNEdaeTdqa0JESjJXRHh3ZHVkaVBEZE1fRUdTRF9ldEZR?oc=5",
+        "date": "Thu, 24 Dec 2026 16:51:54 GMT",
+        "source": "DHA | Demirören Haber Ajansı",
         "flag": "🔴⚫",
         "lang": "tr",
         "category": "corumsporhaber",
@@ -172,22 +208,10 @@
       },
       {
         "title": "GOL | Göztepe 0-1 Arca Çorum FK",
-        "summary": "GOL | Göztepe 0-1 Arca Çorum FK A Spor",
+        "summary": "GOL | Göztepe 0-1 Arca Çorum FK A Spor Çorum FK, Göztepe'yi uzatmalarda devirdi: Son 16 turuna yükseldi Cumhuriyet Çorum FK, Göztepe'yi eledi! Stanimir Stoilov çıldırdı Gazete Vatan",
         "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQanotanA1LVJ6WmdVb3Vhd3JUVmpsQUdoczhzZm5xTy1mSzlpWHF3WWtnMlBseGNaN3hZcVdvREVBWDNhS0xETWRoRGpaVVBjZmlvREUyeEtsNkFLeDBqQ1BRV1VkQ0NDbXc0UkJNcXBuOGxydjZUVmhsVGF4YUc3b2RBemRKdTlGblg1Tm56c3h4WVN0V3c?oc=5",
         "date": "Thu, 24 Dec 2026 16:32:57 GMT",
         "source": "A Spor",
-        "flag": "🔴⚫",
-        "lang": "tr",
-        "category": "corumsporhaber",
-        "feedImage": null,
-        "image": "https://upload.wikimedia.org/wikipedia/tr/3/37/%C3%87orum_FK.png"
-      },
-      {
-        "title": "Göztepe Çorum FK CANLI izle! Göztepe Çorum FK maçı nereden, nasıl canlı izlenir?",
-        "summary": "Göztepe Çorum FK CANLI izle! Göztepe Çorum FK maçı nereden, nasıl canlı izlenir? Haberler",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdmppU1BWUjNQbVFBOXZ6aGxWWVhHajh3bzgzcjFMNGtMODRoVmtWclhwNnpBblFBczNjVFhaU3M1eUMwVFUzaE9FSGtuV3RPQzBXMkJORGhJOFBSU2pwVXRkZk5ydlN6REQ2bndtNHlpSHZraWMyeG10cUJjLTNYeDU4d3BnT0d0SW5PWGtWSkQwTkNlTDhFd3FLUEQzZ9IBmwFBVV95cUxOVDlWRG8wU0l1aTRWN1cySEV1Mjc2czE2NU1qbDJ0TWNKYWllV0xiZkIwNkNaMFpSRGRtRHVYSU9HSUNHSFZHQUYyM0ZCTklmTVoySUhROU9ILUpPRUluanlrNGliTTlsSld1Mmg5Y3VPY1ZGdnNfeU5NVFlpMzNCMkVwVThMQWFIMGE4QmlnNHVVcTVlLWFVeU9oQQ?oc=5",
-        "date": "Thu, 24 Dec 2026 14:46:35 GMT",
-        "source": "Haberler",
         "flag": "🔴⚫",
         "lang": "tr",
         "category": "corumsporhaber",
@@ -207,11 +231,11 @@
         "image": "https://upload.wikimedia.org/wikipedia/tr/3/37/%C3%87orum_FK.png"
       },
       {
-        "title": "A HABER CANLI İZLE | Göztepe - Arca Çorum FK maçı ilk 11’ler açıklandı mı?",
-        "summary": "A HABER CANLI İZLE | Göztepe - Arca Çorum FK maçı ilk 11’ler açıklandı mı? Yeni Asır",
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOV1ZONUlhZUxBZGRZZmFnaUF3OGxQU19OUmswNHBQQkFCRDZOczU0NHpPZVctZ3Y2OS1neWRZS1ByQ0huclNIYVlWczBFTjRHWGlhZ2hwOVNQTWNvLWtBckVsamtFZHB2T0hTVWRaM2MwR2l5MkR1WGRLR3BqWlVJWHJFMjRUejAzX1R3ZUd0MFRQbjFQRE1WTEdKeW1CcHI2dDZub0FpeWZUeXl0QkNYZ09n?oc=5",
-        "date": "Thu, 24 Dec 2026 13:11:47 GMT",
-        "source": "Yeni Asır",
+        "title": "Göztepe - Arca Çorum FK | CANLI",
+        "summary": "Göztepe - Arca Çorum FK | CANLI Fotomaç",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNWJYUzVZanBaejh1eWFvZzE4eU9rdjZWVXR6SHFLbFQyb3Z6V2szZDd0RmM4LTNQYmtjc3FlaHRmN3VXdEVtLUJuM0lzNzhEMVNwRTZiZ2RTT3pPSTZUX0VUM1UxekxFRUFDcXY5cFhJbHpPdS1VNWlUbVIxYVFDZHpIOHJteWdmQWp6QzZBU2hwMEJXdnBYelNaOVc3ZVFxQWtBS1YxNElVVUNQUHBCY1NMdjhmS0FFU3NKampiZw?oc=5",
+        "date": "Thu, 24 Dec 2026 13:56:53 GMT",
+        "source": "Fotomaç",
         "flag": "🔴⚫",
         "lang": "tr",
         "category": "corumsporhaber",
@@ -224,42 +248,6 @@
         "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTVFaLWFqNGFNemMxYjlVRlVodjZRQmV1cWlYV0J0d2hCald6bzROSDRxVVlHQzVOV2FZdXQtTVF3c1VYTHN2VVBhcjJXaUc4d0JTb0NQREVCcFZBcGpUM1l4MWdpc1poMzZOSFphVUVEU2pQbzFEeUQzbTFta25tNUFmbGloaTJ0b2c?oc=5",
         "date": "Thu, 24 Dec 2026 12:30:00 GMT",
         "source": "BirGün Gazetesi",
-        "flag": "🔴⚫",
-        "lang": "tr",
-        "category": "corumsporhaber",
-        "feedImage": null,
-        "image": "https://upload.wikimedia.org/wikipedia/tr/3/37/%C3%87orum_FK.png"
-      },
-      {
-        "title": "Göztepe - Çorum FK maçı hangi kanalda, şifresiz nerede izlenir? İşte canlı yayın bilgileri!",
-        "summary": "Göztepe - Çorum FK maçı hangi kanalda, şifresiz nerede izlenir? İşte canlı yayın bilgileri! Türkiye Gazetesi",
-        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOLXVHQXRTWFhtUlh5allXcDlZSDI1d0N0TWtMZDZpNk1pRzlxb1JPeWZ0dkRabUF1QURzY3dDel81Q0Fra2VuQkxsRllFZzZBck9GWEM3SDU1UjZJa2FGTk5KOHdfT2x3eVQxVEJWZjIzTExOTkFTOE9QclBwNVo0TjFXT1ZISzQ3LWxIR0lVQUhaelN1UWs3RlYySGVQYVFVbzhUcElUOFJfX1lZV0xXeGNReDNSeEo3OG11d1Qya1JLSmluQTZWeVB4Wk51YS1ONWhr?oc=5",
-        "date": "Thu, 24 Dec 2026 12:24:15 GMT",
-        "source": "Türkiye Gazetesi",
-        "flag": "🔴⚫",
-        "lang": "tr",
-        "category": "corumsporhaber",
-        "feedImage": null,
-        "image": "https://upload.wikimedia.org/wikipedia/tr/3/37/%C3%87orum_FK.png"
-      },
-      {
-        "title": "GÖZTEPE - ÇORUM FK MAÇI CANLI İZLE! Saat kaçta, hangi kanalda? A Haber şifresiz yayın",
-        "summary": "GÖZTEPE - ÇORUM FK MAÇI CANLI İZLE! Saat kaçta, hangi kanalda? A Haber şifresiz yayın Fotomaç",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSWdmbVZ3c29QcHdwRVM2a0FES0pWc2FnYTgzTVphS2phbHhKMzNZbmRic010MVJsU0M1M0FMVjBzN0tvZVhwMExucmU3c1hKQlUtLVBEYjV1YTFEMVJMbUp0OHFOVTEzTG9jU0F2MElZd0xLY1VOOEhHLWdoN2MyWXRXbHBqcWpnNWlwdmktbXVFWC02Ul9hcDBia2FIZHRsamFZSllEOA?oc=5",
-        "date": "Thu, 24 Dec 2026 10:03:53 GMT",
-        "source": "Fotomaç",
-        "flag": "🔴⚫",
-        "lang": "tr",
-        "category": "corumsporhaber",
-        "feedImage": null,
-        "image": "https://upload.wikimedia.org/wikipedia/tr/3/37/%C3%87orum_FK.png"
-      },
-      {
-        "title": "Çorum FK’ya kötü haber!",
-        "summary": "Çorum FK’ya kötü haber! Çorum Haber Gazetesi",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9aYUt4UlJOQ3JfQXVXNF9uLWZiNUVGdVZvWFFfb2xhUlRoT3dwVWlDenlhcHhnQUd6Wlcycm5jem1GbkpueWFiNHVOaEJJTW9UcEFXWVRxRnlyZw?oc=5",
-        "date": "Thu, 24 Dec 2026 08:38:00 GMT",
-        "source": "Çorum Haber Gazetesi",
         "flag": "🔴⚫",
         "lang": "tr",
         "category": "corumsporhaber",
@@ -291,11 +279,23 @@
         "image": "https://upload.wikimedia.org/wikipedia/tr/3/37/%C3%87orum_FK.png"
       },
       {
-        "title": "Göztepe – Çorum FK maçı saat kaçta, hangi kanalda? Montella'lı Çorum FK İzmir'de",
-        "summary": "Göztepe – Çorum FK maçı saat kaçta, hangi kanalda? Montella'lı Çorum FK İzmir'de Gazete Vatan",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOVVEd3pFVG85YnpCQ0MwT0JNXy1Qc1VkUE5vOVRscWxVS005SVZrMTZwb0tKSGIyVWlJYWZmcEVOY0F4aGFGSkhTZ0hZX0QtdkpHTnRrUUptZVJOZnN0T2ZhcDc1c3hPcWpOU1o2cEU5djlxTDdjQXByYXZPT0tWa05oaUJBczd4bERPdnFKc18tODVjdE0tbVMxdUFRVHdqZTFZQlNuQ1NEQ2hfMnNoVUtZTHprZzV0?oc=5",
-        "date": "Thu, 24 Dec 2026 07:35:00 GMT",
-        "source": "Gazete Vatan",
+        "title": "Çorum FK turu uzatmalarda aldı",
+        "summary": "Çorum FK turu uzatmalarda aldı TRTSpor",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVmtxdjJDMWdsTFdDbGdMSTAxYl9iZmhVQVRPTWlVdmx3MVkwLWUxUTc3VHFpeURzdGRhWHNadl9hSEhubURGR2VON3Z2ZEVQb1hoaWoyR25DWjhtUGJXLS12VEFnRU9GYlVOWUtOcndkTjdMSTY3Zl9ZNHNsU3IzSU80bThFQQ?oc=5",
+        "date": "Thu, 24 Dec 2026 06:14:00 GMT",
+        "source": "TRTSpor",
+        "flag": "🔴⚫",
+        "lang": "tr",
+        "category": "corumsporhaber",
+        "feedImage": null,
+        "image": "https://upload.wikimedia.org/wikipedia/tr/3/37/%C3%87orum_FK.png"
+      },
+      {
+        "title": "Fatih Tekke Çorum FK yolunda! Süper Lig ekibinde sıcak gelişme",
+        "summary": "Fatih Tekke Çorum FK yolunda! Süper Lig ekibinde sıcak gelişme Fanatik",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWFlFT1JyZTlXdnJYVzlvUjFvcE1YekFfN2l5bHY2cThnNWdIRDRlVXFQRjkxYmx4b0JLOXc2amlqTWpBeGo0QWlBZERmakhhZ2Q0bFZRUmRjOE84RjJxT2szNUllX294WXNCM1kyUXJTSGpqdmJUdGJELTNjLWY3UGlPMmx2Rkhhd0JYamdBcU1zZW11S3plWnR5WVduS21PVGhoTTV4QlZrazh3NThlR3pRNjlkUQ?oc=5",
+        "date": "Wed, 23 Dec 2026 15:33:14 GMT",
+        "source": "Fanatik",
         "flag": "🔴⚫",
         "lang": "tr",
         "category": "corumsporhaber",
@@ -327,11 +327,11 @@
         "image": "https://upload.wikimedia.org/wikipedia/tr/3/37/%C3%87orum_FK.png"
       },
       {
-        "title": "Göztepe-Çorum FK maçı ne zaman, saat kaçta, hangi kanalda? Bilet fiyatları belli oldu!",
-        "summary": "Göztepe-Çorum FK maçı ne zaman, saat kaçta, hangi kanalda? Bilet fiyatları belli oldu! Yeni Asır",
-        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUjk3UjQ4dUVmbUxUSzFtT2I2ejk1V2g2aGdPbmFlTzhEN2hBNWtGcXJqbWtxd0JOSmRvYjhkY240U2lVR3dpNVZFSURrak0zV0pyY29RbGNCY0FsNGlzUlh0cEMtRG02M3lSelh2SlNUWVRuQWlSSUhKQ3J3SWVZN1VJRDRUX1NoVXBJdHFrWnU4VGNfNXBrRHVoRHVHU2tzenhEeHFIek8yN0RKSVBrVXRjWkhaZDB5VjZaLXB0bG9yRjli?oc=5",
-        "date": "Tue, 22 Dec 2026 22:26:41 GMT",
-        "source": "Yeni Asır",
+        "title": "Çorum FK derken Vincenzo Montella için büyük ters köşe. \"Bize gelsin\"",
+        "summary": "Çorum FK derken Vincenzo Montella için büyük ters köşe. \"Bize gelsin\" NTV Haber",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQ2tpSFVYQko5cVByYmcyX0hzQ1dmTlQtTEZUWktkcGhHd2dUSmJfNEdhSFdCUWk1c25CQmF0eVcwcHNJeFZVZmJnMkxHSFhxYnNXVUlBRm14WDhzTEJBajctZW1fSE05VEFmQ0dNdDRpX2RpSXdLTDZiWjBnaldyWkxzWkx2SjZPLW1PaW1WbkZ4SkVNM09CVW9JcGdJcFRaN21NcjBMT2VPbHpLTUtaVmhGUQ?oc=5",
+        "date": "Tue, 22 Dec 2026 07:21:01 GMT",
+        "source": "NTV Haber",
         "flag": "🔴⚫",
         "lang": "tr",
         "category": "corumsporhaber",
@@ -339,23 +339,23 @@
         "image": "https://upload.wikimedia.org/wikipedia/tr/3/37/%C3%87orum_FK.png"
       },
       {
-        "title": "Trabzonspor sahasında farklı geçti: Çorum FK karşısında kazandı",
-        "summary": "Trabzonspor sahasında farklı geçti: Çorum FK karşısında kazandı Mynet",
-        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUGxUbGtQZ3BJa0JVc091MnYtb0Njd2U1aWdJWEtxTFlrWWVBZlJKdjJXeDVHRzVTTEQxZjdyVUtsa3FwUUgzVVc1VUNuRkhaV0wwYWxyejA3THMzdmtpQnBhUXJodnJwOGUxQXdGMlNUN1BlNFVnaER0cGtRNU1OV0NHbDhfMnlyTncxYTBXTDBnT21OeFJKcmpnVi1jSVdPY05rNTBubkYzM20tRTAybE1HbDY3Qkg1TWMtX2IxNlhlWXFKWV9zWUFyQ2ZYRWlDa1JTeUgtbw?oc=5",
-        "date": "Sun, 06 Dec 2026 08:00:00 GMT",
+        "title": "Arca Çorum FK, Süper Lig'de çıktığı son 6 maçını kaybetti",
+        "summary": "Arca Çorum FK, Süper Lig'de çıktığı son 6 maçını kaybetti Anadolu Ajansı",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdmo4UXdWZkFxeC1iYXFPYnNkR2x6amNCbmczei1nZWZaQkViTEJ3bjFXS3dwLThzMm9JT2RIZGRwdm9taHEzY3EteWIxYVNOaUhxbVA5U0g0QUdlOVduTHFFME1JNlFuLUh1UGM5TS1DRDYxc3NjQmlfR3NZUUIyb2Z2enFuNUZQeG5xOTAzcjVYVlQxNG1HQw?oc=5",
+        "date": "Mon, 21 Dec 2026 09:52:24 GMT",
+        "source": "Anadolu Ajansı",
+        "flag": "🔴⚫",
+        "lang": "tr",
+        "category": "corumsporhaber",
+        "feedImage": null,
+        "image": "https://upload.wikimedia.org/wikipedia/tr/3/37/%C3%87orum_FK.png"
+      },
+      {
+        "title": "Çorum FK sahasında dağıldı: Amedspor'dan kritik galibiyet",
+        "summary": "Çorum FK sahasında dağıldı: Amedspor'dan kritik galibiyet Mynet",
+        "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPRUdUc2c5MnRMd1gwMmh0VkV3WXl2cXpOYzJ4aWNFU2VBVzlkem5DRUR1U0s2U01hNThtOU5veHNYdUxsaFZLVUcxRjFDbGpDb0FZVnFSVXR1NE9RcGdkOGxIX3VyTVZSaTlXSHI4aHhtNF9iUDJJUVBaM3p2Y09CREx3MjUzSlNhRkl0NzdvckVIa3JDd1g1X3ZIWm5QbVY5MnJHQmw5NkhLSmFqSEloVmVnTXJXTG5NOGZUYlNYQ1UzVVRXcEI1ajRWWkxRc09QNm15ZXM5NG5Va3Fhd2MtTWxhS0pCVG5n?oc=5",
+        "date": "Fri, 11 Dec 2026 08:00:00 GMT",
         "source": "Mynet",
-        "flag": "🔴⚫",
-        "lang": "tr",
-        "category": "corumsporhaber",
-        "feedImage": null,
-        "image": "https://upload.wikimedia.org/wikipedia/tr/3/37/%C3%87orum_FK.png"
-      },
-      {
-        "title": "Trabzonspor Çorum FK MAÇ SONUCU - İşte TS Çorum maçı özeti ve golleri (Trendyol Süper Lig)",
-        "summary": "Trabzonspor Çorum FK MAÇ SONUCU - İşte TS Çorum maçı özeti ve golleri (Trendyol Süper Lig) Habertürk",
-        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNaW81RnRRNHlRVkRpaUhTU0gxTHZhaW5yQ3RpbUR2Ry1Td1IwaTRVMmtLT1VYN0p2b2t3dDJ0YlhTdGZOOHlFUTZwbnRsU200dTdHU2N5MmxTTGpmR1Q1X29TRzNRZTFKYVJGc2QyYWl4eGM4WXhqSU5TOElGN1FhTDg0a0V3c3ZQcE9XUTlZbk5iU1pUN3F4RlNLQWxwNGFtejVOVmlRSWxrdXY0dVVPd2taNFd5QXpJbEJDYlRBa3pkdmdWZG5GbnVlUWUzVldROTlRSml3?oc=5",
-        "date": "Sun, 06 Dec 2026 08:00:00 GMT",
-        "source": "Habertürk",
         "flag": "🔴⚫",
         "lang": "tr",
         "category": "corumsporhaber",
@@ -363,20 +363,86 @@
         "image": "https://upload.wikimedia.org/wikipedia/tr/3/37/%C3%87orum_FK.png"
       }
     ],
-    "milli": [],
-    "superlig": [
+    "milli": [
       {
-        "title": "Kayserispor Ömer Erdoğan ile anlaştı!",
-        "summary": "TFF 1. Lig ekiplerinden Kayserispor, Teknik Direktör Ömer Erdoğan ile anlaşmaya vardı",
-        "link": "https://www.hurriyet.com.tr/sporarena/kayserispor-omer-erdogan-ile-anlasti-43428203",
-        "date": "Sat, 26 Dec 2026 18:12:38 Z",
+        "title": "Galatasaray'ın Matvey Kislyak için yaptığı resmi teklif ortaya çıktı!",
+        "summary": "Bir süredir Aleksey Batrakov'un milli takımdan arkadaşı olan Matvey Kislyak için girişimlerde bulunan Galatasaray'ın Rus yıldız için kulübü CSKA Moskova'ya resmi teklifini yaptı. İşte detaylar...",
+        "link": "https://www.hurriyet.com.tr/sporarena/galatasarayin-matvey-kislyak-icin-yaptigi-resmi-teklif-ortaya-cikti-43428391",
+        "date": "Sun, 27 Dec 2026 06:49:00 Z",
         "source": "Hürriyet",
         "flag": "🇹🇷",
         "lang": "tr",
         "cat": "tr",
-        "feedImage": "https://image.hurimg.com/i/hurriyet/90/620x350/6b3003929a08a601f67d6b4a.jpg",
+        "feedImage": "https://image.hurimg.com/i/hurriyet/90/620x350/6b30b5079a08a601f67d6d1f.jpg",
+        "category": "milli",
+        "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b30b5079a08a601f67d6d1f.jpg"
+      }
+    ],
+    "superlig": [
+      {
+        "title": "Fenerbahçe transferi 'içeriden' yapıyor! Kerem Aktürkoğlu sürprizi",
+        "summary": "Fenerbahçe'de teknik direktör Emre Belözoğlu, Süper Lig'in 2. yarısı için yeni planlamalarda bulundu.",
+        "link": "https://www.hurriyet.com.tr/sporarena/fenerbahce-transferi-iceriden-yapiyor-kerem-akturkoglu-surprizi-43428697",
+        "date": "Sun, 27 Dec 2026 11:32:27 Z",
+        "source": "Hürriyet",
+        "flag": "🇹🇷",
+        "lang": "tr",
+        "cat": "tr",
+        "feedImage": "https://image.hurimg.com/i/hurriyet/90/620x350/6b30f716640bbb504c810c19.jpg",
         "category": "superlig",
-        "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b3003929a08a601f67d6b4a.jpg"
+        "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b30f716640bbb504c810c19.jpg"
+      },
+      {
+        "title": "Galatasaray'da ligin ilk bölümünde en çok kart gören oyuncular belli oldu",
+        "summary": "Trendyol Süper Lig'in ilk bölümünde Galatasaray'da en çok kart gören oyuncular Kolombiyalı Davinson Sanchez ile Macar Roland Sallai oldu.Devamı için tıklayınız",
+        "link": "https://www.sabah.com.tr/spor/futbol/2026/12/27/galatasarayda-ligin-ilk-bolumunde-en-cok-kart-goren-oyuncular-belli-oldu",
+        "date": "Sun, 27 Dec 2026 12:09:17 +0300",
+        "source": "Sabah Spor",
+        "flag": "🇹🇷",
+        "lang": "tr",
+        "cat": "tr",
+        "feedImage": "https://iasbh.tmgrup.com.tr/809d3f/1200/675/0/86/2048/1236?u=https://isbh.tmgrup.com.tr/sbh/2026/12/27/galatasarayda-ligin-ilk-bolumunde-en-cok-kart-goren-oyuncular-belli-oldu-1798362537399.jpg",
+        "category": "superlig",
+        "image": "https://iasbh.tmgrup.com.tr/809d3f/1200/675/0/86/2048/1236?u=https://isbh.tmgrup.com.tr/sbh/2026/12/27/galatasarayda-ligin-ilk-bolumunde-en-cok-kart-goren-oyuncular-belli-oldu-1798362537399.jpg"
+      },
+      {
+        "title": "Fenerbahçe'de ligin ilk bölümünün en hırçın oyuncusu Archie Brown",
+        "summary": "Trendyol Süper Lig'in ilk bölümünde Fenerbahçe'nin en \"hırçın\" futbolcusu Archie Brown oldu.Devamı için tıklayınız",
+        "link": "https://www.sabah.com.tr/spor/futbol/2026/12/27/fenerbahcede-ligin-ilk-bolumunun-en-hircin-oyuncusu-archie-brown",
+        "date": "Sun, 27 Dec 2026 12:07:22 +0300",
+        "source": "Sabah Spor",
+        "flag": "🇹🇷",
+        "lang": "tr",
+        "cat": "tr",
+        "feedImage": "https://iasbh.tmgrup.com.tr/a288d3/1200/675/0/61/2048/1213?u=https://isbh.tmgrup.com.tr/sbh/2026/12/27/fenerbahcede-ligin-ilk-bolumunun-en-hircin-oyuncusu-archie-brown-1798362433031.jpg",
+        "category": "superlig",
+        "image": "https://iasbh.tmgrup.com.tr/a288d3/1200/675/0/61/2048/1213?u=https://isbh.tmgrup.com.tr/sbh/2026/12/27/fenerbahcede-ligin-ilk-bolumunun-en-hircin-oyuncusu-archie-brown-1798362433031.jpg"
+      },
+      {
+        "title": "Ligin ilk bölümünde Beşiktaş'ın en hırçını Orkun Kökçü oldu",
+        "summary": "Trendyol Süper Lig'in ilk bölümünde Beşiktaş'ın en hırçın ismi olarak Orkun Kökçü öne çıktı.Devamı için tıklayınız",
+        "link": "https://www.sabah.com.tr/spor/futbol/2026/12/27/ligin-ilk-bolumunde-besiktasin-en-hircini-orkun-kokcu-oldu",
+        "date": "Sun, 27 Dec 2026 11:59:24 +0300",
+        "source": "Sabah Spor",
+        "flag": "🇹🇷",
+        "lang": "tr",
+        "cat": "tr",
+        "feedImage": "https://iasbh.tmgrup.com.tr/462bd1/1200/675/0/0/2048/1153?u=https://isbh.tmgrup.com.tr/sbh/2026/12/27/ligin-ilk-bolumunde-besiktasin-en-hircini-orkun-kokcu-oldu-1798361956649.jpg",
+        "category": "superlig",
+        "image": "https://iasbh.tmgrup.com.tr/462bd1/1200/675/0/0/2048/1153?u=https://isbh.tmgrup.com.tr/sbh/2026/12/27/ligin-ilk-bolumunde-besiktasin-en-hircini-orkun-kokcu-oldu-1798361956649.jpg"
+      },
+      {
+        "title": "Kasımpaşa'nın Süper Lig performansı",
+        "summary": "Kasımpaşa, Trendyol Süper Lig'de 2026-2027 sezonunun ilk bölümünü 28 puanla 7. sırada tamamladı.Devamı için tıklayınız",
+        "link": "https://www.sabah.com.tr/spor/futbol/2026/12/27/kasimpasanin-super-lig-performansi",
+        "date": "Sun, 27 Dec 2026 11:56:46 +0300",
+        "source": "Sabah Spor",
+        "flag": "🇹🇷",
+        "lang": "tr",
+        "cat": "tr",
+        "feedImage": "https://iasbh.tmgrup.com.tr/239ba3/1200/675/0/0/2048/1151?u=https://isbh.tmgrup.com.tr/sbh/2026/12/27/kasimpasanin-super-lig-performansi-1798361666283.jpg",
+        "category": "superlig",
+        "image": "https://iasbh.tmgrup.com.tr/239ba3/1200/675/0/0/2048/1151?u=https://isbh.tmgrup.com.tr/sbh/2026/12/27/kasimpasanin-super-lig-performansi-1798361666283.jpg"
       },
       {
         "title": "Onvo Antalyaspor-Trabzonspor maçının ardından flaş değerlendirme",
@@ -407,43 +473,56 @@
     ],
     "transfer": [
       {
-        "title": "Lukaku Fenerbahçe'den ayrılmayı planlıyor! İspanyol kulübü harekete geçti",
-        "summary": "Fenerbahçe'nin yaz transfer döneminde Napoli'den kadrosuna kattığı Romelu Lukaku için İspanya'dan sürpriz bir transfer iddiası gündeme geldi.",
-        "link": "https://www.hurriyet.com.tr/sporarena/lukaku-fenerbahceden-ayrilmayi-planliyor-ispanyol-kulubu-harekete-gecti-43428104",
-        "date": "Sat, 26 Dec 2026 15:38:08 Z",
+        "title": "Mithat Pala'dan transfer açıklaması: 'Görüşme gerçekleşecek!'",
+        "summary": "Çaykur Rizespor forması giyen Mithat Pala, hakkındaki transfer haberleriyle ilgili açıklamalarda bulundu.",
+        "link": "https://www.hurriyet.com.tr/sporarena/mithat-paladan-transfer-aciklamasi-gorusme-gerceklesecek-43428635",
+        "date": "Sun, 27 Dec 2026 10:27:00 Z",
         "source": "Hürriyet",
         "flag": "🇹🇷",
         "lang": "tr",
         "cat": "tr",
-        "feedImage": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2fdf5e9a08a601f67d6b02.jpg",
+        "feedImage": "https://image.hurimg.com/i/hurriyet/90/620x350/6b30e7429a08a601f67d6f00.jpg",
         "category": "transfer",
-        "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2fdf5e9a08a601f67d6b02.jpg"
+        "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b30e7429a08a601f67d6f00.jpg"
       },
       {
-        "title": "Fenerbahçe sağ bekte eski oyuncusuna yöneldi! Serbest kalma maddesi kullanılabilir",
-        "summary": "Ara transfer döneminde Nelson Semedo ile yollarını ayırarak sağ bek bölgesine yerli bir takviye yapmak isteyen Fenerbahçe, eski oyuncusunu gündemine aldı. İşte detaylar...",
-        "link": "https://www.hurriyet.com.tr/sporarena/fenerbahce-sag-bekte-eski-oyuncusuna-yoneldi-serbest-kalma-maddesi-kullanilabilir-43427924",
-        "date": "Sat, 26 Dec 2026 12:38:17 Z",
+        "title": "Kenan Yıldız adım adım PSG'ye gidiyor! İtalyanlar, Fransız devinin yaptığı teklifi duyurdu",
+        "summary": "Doue ve Kvaratskhelia'nın sezonu kapatmasının ardından kanat oyuncusu arayışlarını hızlandıran PSG, Kenan Yıldız için Juventus'a dev bir teklifte bulundu. Siyah-beyazlı kulübün istediği bonservis bedeli ile Fransız devinin yaptığı teklif arasındaki fark 20 milyon euroya kadar düştü. Milli futbolcu adım adım Fransız devine doğru gidiyor. İşte detaylar...",
+        "link": "https://www.hurriyet.com.tr/sporarena/kenan-yildiz-adim-adim-psgye-gidiyor-italyanlar-fransiz-devinin-yaptigi-teklifi-duyurdu-43428517",
+        "date": "Sun, 27 Dec 2026 08:57:00 Z",
         "source": "Hürriyet",
         "flag": "🇹🇷",
         "lang": "tr",
         "cat": "tr",
-        "feedImage": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2fb5379a08a601f67d6a9a.jpg",
+        "feedImage": "https://image.hurimg.com/i/hurriyet/90/620x350/6b30d2d89a08a601f67d6e33.jpg",
         "category": "transfer",
-        "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2fb5379a08a601f67d6a9a.jpg"
+        "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b30d2d89a08a601f67d6e33.jpg"
       },
       {
-        "title": "Rafael Leao, babasıyla davalık oldu! 'Mahkemede her şeyi delilleriyle kanıtlamak zorunda kalacak'",
-        "summary": "Galatasaray'ın Portekizli yıldızı Rafael Leao'nun babası Antonio Leao, oğlu ve ismini bilmediği eski bir menajeri tarafından iki milyon euroluk bir anlaşmazlık nedeniyle dava edildiğini açıkladı. İşte detaylar...",
-        "link": "https://www.hurriyet.com.tr/sporarena/rafael-leao-babasiyla-davalik-oldu-mahkemede-her-seyi-delilleriyle-kanitlamak-zorunda-kalacak-43427773",
-        "date": "Sat, 26 Dec 2026 10:00:00 Z",
+        "title": "Galatasaray'da sürpriz! Hedef Beşiktaş'ın eski golcüsü",
+        "summary": "Galatasaray, kısa süre önce Beşiktaş'ta forma giyen golcü futbolcunun transferini istiyor.",
+        "link": "https://www.hurriyet.com.tr/sporarena/galatasarayda-surpriz-hedef-besiktasin-eski-golcusu-43428405",
+        "date": "Sun, 27 Dec 2026 06:50:35 Z",
         "source": "Hürriyet",
         "flag": "🇹🇷",
         "lang": "tr",
         "cat": "tr",
-        "feedImage": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2f90049a08a601f67d6953.jpg",
+        "feedImage": "https://image.hurimg.com/i/hurriyet/90/620x350/6b30b4e4640bbb504c810b52.jpg",
         "category": "transfer",
-        "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2f90049a08a601f67d6953.jpg"
+        "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b30b4e4640bbb504c810b52.jpg"
+      },
+      {
+        "title": "Acun Ilıcalı'dan transfer sözleri! 'Başarı oranımız yüzde 100'",
+        "summary": "Hull City'nin sahibi Acun Ilıcalı, takımının başarısı hakkında açıklamalar yaptı.",
+        "link": "https://www.hurriyet.com.tr/sporarena/acun-ilicalidan-transfer-sozleri-basari-oranimiz-yuzde-100-43428387",
+        "date": "Sun, 27 Dec 2026 06:49:41 Z",
+        "source": "Hürriyet",
+        "flag": "🇹🇷",
+        "lang": "tr",
+        "cat": "tr",
+        "feedImage": "https://image.hurimg.com/i/hurriyet/90/620x350/6b30b4f49a08a601f67d6d1c.jpg",
+        "category": "transfer",
+        "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b30b4f49a08a601f67d6d1c.jpg"
       },
       {
         "title": "Barış Alper Yılmaz'ın babasından flaş transfer açıklaması!",
@@ -527,7 +606,7 @@
     "worldcup": [
       {
         "title": "2026'nın en iyi 100 erkek futbolcusu: verilerden öğrendiklerimiz",
-        "summary": "PSG ve İspanya öne geçiyor, Dünya Kupası'nın kült kahramanı sahneye çıkıyor - peki Premier Lig hakimiyetini kaybetmeye mi başlıyor? Harry Kane, Guardian'ın dünyadaki en iyi erkek futbolcusu. Ballon d'Or ya da Spoty'yi bir kenara bırakın, asıl mesele bu... Tıpkı Premier Lig'deki Arsenal gibi, Bayern Münih'in forvet oyuncusu da son üç yılda geride kaldı ve sonunda 2026'da birinciliği elde etti. Premier Lig hâlâ sıralamanın zirvesinde ama ilk 100'deki payı 2025'ten bu yana altı düştü ve ilk 25'teki temsili altıdan üçe düştü. Erling Haaland, turnuvada ilk 10'da yer alan tek isim ve 2027'nin sonunda hâlâ Manchester City'de olup olmayacağını kim bilebilir? En fazla paraya sahip olmak, İngiliz futboluna üst düzey elit yetenekleri tekeline alma konusunda ilahi bir hak vermedi. Okumaya devam edin...",
+        "summary": "PSG ve İspanya öne geçiyor, Dünya Kupası'nın kült kahramanı sahneye çıkıyor - peki Premier Lig hakimiyetini kaybetmeye mi başlıyor? Harry Kane, Guardian'ın dünyadaki en iyi erkek futbolcusu. Ballon d'Or'u ya da Spoty'yi bir kenara bırakın, asıl mesele bu... Tıpkı Premier Lig'deki Arsenal gibi, Bayern Münih'in forvet oyuncusu da son üç yılda sadece geride kaldı ve sonunda 2026'da birinciliği elde etti. Premier Lig hâlâ sıralamanın zirvesinde ama ilk 100'deki payı 2025'ten bu yana altı düştü ve ilk 25'teki temsili altıdan üçe düştü. Erling Haaland, turnuvada ilk 10'da yer alan tek isim ve 2027'nin sonunda hâlâ Manchester City'de olup olmayacağını kim bilebilir? En fazla paraya sahip olmak, İngiliz futboluna üst düzey elit yetenekleri tekeline alma konusunda ilahi bir hak vermedi. Okumaya devam edin...",
         "link": "https://www.theguardian.com/football/2026/dec/24/the-100-best-male-footballers-2026-what-we-learned-from-the-data",
         "date": "Thu, 24 Dec 2026 08:05:56 GMT",
         "source": "The Guardian",
@@ -542,7 +621,7 @@
     "magazine": [
       {
         "title": "Hull, Liverpool'a karşı tartışmalı ekolayzırla yenilmezlik serisini genişletti",
-        "summary": "Hull, Liverpool'la 1-1'lik tartışmalı bir beraberliğin ardından bu sezon Premier Lig'deki iç sahadaki yenilmezlik rekorunu genişletti.",
+        "summary": "Hull, Liverpool'la 1-1'lik tartışmalı bir beraberliğin ardından bu sezon Premier Lig'de iç sahadaki yenilmezlik rekorunu genişletti.",
         "link": "https://www.skysports.com/football/hull-city-vs-liverpool/report/559609",
         "date": "Sun, 26 Jul 2026 19:24:00 BST",
         "source": "Sky Sports",
@@ -555,6 +634,71 @@
       }
     ],
     "general": [
+      {
+        "title": "Manchester United - Nottingham Forest hazırlıkları, Palace ev sahibi Arsenal - maç günü canlı",
+        "summary": "⚽ Aksiyon öncesinde en son haberler ve röportajlar ⚽ İletişime geçin | Premier Lig tablosu | En çok gol atan oyuncu James Maddison'un gol atma formuna dönüşü Tottenham tarafından büyük ölçüde destekleniyor. Bournemouth bir galibiyet serisi daha yakaladı, bu sefer galibiyetsiz bir seri. Bu maç, Premier Lig'in bu sezon fantezi, yaratıcılık ve bireysel zeka konusunda yetersiz olduğu iddiasını güçlendiren bir maçtı. Her iki takım da son üçte birlik kısımda dağıldı ve düellolara ve çarpışmalara ağırlık verildi, ancak Spurs testi geçti. Jan Paul van Hecke ve Micky van de Ven arka alanda başarılıydı, Mateus Fernandes orta sahanın her yerindeydi ve Bournemouth'un gergin geçen son 20 dakikada etkisiz hale getirilmesiyle James Maddison'ın sert erken vuruşu, Spurs'un beş maçtaki ilk galibiyetini alması için yeterliydi. Burada 4-0'lık bir yenilgi, Fulham'ın dokuz lig maçında galibiyet alamadan çıktığı anlamına geliyor. Ve taç çizgisine doğru ilerleyen Arbeloa, kıyametin eşiğindeki menajerin tanıdık darmadağınık görünümüne, hüzünlü gözlerine ve sırılsıklam ceketine zaten sahipti. Maç sonrası basın toplantısında Arbeloa, \"Bir felsefemiz var, her zaman istediğimiz gibi oynarız, her zaman cesur olmaya çalışırız. Ve bunu bu gece yapmadık\" dedi.",
+        "link": "https://www.theguardian.com/football/live/2026/dec/27/manchester-united-v-nottingham-forest-buildup-palace-host-arsenal-matchday-live",
+        "date": "Sun, 27 Dec 2026 11:29:46 GMT",
+        "source": "The Guardian",
+        "flag": "🗞️",
+        "lang": "en",
+        "cat": "en",
+        "feedImage": "https://i.guim.co.uk/img/media/5c7617eb2fd1d2e66d8b52cc07acdbd10e3ae4bd/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=42c376b0285630f34f94246f75fe1a98",
+        "category": "general",
+        "image": "https://i.guim.co.uk/img/media/5c7617eb2fd1d2e66d8b52cc07acdbd10e3ae4bd/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=42c376b0285630f34f94246f75fe1a98"
+      },
+      {
+        "title": "İstanbul'da sahilde inanılmaz anlar! 'Bebek gitti'",
+        "summary": "Olay, saat 16.15 sıralarında Cibali Mahallesi'ndeki Şair Nedim Parkı'nda meydana geldi. Ailesiyle birlikte parka gezmeye gelen Dilan Mihrikala'nın 1 yaşındaki bebeği Erdem Uzda, henüz bilinmeyen nedenle bebek arabasıyla birlikte denize düştü. Anne ve yakınlarının çığlıklarını duyan Kadir Özkaya, hızla suya atlayarak bebeği denizden çıkardı. İhbar üzerine olay yerine sevk edilen sağlık ekipleri, ilk müdahaleyi yaptıktan sonra bebeği hastaneye kaldırdı. Tedavi altına alınan Erdem Uzda'nın bir süre suda nefessiz kaldığı ve hayati tehlikesinin devam ettiği öğrenildi. Fazla para iade edilsin! Apartman ve sitelerde gündemden düşmeyen sorun için yeni formül KURTARMA ANLARI KAMERADA Yaşananlar bir vatandaşın cep telefonu kamerasına yansıdı. Görüntülerde, Kadir Özkaya'nın bebeği kurtarma anları görülürken, yakınlarının da denizden çıkan Özkaya'ya sarıldıkları anlar yer aldı. Polis ekiplerinin olayla ilgili incelemesi sürüyor. Galatasaray'a Yunus Akgün için dev teklif! Yönetimin kararı belli oldu 'DENİZE ATLAYARAK BEBEĞİ ÇIKARDI' Olay sırasında çevrede bulunan Ahmet Gül, \"Aile bankta oturduruyordu. Bu sırada bebek arabası, Rüzgar mı sürükledi yoksa farklı bir nedenden dolayı mı kaydı bilmiyoruz. Bir anda denize doğru giderek suya düştü. Bir kişi kıyafetiyle denize atlayarak bebeği çıkarttı. Görenler panikleyerek 'Bebek gitti' diye bağırdı\" dedi.",
+        "link": "",
+        "date": "Sun, 27 Dec 2026 10:38:46  Z",
+        "source": "Milliyet",
+        "flag": "🇹🇷",
+        "lang": "tr",
+        "cat": "tr",
+        "feedImage": null,
+        "category": "general",
+        "image": "https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?w=1200&q=85"
+      },
+      {
+        "title": "Trabzonspor’un ilk yarısına damga vuran performanslar",
+        "summary": "Trabzonspor’da sezonun ilk yarısında sergiledikleri performansla Mohamed Salah, Wagner Pina, Chibuike Nwaiwu, Fabinho ve Ernest Muçi ön plana çıktı. Bordo mavili ekipte 14 gol ve 7 asistlik performansıyla...Devamı için tıklayınız",
+        "link": "https://www.sabah.com.tr/spor/futbol/2026/12/27/trabzonsporun-ilk-yarisina-damga-vuran-performanslar",
+        "date": "Sun, 27 Dec 2026 12:36:10 +0300",
+        "source": "Sabah Spor",
+        "flag": "🇹🇷",
+        "lang": "tr",
+        "cat": "tr",
+        "feedImage": "https://iasbh.tmgrup.com.tr/e364e0/1200/675/0/0/2048/1151?u=https://isbh.tmgrup.com.tr/sbh/2026/12/27/trabzonsporun-ilk-yarisina-damga-vuran-performanslar-1798364163499.jpg",
+        "category": "general",
+        "image": "https://iasbh.tmgrup.com.tr/e364e0/1200/675/0/0/2048/1151?u=https://isbh.tmgrup.com.tr/sbh/2026/12/27/trabzonsporun-ilk-yarisina-damga-vuran-performanslar-1798364163499.jpg"
+      },
+      {
+        "title": "Acun Ilıcalı'dan Fenerbahçe itirafı: Elimden ne geliyorsa yaparım",
+        "summary": "İngiltere Premier Lig ekiıbi Hull City'nin sahibi Acun Ilıcalı, takımı ve Fenerbahçe'ye dair samimi açıklamalarda bulundu. Fenerbahçe başkan adaylığı için de adı geçen Acun Ilıcalı, 'Fenerbahçe için elimden ne geliyorsa yaptım, yaparım' dedi.",
+        "link": "https://www.hurriyet.com.tr/sporarena/acun-ilicalidan-fenerbahce-itirafi-elimden-ne-geliyorsa-yaparim-43428543",
+        "date": "Sun, 27 Dec 2026 09:06:00 Z",
+        "source": "Hürriyet",
+        "flag": "🇹🇷",
+        "lang": "tr",
+        "cat": "tr",
+        "feedImage": "https://image.hurimg.com/i/hurriyet/90/620x350/6b30d491640bbb504c810ba8.jpg",
+        "category": "general",
+        "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b30d491640bbb504c810ba8.jpg"
+      },
+      {
+        "title": "Arsenal Crystal Palace'a konuk oluyor, Manchester United Nottingham Forest'ı ağırlıyor! Maçların heyecanı Misli'de",
+        "summary": "Premier Lig'in 17. haftasında Arsenal, deplasmanda Crystal Palace ile karşı karşıya gelecek. Manchester United ise evinde Nottingham Forest'ı ağırlayacak. Maçların heyecanı, canlı sohbet ile Misli'de yaşanacak.",
+        "link": "https://www.hurriyet.com.tr/sporarena/arsenal-crystal-palacea-konuk-oluyor-manchester-united-nottingham-foresti-agirliyor-maclarin-heyecani-mislide-43428532",
+        "date": "Sun, 27 Dec 2026 08:29:03 Z",
+        "source": "Hürriyet",
+        "flag": "🇹🇷",
+        "lang": "tr",
+        "cat": "tr",
+        "feedImage": "https://image.hurimg.com/i/hurriyet/90/620x350/6b30cc1a640bbb504c810b9a.jpg",
+        "category": "general",
+        "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b30cc1a640bbb504c810b9a.jpg"
+      },
       {
         "title": "Tartışmalı Hull ekolayzeri Liverpool ile beraberliği kazandı",
         "summary": "Hull City, Liverpool'la 1-1 berabere kaldı ve konuk takım Joe Gomez'e yapılan faul nedeniyle oyun durdurulduğu için bir anlığına on kişiyle savunma yapmak zorunda kalırken eşitlik golü geldi.",
@@ -596,7 +740,7 @@
       },
       {
         "title": "Mikel Arteta eğlendirmeyi hedefliyor ancak Arsenal'in savunmada 'tam kontrol'e ihtiyacı var",
-        "summary": "Lig liderlerinin Pazar günü Crystal Palace'ı ziyaret etmesinden bu yana Arsenal gol yemedi Mikel Arteta, her maçı 1-0 yerine 3-2 kazanmayı tercih edeceğini vurguladı ancak Arsenal'in son savunma performanslarını geliştirmesi gerektiğini kabul etti. Arsenal, Kasım ayının başından bu yana Hull'a karşı tüm müsabakalarda sekiz maçtır gol yemedi. Geçen sezon 27 lig golü yiyen sağlam savunma, 22 yıl sonra ilk kez şampiyon olmalarının temelini oluşturdu. Okumaya devam edin...",
+        "summary": "Arsenal, Kasım ayında lig liderlerinin Pazar günü Crystal Palace'ı ziyaret etmesinden bu yana gol yemedi Mikel Arteta, her maçı 1-0 yerine 3-2 kazanmayı tercih edeceği konusunda ısrar etti, ancak Arsenal'in son savunma performanslarını geliştirmesi gerektiğini de kabul etti. Arsenal, Kasım ayının başından bu yana Hull'a karşı tüm müsabakalarda sekiz maçtır gol yemedi. Geçen sezon 27 lig golü yiyen sağlam savunma, 22 yıl sonra ilk kez şampiyon olmalarının temelini oluşturdu. Okumaya devam edin...",
         "link": "https://www.theguardian.com/football/2026/dec/26/mikel-arteta-crystal-palace-arsenal-premier-league",
         "date": "Sat, 26 Dec 2026 22:30:33 GMT",
         "source": "The Guardian",
@@ -606,19 +750,6 @@
         "feedImage": "https://i.guim.co.uk/img/media/e379f4d73ed56bb3070d518b7279a6015f51b5ea/360_95_2886_2309/master/2886.jpg?width=140&quality=85&auto=format&fit=max&s=72f1a2719bc21c376530453a4a453afc",
         "category": "general",
         "image": "https://i.guim.co.uk/img/media/e379f4d73ed56bb3070d518b7279a6015f51b5ea/360_95_2886_2309/master/2886.jpg?width=140&quality=85&auto=format&fit=max&s=72f1a2719bc21c376530453a4a453afc"
-      },
-      {
-        "title": "Manchester City, Newcastle deplasmanında galip!",
-        "summary": "Premier Lig’in 17. haftasında Manchester City, Newcastle United deplasmanında 2-1 kazandı.Devamı için tıklayınız",
-        "link": "https://www.sabah.com.tr/spor/futbol/2026/12/26/manchester-city-newcastle-deplasmaninda-galip",
-        "date": "Sun, 27 Dec 2026 00:59:57 +0300",
-        "source": "Sabah Spor",
-        "flag": "🇹🇷",
-        "lang": "tr",
-        "cat": "tr",
-        "feedImage": "https://iasbh.tmgrup.com.tr/01275f/1200/675/0/0/2048/1151?u=https://isbh.tmgrup.com.tr/sbh/2026/12/27/manchester-city-newcastle-deplasmaninda-galip-1798322372706.jpg",
-        "category": "general",
-        "image": "https://iasbh.tmgrup.com.tr/01275f/1200/675/0/0/2048/1151?u=https://isbh.tmgrup.com.tr/sbh/2026/12/27/manchester-city-newcastle-deplasmaninda-galip-1798322372706.jpg"
       },
       {
         "title": "Hakem 'arka arkaya birçok hata yaptı' - Liverpool, Hull'un golüne kızdı",
@@ -634,7 +765,7 @@
         "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/da99/live/8a2091c0-016d-11f2-857b-116d6e26972c.jpg"
       },
       {
-        "title": "Liverpool'un son durumu: Carragher 'gülünç' Hull eşitliğine kızdı",
+        "title": "Liverpool'un son durumu: Carragher 'gülünç' Hull ekolayzırına kızdı",
         "summary": "",
         "link": "https://www.skysports.com/football/live-blog/12040/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
         "date": "Sat, 26 Dec 2026 21:04:00 GMT",
@@ -647,112 +778,8 @@
         "image": "https://e0.365dm.com/26/08/1600x900/skysports-liverpool-club-blog_7326701.jpg?20260820165421&amp;outputformat&#x3D;webp"
       },
       {
-        "title": "'Arka arkaya çok fazla hata' - Iraola, Liverpool kura çekiminde maliyetli hakem çağrısı üzerine",
-        "summary": "Liverpool patronu Andoni Iraola, Hull City'nin tartışmalı ekolayzırını atmadan önce Joe Gomez'in sahayı terk etmek zorunda kaldığı olayda hakem Darren England'ın \"arka arkaya birçok hata yaptığını\" söyledi.",
-        "link": "https://www.skysports.com/football/news/12040/13627721/hull-1-1-liverpool-joe-gomez-and-andoni-iraola-frustrated-at-injury-incident-that-cost-reds-win",
-        "date": "Sat, 26 Dec 2026 20:35:00 GMT",
-        "source": "Sky Sports",
-        "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-        "lang": "en",
-        "cat": "en",
-        "feedImage": null,
-        "category": "general",
-        "image": "https://e0.365dm.com/26/12/1600x900/skysports-joe-gomez-liverpool_7442162.jpg?20261226203354&amp;outputformat&#x3D;webp"
-      },
-      {
-        "title": "Ngumoha parlıyor ama Isak zayıf - Hull - Liverpool maçının oyuncu reytingleri",
-        "summary": "Premier Lig'de 1-1 berabere kalan Hull ve Liverpool oyuncuları nasıl değerlendirdi?",
-        "link": "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo?at_medium=RSS&at_campaign=rss",
-        "date": "Sat, 26 Dec 2026 19:34:43 GMT",
-        "source": "BBC Sport",
-        "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-        "lang": "en",
-        "cat": "en",
-        "feedImage": null,
-        "category": "general",
-        "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/fc89/live/64adb410-017a-11f2-b462-6bbda1ac84cb.jpg"
-      },
-      {
-        "title": "Galatasaray Madeş Mobilya, Spor Toto'ya takılmadı!",
-        "summary": "SMS Grup Efeler Ligi'nin 13. haftasında Galatasaray Madeş Mobilya, Spor Toto karşısında 3-2 kazandı.Devamı için tıklayınız",
-        "link": "https://www.sabah.com.tr/spor/tum-sporlar/2026/12/26/galatasaray-mades-mobilya-spor-totoya-takilmadi",
-        "date": "Sat, 26 Dec 2026 22:29:18 +0300",
-        "source": "Sabah Spor",
-        "flag": "🇹🇷",
-        "lang": "tr",
-        "cat": "tr",
-        "feedImage": "https://iasbh.tmgrup.com.tr/3feaa4/1200/675/0/0/2048/1152?u=https://isbh.tmgrup.com.tr/sbh/2026/12/26/galatasaray-mades-mobilya-spor-totoya-takilmadi-1798313352329.jfif",
-        "category": "general",
-        "image": "https://iasbh.tmgrup.com.tr/3feaa4/1200/675/0/0/2048/1152?u=https://isbh.tmgrup.com.tr/sbh/2026/12/26/galatasaray-mades-mobilya-spor-totoya-takilmadi-1798313352329.jfif"
-      },
-      {
-        "title": "Hull City, Liverpool ile puanları paylaştı!",
-        "summary": "Premier Lig’in 17. haftasında Hull City ile Liverpool arasındaki maçta kazanan çıkmadı.Devamı için tıklayınız",
-        "link": "https://www.sabah.com.tr/spor/futbol/2026/12/26/hull-city-liverpool-ile-puanlari-paylasti",
-        "date": "Sat, 26 Dec 2026 22:27:09 +0300",
-        "source": "Sabah Spor",
-        "flag": "🇹🇷",
-        "lang": "tr",
-        "cat": "tr",
-        "feedImage": "https://iasbh.tmgrup.com.tr/52f352/1200/675/0/0/2048/1151?u=https://isbh.tmgrup.com.tr/sbh/2026/12/26/hull-city-liverpool-ile-puanlari-paylasti-1798313222094.jpg",
-        "category": "general",
-        "image": "https://iasbh.tmgrup.com.tr/52f352/1200/675/0/0/2048/1151?u=https://isbh.tmgrup.com.tr/sbh/2026/12/26/hull-city-liverpool-ile-puanlari-paylasti-1798313222094.jpg"
-      },
-      {
-        "title": "Menajersiz Dundee hayati bir galibiyet elde etmek için St Mirren'ı geride bıraktı",
-        "summary": "Menajersiz Dundee, Dens Park'ta St Mirren'e karşı 3-2'lik hayati bir galibiyet elde etmek için arkadan geldi.",
-        "link": "https://www.skysports.com/football/dundee-vs-st-mirren/report/558448",
-        "date": "Sat, 26 Dec 2026 18:30:00 GMT",
-        "source": "Sky Sports",
-        "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-        "lang": "en",
-        "cat": "en",
-        "feedImage": null,
-        "category": "general",
-        "image": "https://e0.365dm.com/26/12/1600x900/skysports-ethan-hamilton-dundee_7442031.jpg?20261226182406&amp;outputformat&#x3D;webp"
-      },
-      {
-        "title": "Galatasaray için Paul Onuachu iddiası!",
-        "summary": "Galatasaray'ın, Trabzonspor forması giyen Nijeryalı golcü Paul Onuachu için harekete geçtiği iddia edildi.",
-        "link": "https://www.hurriyet.com.tr/sporarena/galatasaray-icin-paul-onuachu-iddiasi-43428193",
-        "date": "Sat, 26 Dec 2026 17:54:44 Z",
-        "source": "Hürriyet",
-        "flag": "🇹🇷",
-        "lang": "tr",
-        "cat": "tr",
-        "feedImage": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2fff369a08a601f67d6b34.jpg",
-        "category": "general",
-        "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2fff369a08a601f67d6b34.jpg"
-      },
-      {
-        "title": "3 büyüklerden peş peşe paylaşımlar! Beşiktaş, Galatasaray ve Fenerbahçe'nin mesajı ortaya çıktı",
-        "summary": "Galatasaray, Fenerbahçe ve Beşiktaş, 19.03, 19.05 ve 19.07'de yaptıkları paylaşımlarla dikkat çekti. Üç büyük kulübün aynı konsepti kullanmasının nedeni ortaya çıktı.",
-        "link": "https://www.hurriyet.com.tr/sporarena/3-buyuklerden-pes-pese-paylasimlar-besiktas-galatasaray-ve-fenerbahcenin-mesaji-ortaya-cikti-43428184",
-        "date": "Sat, 26 Dec 2026 17:36:34 Z",
-        "source": "Hürriyet",
-        "flag": "🇹🇷",
-        "lang": "tr",
-        "cat": "tr",
-        "feedImage": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2ffb1e9a08a601f67d6b25.jpg",
-        "category": "general",
-        "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2ffb1e9a08a601f67d6b25.jpg"
-      },
-      {
-        "title": "Brighton, Londra'da farklı kazandı! Ferdi Kadıoğlu...",
-        "summary": "Premier Lig'in 17. haftasında Brighton, deplasmanda Fulham'ı 4-0 mağlup etti.",
-        "link": "https://www.hurriyet.com.tr/sporarena/brighton-londrada-farkli-kazandi-ferdi-kadioglu-43428127",
-        "date": "Sat, 26 Dec 2026 17:15:21 Z",
-        "source": "Hürriyet",
-        "flag": "🇹🇷",
-        "lang": "tr",
-        "cat": "tr",
-        "feedImage": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2ff60b9a08a601f67d6b15.jpg",
-        "category": "general",
-        "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2ff60b9a08a601f67d6b15.jpg"
-      },
-      {
         "title": "Jack Hinshelwood, Brighton'ı zirvede ve Fulham'ı da kötü durumda tutuyor",
-        "summary": "Brighton'ın şimdiden 3-0 önde olduğu Craven Cottage'da bir saat geçmişken ve deplasman taraftarları neredeyse sessiz bir Boxing Day stadyumunda \"bu yıl beni gözyaşlarından kurtarmak için onu Fabian Hürzeler'e vereceğim\" ile biten bir şarkı söyleyerek eğlenirken, düşünceler Fulham'ın menajeri Álvaro Arbeloa'nın acil beklentilerine döndü. Burada 4-0'lık bir yenilgi, Fulham'ın dokuz lig maçında galibiyet alamadan çıktığı anlamına geliyor. Ve taç çizgisine doğru ilerleyen Arbeloa, kıyametin eşiğindeki menajerin tanıdık darmadağınık görünümüne, hüzünlü gözlerine ve sırılsıklam ceketine zaten sahipti. Maç sonrası basın toplantısında perili görünen Arbeloa, \"Bir felsefemiz var, her zaman istediğimiz gibi oynarız, her zaman cesur olmaya çalışırız. Ve bunu bu gece yapmadık\" dedi. \"İlk kez bu takımın benim takımım olmadığını ve bunların benim oyuncularım olmadığını hissettim.\" Çok geçmeden bu konuda haklı olabilir. Okumaya devam edin...",
+        "summary": "Brighton'ın şimdiden 3-0 önde olduğu Craven Cottage'da bir saat geçmişken ve deplasman taraftarları neredeyse sessiz bir Boxing Day stadyumunda \"bu yıl beni gözyaşlarından kurtarmak için onu Fabian Hürzeler'e vereceğim\" ile biten bir şarkı söyleyerek eğlenirken, düşünceler Fulham'ın menajeri Álvaro Arbeloa'nın acil beklentilerine döndü. Burada 4-0'lık bir yenilgi, Fulham'ın dokuz lig maçında galibiyet alamadan çıktığı anlamına geliyor. Ve taç çizgisine doğru ilerleyen Arbeloa, kıyametin eşiğindeki menajerin tanıdık darmadağınık görünümüne, hüzünlü gözlerine ve sırılsıklam ceketine zaten sahipti. Maç sonrası basın toplantısında perili görünen Arbeloa, \"Bir felsefemiz var, her zaman istediğimiz gibi oynarız, her zaman cesur olmaya çalışırız. Ve bunu bu gece yapmadık\" dedi. \"İlk kez buranın benim takımım olmadığını ve bunların benim oyuncularım olmadığını hissettim.\" Çok geçmeden bu konuda haklı olabilir. Okumaya devam edin...",
         "link": "https://www.theguardian.com/football/2026/dec/26/fulham-brighton-premier-league-match-report",
         "date": "Sat, 26 Dec 2026 17:13:45 GMT",
         "source": "The Guardian",
@@ -762,6 +789,58 @@
         "feedImage": "https://i.guim.co.uk/img/media/ef9f6d9b46077a23a8be09a57288199489f8955e/1457_186_832_665/master/832.jpg?width=140&quality=85&auto=format&fit=max&s=4b5e86343646351e7559157de2ef8873",
         "category": "general",
         "image": "https://i.guim.co.uk/img/media/ef9f6d9b46077a23a8be09a57288199489f8955e/1457_186_832_665/master/832.jpg?width=140&quality=85&auto=format&fit=max&s=4b5e86343646351e7559157de2ef8873"
+      },
+      {
+        "title": "Pochettino, Manchester United'ın Forest'la mücadelesinin mutlaka kazanılması gerektiğini söyledi",
+        "summary": "Baş antrenör, alt takımın ivme kazanması gerektiğini söylüyor 'Acı çekiyoruz, inanmaya devam etmek zor' Mauricio Pochettino, kulübü dipten kaldırmaya çalışırken Manchester United'ın Nottingham Forest ile karşılaşmasını \"mutlaka kazanılması gereken\" bir maç olarak nitelendirdi. United, Pazar günü Oliver Glasner'ın takımını ağırlayacak ve ardından üç gün sonra küme düşmedeki rakipleri Sunderland ile karşılaşacak, zira onlar yoğun bir fikstür dönemine girerken ivme kazanmayı hedefliyorlar. Pochettino performansında iyileşme kaydetti ancak altı Premier Lig maçında beş yenilgi aldı. Okumaya devam edin...",
+        "link": "https://www.theguardian.com/football/2026/dec/26/manchester-united-forest-must-win-pochettino-premier-league",
+        "date": "Sat, 26 Dec 2026 15:14:46 GMT",
+        "source": "The Guardian",
+        "flag": "🗞️",
+        "lang": "en",
+        "cat": "en",
+        "feedImage": "https://i.guim.co.uk/img/media/957466a6577ffacff816e05f7afdedb8587231b0/2388_549_5744_4595/master/5744.jpg?width=140&quality=85&auto=format&fit=max&s=9e9b70721f0635e91a74cbd9ac8bf075",
+        "category": "general",
+        "image": "https://i.guim.co.uk/img/media/957466a6577ffacff816e05f7afdedb8587231b0/2388_549_5744_4595/master/5744.jpg?width=140&quality=85&auto=format&fit=max&s=9e9b70721f0635e91a74cbd9ac8bf075"
+      },
+      {
+        "title": "Fenerbahçe'de Dzeko ve Tadic için neden veda töreni düzenlenmedi? İşte o flaş gerçek",
+        "summary": "Fenerbahçe'de Edin Dzeko ve Dusan Tadic için veda töreni düzenlenmemesi gündeme oturdu. Konuyla ilgili flaş gerçek ortaya çıktı. İşte detaylar...Devamı için tıklayınız",
+        "link": "https://www.fotomac.com.tr/fenerbahce/2025/05/31/fenerbahcede-dzeko-ve-tadic-icin-neden-veda-toreni-duzenlenmedi-iste-o-flas-gercek",
+        "date": "Sat, 31 May 2025 13:25:40 +0300",
+        "source": "Fotomaç",
+        "flag": "🇹🇷",
+        "lang": "tr",
+        "cat": "tr",
+        "feedImage": "https://iaftm.tmgrup.com.tr/590bc8/1200/675/0/33/559/348?u=https://iftm.tmgrup.com.tr/2025/05/31/fenerbahcede-dzeko-ve-tadic-icin-neden-veda-toreni-duzenlenmedi-iste-o-flas-gercek-1748687047041.jpg",
+        "category": "general",
+        "image": "https://iaftm.tmgrup.com.tr/590bc8/1200/675/0/33/559/348?u=https://iftm.tmgrup.com.tr/2025/05/31/fenerbahcede-dzeko-ve-tadic-icin-neden-veda-toreni-duzenlenmedi-iste-o-flas-gercek-1748687047041.jpg"
+      },
+      {
+        "title": "FENERBAHÇE HABERİ | Dusan Tadic İstanbul'dan ayrıldı!",
+        "summary": "Fenerbahçe'ye veda eden Dusan Tadic, İstanbul'dan ayrıldı. İşte detaylar... | Son dakika FB spor haberleriDevamı için tıklayınız",
+        "link": "https://www.fotomac.com.tr/fenerbahce/2025/05/31/fenerbahce-haberi-dusan-tadic-istanbuldan-ayrildi",
+        "date": "Sat, 31 May 2025 13:13:16 +0300",
+        "source": "Fotomaç",
+        "flag": "🇹🇷",
+        "lang": "tr",
+        "cat": "tr",
+        "feedImage": "https://iaftm.tmgrup.com.tr/465b43/1200/675/0/0/800/450?u=https://iftm.tmgrup.com.tr/2025/05/31/fenerbahce-haberi-dusan-tadic-istanbuldan-ayrildi-1748686987451.jpeg",
+        "category": "general",
+        "image": "https://iaftm.tmgrup.com.tr/465b43/1200/675/0/0/800/450?u=https://iftm.tmgrup.com.tr/2025/05/31/fenerbahce-haberi-dusan-tadic-istanbuldan-ayrildi-1748686987451.jpeg"
+      },
+      {
+        "title": "Fenerbahçe'ye veda eden Edin Dzeko İstanbul'dan ayrıldı",
+        "summary": "Gelecek sezon Fenerbahçe'de forma giymeyecek olan Edin Dzeko, bugün İstanbul'dan ayrıldı. İşte detaylar...Devamı için tıklayınız",
+        "link": "https://www.fotomac.com.tr/fenerbahce/2025/05/31/fenerbahceye-veda-eden-edin-dzeko-istanbuldan-ayrildi",
+        "date": "Sat, 31 May 2025 12:49:57 +0300",
+        "source": "Fotomaç",
+        "flag": "🇹🇷",
+        "lang": "tr",
+        "cat": "tr",
+        "feedImage": "https://iaftm.tmgrup.com.tr/0af459/1200/675/0/0/1280/720?u=https://iftm.tmgrup.com.tr/2025/05/31/fenerbahceye-veda-eden-edin-dzeko-istanbuldan-ayrildi-1748685266895.jpeg",
+        "category": "general",
+        "image": "https://iaftm.tmgrup.com.tr/0af459/1200/675/0/0/1280/720?u=https://iftm.tmgrup.com.tr/2025/05/31/fenerbahceye-veda-eden-edin-dzeko-istanbuldan-ayrildi-1748685266895.jpeg"
       }
     ]
   },
@@ -8769,28 +8848,11 @@
         "league": "SA",
         "leagueName": "Serie A",
         "leagueFlag": "🇮🇹",
-        "homeForm": [
-          "L",
-          "L",
-          "W",
-          "L",
-          "L"
-        ],
-        "awayForm": [
-          "W",
-          "L",
-          "L",
-          "W",
-          "D"
-        ],
-        "homeGoalAvg": "0.6",
-        "awayGoalAvg": "1.2",
-        "headToHead": {
-          "homeWins": 0,
-          "draws": 2,
-          "awayWins": 0,
-          "total": 10
-        },
+        "homeForm": null,
+        "awayForm": null,
+        "homeGoalAvg": null,
+        "awayGoalAvg": null,
+        "headToHead": null,
         "analysis": {
           "winProbability": {
             "home": 27,
@@ -8841,28 +8903,11 @@
         "league": "PL",
         "leagueName": "Premier League",
         "leagueFlag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-        "homeForm": [
-          "L",
-          "D",
-          "L",
-          "L",
-          "D"
-        ],
-        "awayForm": [
-          "D",
-          "L",
-          "L",
-          "L",
-          "L"
-        ],
-        "homeGoalAvg": "0.4",
-        "awayGoalAvg": "0.2",
-        "headToHead": {
-          "homeWins": 0,
-          "draws": 2,
-          "awayWins": 0,
-          "total": 9
-        },
+        "homeForm": null,
+        "awayForm": null,
+        "homeGoalAvg": null,
+        "awayGoalAvg": null,
+        "headToHead": null,
         "analysis": {
           "winProbability": {
             "home": 77,
@@ -8913,28 +8958,11 @@
         "league": "SA",
         "leagueName": "Serie A",
         "leagueFlag": "🇮🇹",
-        "homeForm": [
-          "W",
-          "W",
-          "L",
-          "D",
-          "L"
-        ],
-        "awayForm": [
-          "W",
-          "W",
-          "W",
-          "L",
-          "W"
-        ],
-        "homeGoalAvg": "1.2",
-        "awayGoalAvg": "1.8",
-        "headToHead": {
-          "homeWins": 0,
-          "draws": 2,
-          "awayWins": 0,
-          "total": 6
-        },
+        "homeForm": null,
+        "awayForm": null,
+        "homeGoalAvg": null,
+        "awayGoalAvg": null,
+        "headToHead": null,
         "analysis": {
           "winProbability": {
             "home": 34,
@@ -8985,28 +9013,11 @@
         "league": "FL1",
         "leagueName": "Ligue 1",
         "leagueFlag": "🇫🇷",
-        "homeForm": [
-          "L",
-          "D",
-          "L",
-          "W",
-          "W"
-        ],
-        "awayForm": [
-          "D",
-          "L",
-          "W",
-          "D",
-          "W"
-        ],
-        "homeGoalAvg": "1.0",
-        "awayGoalAvg": "1.6",
-        "headToHead": {
-          "homeWins": 0,
-          "draws": 2,
-          "awayWins": 0,
-          "total": 6
-        },
+        "homeForm": null,
+        "awayForm": null,
+        "homeGoalAvg": null,
+        "awayGoalAvg": null,
+        "headToHead": null,
         "analysis": {
           "winProbability": {
             "home": 41,
@@ -9057,22 +9068,10 @@
         "league": "BL1",
         "leagueName": "Bundesliga",
         "leagueFlag": "🇩🇪",
-        "homeForm": [
-          "L",
-          "L",
-          "L",
-          "D",
-          "W"
-        ],
-        "awayForm": [
-          "D",
-          "W",
-          "W",
-          "L",
-          "L"
-        ],
-        "homeGoalAvg": "1.6",
-        "awayGoalAvg": "2.0",
+        "homeForm": null,
+        "awayForm": null,
+        "homeGoalAvg": null,
+        "awayGoalAvg": null,
         "headToHead": null,
         "analysis": {
           "winProbability": {
@@ -9124,28 +9123,11 @@
         "league": "FL1",
         "leagueName": "Ligue 1",
         "leagueFlag": "🇫🇷",
-        "homeForm": [
-          "L",
-          "W",
-          "W",
-          "D",
-          "D"
-        ],
-        "awayForm": [
-          "L",
-          "L",
-          "W",
-          "W",
-          "W"
-        ],
-        "homeGoalAvg": "1.8",
-        "awayGoalAvg": "1.4",
-        "headToHead": {
-          "homeWins": 0,
-          "draws": 0,
-          "awayWins": 0,
-          "total": 10
-        },
+        "homeForm": null,
+        "awayForm": null,
+        "homeGoalAvg": null,
+        "awayGoalAvg": null,
+        "headToHead": null,
         "analysis": {
           "winProbability": {
             "home": 40,
@@ -9196,28 +9178,11 @@
         "league": "PL",
         "leagueName": "Premier League",
         "leagueFlag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-        "homeForm": [
-          "W",
-          "L",
-          "L",
-          "D",
-          "D"
-        ],
-        "awayForm": [
-          "L",
-          "W",
-          "D",
-          "W",
-          "L"
-        ],
-        "homeGoalAvg": "0.8",
-        "awayGoalAvg": "1.0",
-        "headToHead": {
-          "homeWins": 0,
-          "draws": 1,
-          "awayWins": 0,
-          "total": 10
-        },
+        "homeForm": null,
+        "awayForm": null,
+        "homeGoalAvg": null,
+        "awayGoalAvg": null,
+        "headToHead": null,
         "analysis": {
           "winProbability": {
             "home": 37,
@@ -9268,28 +9233,11 @@
         "league": "BL1",
         "leagueName": "Bundesliga",
         "leagueFlag": "🇩🇪",
-        "homeForm": [
-          "W",
-          "W",
-          "W",
-          "W",
-          "W"
-        ],
-        "awayForm": [
-          "W",
-          "W",
-          "L",
-          "L",
-          "D"
-        ],
-        "homeGoalAvg": "3.2",
-        "awayGoalAvg": "1.2",
-        "headToHead": {
-          "homeWins": 0,
-          "draws": 3,
-          "awayWins": 0,
-          "total": 10
-        },
+        "homeForm": null,
+        "awayForm": null,
+        "homeGoalAvg": null,
+        "awayGoalAvg": null,
+        "headToHead": null,
         "analysis": {
           "winProbability": {
             "home": 67,
@@ -9340,28 +9288,11 @@
         "league": "SA",
         "leagueName": "Serie A",
         "leagueFlag": "🇮🇹",
-        "homeForm": [
-          "D",
-          "D",
-          "W",
-          "W",
-          "W"
-        ],
-        "awayForm": [
-          "W",
-          "D",
-          "D",
-          "L",
-          "L"
-        ],
-        "homeGoalAvg": "1.8",
-        "awayGoalAvg": "1.4",
-        "headToHead": {
-          "homeWins": 0,
-          "draws": 1,
-          "awayWins": 0,
-          "total": 10
-        },
+        "homeForm": null,
+        "awayForm": null,
+        "homeGoalAvg": null,
+        "awayGoalAvg": null,
+        "headToHead": null,
         "analysis": {
           "winProbability": {
             "home": 62,
@@ -9412,28 +9343,11 @@
         "league": "SA",
         "leagueName": "Serie A",
         "leagueFlag": "🇮🇹",
-        "homeForm": [
-          "W",
-          "L",
-          "W",
-          "L",
-          "W"
-        ],
-        "awayForm": [
-          "L",
-          "L",
-          "D",
-          "L",
-          "W"
-        ],
-        "homeGoalAvg": "2.4",
-        "awayGoalAvg": "0.8",
-        "headToHead": {
-          "homeWins": 0,
-          "draws": 2,
-          "awayWins": 0,
-          "total": 10
-        },
+        "homeForm": null,
+        "awayForm": null,
+        "homeGoalAvg": null,
+        "awayGoalAvg": null,
+        "headToHead": null,
         "analysis": {
           "winProbability": {
             "home": 74,
@@ -9484,28 +9398,11 @@
         "league": "FL1",
         "leagueName": "Ligue 1",
         "leagueFlag": "🇫🇷",
-        "homeForm": [
-          "L",
-          "W",
-          "L",
-          "W",
-          "L"
-        ],
-        "awayForm": [
-          "W",
-          "W",
-          "L",
-          "D",
-          "W"
-        ],
-        "homeGoalAvg": "1.0",
-        "awayGoalAvg": "1.4",
-        "headToHead": {
-          "homeWins": 0,
-          "draws": 4,
-          "awayWins": 0,
-          "total": 10
-        },
+        "homeForm": null,
+        "awayForm": null,
+        "homeGoalAvg": null,
+        "awayGoalAvg": null,
+        "headToHead": null,
         "analysis": {
           "winProbability": {
             "home": 32,
