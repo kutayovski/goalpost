@@ -1,12 +1,84 @@
 {
-  "updatedAt": "2026-12-30T03:21:00.780Z",
+  "updatedAt": "2026-12-30T12:38:04.618Z",
   "news": {
     "corumsporhaber": [
       {
+        "title": "Çorum FK’nın rakibi sportif direktörünü buldu",
+        "summary": "Çorum FK’nın rakibi sportif direktörünü buldu Çorum Haber Gazetesi",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE04SEY0VzFEV0NpUFV0MlpRYnJyWWZubWdFT3c5TXlESzlCTUYtYVcydnU0cUdaNUxkeDk2c3BlWTIzOURsTmoySk5vUElxbW56Yi13NHF3c3dsNTZOM2RCRTdfdjZzT3hEUFFDT1NuTHF6TkJHRHc?oc=5",
+        "date": "Wed, 30 Dec 2026 11:37:00 GMT",
+        "source": "Çorum Haber Gazetesi",
+        "flag": "🔴⚫",
+        "lang": "tr",
+        "category": "corumsporhaber",
+        "feedImage": null,
+        "image": "https://upload.wikimedia.org/wikipedia/tr/3/37/%C3%87orum_FK.png"
+      },
+      {
+        "title": "Çorum FK'dan kiralık olarak gitmişti, kulübü geri bırakmıyor",
+        "summary": "Çorum FK'dan kiralık olarak gitmişti, kulübü geri bırakmıyor Çorum Hakimiyet",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZGJENGFqNkRCV3ZpR2NpeUpWSE5sUkN5WXFIM1UyU1ZmMFlJSVJaSWpjaWhJYTBVNkkxTGFGdDRfWWZNVFlzTkxzVzBqRmdxRjltdXVBSEVTVUV4M2VWLVFhd09Wa3hBRGF0U3poN0dzSHkwa1pZLV9rM0VDMFZld3VZUWhsUkNqMHRaVnI0Wk81ZTQ?oc=5",
+        "date": "Wed, 30 Dec 2026 11:20:00 GMT",
+        "source": "Çorum Hakimiyet",
+        "flag": "🔴⚫",
+        "lang": "tr",
+        "category": "corumsporhaber",
+        "feedImage": null,
+        "image": "https://upload.wikimedia.org/wikipedia/tr/3/37/%C3%87orum_FK.png"
+      },
+      {
+        "title": "Fatih Tekke’ye Sürpriz Talip! Yeni Takımı Belli Oluyor mu?",
+        "summary": "Fatih Tekke’ye Sürpriz Talip! Yeni Takımı Belli Oluyor mu? HaberTS",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNa2dCazY3aHI3OE9pUUU4MkRFWWZ3cnduQVFtLUcwWUZ6S2VrWVhodXBSOVZ0V0c4M1JnZDFpMm5JSHpOdmVrVnpXVTNOUTNMVk9mcGZOT1JoQTJXai1oQlk2MGNMRDEyVW93VXRvQmo0RmJET0R0ZHhSOVRXZG9rTTlqSXo0QQ?oc=5",
+        "date": "Wed, 30 Dec 2026 10:02:00 GMT",
+        "source": "HaberTS",
+        "flag": "🔴⚫",
+        "lang": "tr",
+        "category": "corumsporhaber",
+        "feedImage": null,
+        "image": "https://upload.wikimedia.org/wikipedia/tr/3/37/%C3%87orum_FK.png"
+      },
+      {
+        "title": "Görüşmeler başladı! Fatih Tekke Süper Lig'e geri dönüyor!",
+        "summary": "Görüşmeler başladı! Fatih Tekke Süper Lig'e geri dönüyor! Fotospor",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQUR2eGRDeEVJZTNLZmtCS0NTWGZGcFhpN2xzWmR2VWo1VWcyclFwVmFDUGl6UkVLTDZWSUVqcUtSb3BtMDZpbjgySENCdXNZU1lGRy1EN1VubU5Zd0FPWnhrNm5PQmRIMWc3cG1obXJhQ1lsTkNZWWd2V1RmTzByeGNnU0FBc1pWbXNMNEg3ekFZWFlUX1UtaUE2U3pNTU40UjBVYy1CS1Z0NHhud3c?oc=5",
+        "date": "Wed, 30 Dec 2026 09:28:30 GMT",
+        "source": "Fotospor",
+        "flag": "🔴⚫",
+        "lang": "tr",
+        "category": "corumsporhaber",
+        "feedImage": null,
+        "image": "https://upload.wikimedia.org/wikipedia/tr/3/37/%C3%87orum_FK.png"
+      },
+      {
+        "title": "Fatih Tekke’nin yeni adresi belli oluyor! Görüşmeler başladı",
+        "summary": "Fatih Tekke’nin yeni adresi belli oluyor! Görüşmeler başladı Haber61",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWFhWZGlvNG0wUkFFY053THhqRHhPeVBhVTk5bzh1NTVWMW9LcFpINUtvUjJaTE53WjAwazUwOVRXNk4tREktTWhlTEhKNHBxNVhkTVNQSUpXV1Zhd3F2d1dIY3Y2M1hOQWRLN3U0Y1M2ZVBqRGx1bG5uSnBYZ0N3dHB3Qk0tSnNWenJmT3dTRXloanNSdk1NQjNOcw?oc=5",
+        "date": "Wed, 30 Dec 2026 08:01:04 GMT",
+        "source": "Haber61",
+        "flag": "🔴⚫",
+        "lang": "tr",
+        "category": "corumsporhaber",
+        "feedImage": null,
+        "image": "https://upload.wikimedia.org/wikipedia/tr/3/37/%C3%87orum_FK.png"
+      },
+      {
+        "title": "Çorum’da yasin sesleri",
+        "summary": "Çorum’da yasin sesleri Fotomaç",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE50NDhxbS1WbDkwTWJDWjE3SmNNMzBabGxmTHhHeU5EY1V1TTVFMkgzcGhDN0kzYkJYTjVndDE5dkMxYzEzcUhsVzhlV2lVQlZ4VWo3X0NIMXdSdEJzbFpqZUd3NHRxNmdJcnhXZTFKcVZKZXMxRjE40gF8QVVfeXFMUEp6TFRvMlg1TFpOLWlkQzQzV3dJS0dQYUF6RnlPNV9CZ2xWUTJJemJtQ2ItNTlrd011LVZScEZpN0loSGdjc1R4TC14SjcxdjkycjVjY0lwZnZPeUV2X09BZmNBeHVKVmJpMnh3clFDR1NGcVRfT3BJeFc2TQ?oc=5",
+        "date": "Wed, 30 Dec 2026 03:50:23 GMT",
+        "source": "Fotomaç",
+        "flag": "🔴⚫",
+        "lang": "tr",
+        "category": "corumsporhaber",
+        "feedImage": null,
+        "image": "https://upload.wikimedia.org/wikipedia/tr/3/37/%C3%87orum_FK.png"
+      },
+      {
         "title": "Erzurumspor FK - A. Çorum FK 30 Aralık 2026 - Saat Kaçta Başlıyor? - TV Rehberi",
         "summary": "Erzurumspor FK - A. Çorum FK 30 Aralık 2026 - Saat Kaçta Başlıyor? - TV Rehberi Hürriyet",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQM0trQ2tNSE91X0ZONlBQWlNFY2pqZS1mQi1pYTU0NzIyNmwxUTBZcWZvVjRGQzNybUVHWkxPMEpzS1ZHeUdJWUE1RTNRbjZGVGVVOXF2Q1RBWHpQcHNNcUUydEpUbzdDLVNIZU1lRm1IcmNiWnRlMGhBU3dqV0Zac2hEQlBvNmdKaUY2bVdhX2hBUQ?oc=5",
-        "date": "Wed, 30 Dec 2026 01:22:58 GMT",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcnNSVFFWdFhkS1pESHp1SFExVVdNV0M5STRoQkVoWHdISzg5SVF3akk1alB5eXlDYXBvZkRIOU5IN0dETnJsVVowVnZOSTdkSEY4WHgxbTdiQ1ROdlZKdVRNSTR3RjZHa1NkX3RBZmpCaV9fYTJYTllqeGU1UGdSLUJDN2w4anBoZDB2V05NRm1hUQ?oc=5",
+        "date": "Wed, 30 Dec 2026 03:21:53 GMT",
         "source": "Hürriyet",
         "flag": "🔴⚫",
         "lang": "tr",
@@ -27,18 +99,6 @@
         "image": "https://upload.wikimedia.org/wikipedia/tr/3/37/%C3%87orum_FK.png"
       },
       {
-        "title": "Çorum FK'de sportif direktörlüğe Musa Mert Çetin getirildi",
-        "summary": "Çorum FK'de sportif direktörlüğe Musa Mert Çetin getirildi Habertürk",
-        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUzg5akgxQ3ZJYjBkcHFyemUyZUxaVE85dmdiRWlPVnNzU2ZYVlBDU3BGdEVNdDg4MXduX2tLcy13NFByRDZQblFvcDk1TkRRN1dFUG8yQ2MxMC1HVWlPZGpMZERUTjdTb0JVc3RhVkM0YWNraXRGdGh4T0xYSTRfdmp3ODZEZlY4Z0FrYXU2RzN6MGo2VWpsQUZYR21aV2xyVE43VGdZOEJyYXQ5S0VXUDRWOGQ4NnRuRWRYcw?oc=5",
-        "date": "Tue, 29 Dec 2026 19:35:00 GMT",
-        "source": "Habertürk",
-        "flag": "🔴⚫",
-        "lang": "tr",
-        "category": "corumsporhaber",
-        "feedImage": null,
-        "image": "https://upload.wikimedia.org/wikipedia/tr/3/37/%C3%87orum_FK.png"
-      },
-      {
         "title": "Rota Fatih Tekke ye çevrildi Görüşmeler başladı",
         "summary": "Rota Fatih Tekke ye çevrildi Görüşmeler başladı beinsports.com.tr",
         "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcEtZb1JtR0ZSYWpDblRzWXV5ZkJ4X0p6eVZaODQ2VXVJaW9HbjhfRm5WenhLTnZvNURoZ2dYMHlzMmNrRnFvOVl5THFjOUFBMTBXMlBKaWtmMlkxeUd2OTl0QlV0aGhkbk1McEUwU2Rvb1haWWxZbW40ZVV1UFhnd0NFYmTSAYwBQVVfeXFMTkRpdEE0cWxtM0VPLXFabUJCSEFVTVpjR3BRMlZlbGZxejNETGtJc29UcVdSMDh1SzZEQTg0cE1BeHFiX3AtQlNtQW1ROXZIdHo4SkUyOENtTnp0ektCTTdibnRJalBLZW1Yb2hPVWdtMXhkMFZCVzVoZ1RjTkh4Y21iYklYVmcyQkFlVFE?oc=5",
@@ -51,20 +111,8 @@
         "image": "https://upload.wikimedia.org/wikipedia/tr/3/37/%C3%87orum_FK.png"
       },
       {
-        "title": "Arca Çorum FK’de sportif direktörlük görevine Musa Mert Çetin getirildi",
-        "summary": "Arca Çorum FK’de sportif direktörlük görevine Musa Mert Çetin getirildi 12punto",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNi1sVUZJdlN2MDJKdjgtc3dCekhfM29SLXVCdFpXSjJKTFN0RndHTmdVOEZIaGFIN3dmbVRTc0N3RUpWdEVpTGxUX0xPU01zVTlhN19kcU9mNXlCcV9EdVdfeHV6QUY2WlkzNFlTM0R6VkZhcVRSTjhVVDJtb0RVbmlYTnFXNHBQNExUTmFVYjVNUGduUm8wWnFsT2lNQktqUUN5QWRoT3c?oc=5",
-        "date": "Tue, 29 Dec 2026 18:57:20 GMT",
-        "source": "12punto",
-        "flag": "🔴⚫",
-        "lang": "tr",
-        "category": "corumsporhaber",
-        "feedImage": null,
-        "image": "https://upload.wikimedia.org/wikipedia/tr/3/37/%C3%87orum_FK.png"
-      },
-      {
         "title": "Çorum FK'da sportif direktörlüğe Mert Çetin getirildi",
-        "summary": "Çorum FK'da sportif direktörlüğe Mert Çetin getirildi Haber 7 Çorum FK'nın yeni sportif direktörü Mert Çetin oldu - Adana Demirspor - Spor Haberleri Milliyet Terim'in en yakınındaydı: Çorum FK'dan Musa Mert Çetin kararı Odatv",
+        "summary": "Çorum FK'da sportif direktörlüğe Mert Çetin getirildi Haber 7",
         "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQTJMWE9ndjFXMnBvaHd3TXAwTDlOSWRfcmlrdzZZcTZGbWk1dkJzb3Itc0I5bWE3U1hIQ2hYcE9oRDdqMmVkNWF3dTdHWENLbDVIYlZTZXRRVERYZU1qaGE2T05MRVpialRYTVpNNnlBV0c4SDVfeTdVcVdUWHZJZTVBLUpBbUVkRFRjZl9kc0p4OGVDV295NXlUZXVDZ0pMNFHSAagBQVVfeXFMUFhNblAwNXVQZmlGVFBDT29UMDJBX0xyMkFMRW5lUG82OXgzX0V5UW9ac2J2MUItcE16QWdzLTVTVFZoNXNUak1NZVo5d0RULTlVbHFvVzVTTmYyN0YzV19mWjJ1OUtwcDhEM3J5ai1SdlBsOVlWcjg3YVhlT0tzam5ZWHdGQmRvUWdTa21ycnlzc2N5WXl0RkY5aFAwbTU2dDMxOW5kWGcz?oc=5",
         "date": "Tue, 29 Dec 2026 18:51:00 GMT",
         "source": "Haber 7",
@@ -111,35 +159,11 @@
         "image": "https://upload.wikimedia.org/wikipedia/tr/3/37/%C3%87orum_FK.png"
       },
       {
-        "title": "Yıllarca Galatasaray'ın tercümanıydı, Çorum FK sportif direktör yaptı",
-        "summary": "Yıllarca Galatasaray'ın tercümanıydı, Çorum FK sportif direktör yaptı Nefes Gazetesi",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNEE1RVQtUGZWVG85Wk5sMlZhUl9UX2JQajlNYjl6ZGE0cjA1bm5jZ1R6eEk5ckpOUVBBQU5ZOXJ3SFBuaUJMM1d4ZlU3bmRwT21sZUgwZ1kwVmNwamN0aWxZaHd6UEVmZnVuOEZRcTR3UDNZTTVfUHhTSGZsRzlnb3h0dXpEUGNweWpGbVI4ajJ5ZlJyano1aDdfZXRsSUxv?oc=5",
-        "date": "Tue, 29 Dec 2026 18:25:34 GMT",
-        "source": "Nefes Gazetesi",
-        "flag": "🔴⚫",
-        "lang": "tr",
-        "category": "corumsporhaber",
-        "feedImage": null,
-        "image": "https://upload.wikimedia.org/wikipedia/tr/3/37/%C3%87orum_FK.png"
-      },
-      {
         "title": "Çorum FK'nın yeni sportif direktörü belli oldu",
         "summary": "Çorum FK'nın yeni sportif direktörü belli oldu TRTSpor",
         "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbXNiMWRCUzVhOVlZSGpaanhEMkRLb1NtYXlFeGJUZ3ExclcyOHYtYmdObWlJNHhLTG81X0hlUXdHRW5vcjk3UGlRTXk5VF9vVW9lNW5QUFl0SkRLMW16b3RxQUgycUVpbHFHQkdOMm9kMVZqRXNpbkc0eTJWbEJubmxNandxS0ZEaDh1cVFEVUp5SUJQaWRDZHpR?oc=5",
         "date": "Tue, 29 Dec 2026 18:24:06 GMT",
         "source": "TRTSpor",
-        "flag": "🔴⚫",
-        "lang": "tr",
-        "category": "corumsporhaber",
-        "feedImage": null,
-        "image": "https://upload.wikimedia.org/wikipedia/tr/3/37/%C3%87orum_FK.png"
-      },
-      {
-        "title": "Musa Mert Çetin, Çorum FK'nın yeni sportif direktörü oldu - STAR",
-        "summary": "Musa Mert Çetin, Çorum FK'nın yeni sportif direktörü oldu STAR - Haberler",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaUlGZ0dKRE5HelBuaGlOVjg1RXZ4YjRPVS1ILTJ1TGo0Qnp1UVpqczFTa0NiaXNKdmR1T2JrbGxIa0wtaTFlVngyOFpiZjBwMmR4TFBQYVdzS2p5SWRDTW0xUXV1VlpwazVLb2ZpQ1hVZEhqRTVfZTNsZWVPSC1FRUxENFVGckxqc0FmR1BmeDJab2FieHV3MlJCbWhNazkw0gGjAUFVX3lxTE5zX3Q1U1ExdE9yVGp0SnFjbHB6ZXRPbERqZFVuQUMzbmhGbTh4VzBUR2Jmc0hjMmRfMXRUeEk2dkFZMHR2OEd4MjRvRnphS1pJbVdjZGp2a0xDRG5GY3Rpc05JODJKc01mT3R0SVhQb1ktTmxYUEZ2N3ZDei1zbXNBNklCYlFGWk1WbnBndnE2cXZpNDVkS0ZZS292Z1p3R3JCbnc?oc=5",
-        "date": "Tue, 29 Dec 2026 18:20:00 GMT",
-        "source": "Haberler",
         "flag": "🔴⚫",
         "lang": "tr",
         "category": "corumsporhaber",
@@ -160,7 +184,7 @@
       },
       {
         "title": "Çorum FK'nın sportif direktörlüğüne sürpriz isim",
-        "summary": "Çorum FK'nın sportif direktörlüğüne sürpriz isim Sözcü Gazetesi",
+        "summary": "Çorum FK'nın sportif direktörlüğüne sürpriz isim Sözcü Gazetesi Çorum FK'nın yeni sportif direktörü Mert Çetin oldu - Adana Demirspor - Spor Haberleri Milliyet Terim'in en yakınındaydı: Çorum FK'dan Musa Mert Çetin kararı Odatv",
         "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeC1fZmlGRkZXM3RVYWQzUThBVFdLa3RsWmJ5Slg3bkNpQlNwX2RCNV9neVAtMHI2bGVCRHBLcmZZcTJqV1EzUGhKZEdjd243UTFucjNiMEUwVlRNcXBJTWdhYUxoOFowSGFDMERHZUh2UVRsVS04V2FNMUJZc041OHpQYXRtZlZId0FB?oc=5",
         "date": "Tue, 29 Dec 2026 18:17:00 GMT",
         "source": "Sözcü Gazetesi",
@@ -171,11 +195,11 @@
         "image": "https://upload.wikimedia.org/wikipedia/tr/3/37/%C3%87orum_FK.png"
       },
       {
-        "title": "Türk futbolunun Mourinho'su: Terim'in tercümanı Çorum FK'nın başına",
-        "summary": "Türk futbolunun Mourinho'su: Terim'in tercümanı Çorum FK'nın başına Fotospor",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdFMwakdfekFtQW4ySWJ2N2NGUFZVSmNQMlpreWU0Y0JkSW5vX1hEdkc4RTVWWEkzQjZER2FCUzc5aEtfeFRDdXNBZ01TQWhLcVhuY1lGelJhTkxqYmpyLXZvY1ktbWhBcWxrQVVGcFkxc2Z6RVpCWXlwMWZxdjJfNGNhRWVUODFfQVJyRUJoWG0zRHo4SmZNZWZQZ1c1QzQ3WHVtN05jZ1BsY1I2ejZJYlp6UW44cUJrUVE?oc=5",
-        "date": "Tue, 29 Dec 2026 17:53:15 GMT",
-        "source": "Fotospor",
+        "title": "Çorum FK'de sportif direktörlük görevine Musa Mert Çetin getirildi",
+        "summary": "Çorum FK'de sportif direktörlük görevine Musa Mert Çetin getirildi NTVSpor",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQlpIMGJQUjFDeUlUVlQ4M1ZoTTYyR3RseS10cllCQ01PakxROHFScDFnS01FSkltS3VtWWpzS1MwNnJQcHZUYXpkd2VVRG80SVVzRzJRS3ZSemlIRllacS0wYUNOUUNFWDlmaW5tYXhZRUxUeG1pbXBDUFRaelFENzJwd29Qb1QxR0NEVUFPZ0I4d213aFdUZW93V185bkxyTUxORGxR0gGrAUFVX3lxTE5DeWRXT1lTMXBZcGE4NExhRlpBSGhsWkR3MXpzQlQ4aENKcldlTXFvbTBPeFpUdmZpYlNkZFJBaHZDTDA0d3o0N2RZbDFCcEx4SmR2NGVPV0prenVzSlpsOG13TXBiSU5SSng2STItOERFdHJwMG5oVkdjOUc3Q2dWYm56QXNGVUd1aHoxWHJlSDdzSXBRS0Q4aHdadEJ6MEYxMjlFZFdxSm9Scw?oc=5",
+        "date": "Tue, 29 Dec 2026 18:02:00 GMT",
+        "source": "NTVSpor",
         "flag": "🔴⚫",
         "lang": "tr",
         "category": "corumsporhaber",
@@ -269,21 +293,9 @@
       {
         "title": "Arca Çorum FK de Fatih Tekke sesleri",
         "summary": "Arca Çorum FK de Fatih Tekke sesleri beinsports.com.tr",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBHZ0pEbzZGZndFbUV6dDdiQXpEWFI3YTRDU1BScVJGNTBqNGlqTTJfckp3OGUzeWhXdk5MR0xKOTlBc3R5Q2Z2c2FocEllQm5jUnJsVnV3S0FpRWZRTENaYWZRU2tmaXdKMHZOQklkT1J1VF9XbmfSAX5BVV95cUxPVy11LVVELUl3cURRcEFxZ0RXYzdzUFNzY3NZUU82OF9XbEQ4NXl0NTVSVGd5NExRcEgzNHU2WUQ5TXhWb18tdm1iOUZSVllzUTRUaU9DU3ZOWkVJUmRlQU5WQzhWSHdsYTQzUlZpV3ZMOFlYXzNybHh0Z2RIeXc?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBHZ0pEbzZGZndFbUV6dDdiQXpEWFI3YTRDU1BScVJGNTBqNGlqTTJfckp3OGUzeWhXdk5MR0xKOTlBc3R5Q2Z2c2FocEllQm5jUnJsVnV3S0FpRWZRTENaYWZRU2tmaXdKMHZOQklkT1J1VF9XbmfSAYYBQVVfeXFMUHo4Nll6RVlnbUVoS2h4Q2ZZNVNlcEI4U3E4MWpDWGhDUWFlVzJqZ2ZDUWROOEVMTTBGRGRIeTd4c0hsa1Ywd1R1UjNQcHktQ0NxM3VrTnZHeEx6VTRVU0pnUWJUNENsdTNhZThqTDJVd085T1FMaTZEV1RJQVlSVTc1aGhhZUE?oc=5",
         "date": "Mon, 28 Dec 2026 11:27:21 GMT",
         "source": "beinsports.com.tr",
-        "flag": "🔴⚫",
-        "lang": "tr",
-        "category": "corumsporhaber",
-        "feedImage": null,
-        "image": "https://upload.wikimedia.org/wikipedia/tr/3/37/%C3%87orum_FK.png"
-      },
-      {
-        "title": "Çorum FK'da Fatih Tekke sesleri",
-        "summary": "Çorum FK'da Fatih Tekke sesleri Ensonhaber",
-        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8xR0g5VlpnMzNyam8wcW9DbWRpQ09nWlkzb0x4RkM1bjZlX2xRc0hld0xlRmh4bzVVeGxYWkt0OFVRUVhlUk1uWTlDQy1RaUluZUxTWU1nR25yNWVSREhmVEV6eDVray0wUnpoa200YTIzSlBS?oc=5",
-        "date": "Mon, 28 Dec 2026 07:03:54 GMT",
-        "source": "Ensonhaber",
         "flag": "🔴⚫",
         "lang": "tr",
         "category": "corumsporhaber",
@@ -349,36 +361,75 @@
         "category": "corumsporhaber",
         "feedImage": null,
         "image": "https://upload.wikimedia.org/wikipedia/tr/3/37/%C3%87orum_FK.png"
-      },
-      {
-        "title": "Trabzonspor Çorumspor maçı ne zaman, saat kaçta, hangi kanalda, Trabzonspor maçı kiminle? Trabzonspor Çorumspor muhtemel 11'leri!",
-        "summary": "Trabzonspor Çorumspor maçı ne zaman, saat kaçta, hangi kanalda, Trabzonspor maçı kiminle? Trabzonspor Çorumspor muhtemel 11'leri! Haberler",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMWtPcHh1SXVuMi1BX1k1dmx6SnRqdlJWdXRocXdGRFJNT2ZHOTV6UExHSlpCSnkwMERrUndEZHJoeVRBXy1PelFpZXIwempDdGxCV1dfM3R2N0dKVm9VcW50X21Jb05mVHNWRUJsT0QtWkd5QllDVXRxaDg1QUtYSmZGOVNnQ1JVbldDRUJUMHlZR2N0TDAxTkR30gGXAUFVX3lxTFBkekFwam5Nbml0bWJ3RTFyUkVKUWdBTlhjSDViWURwWkhBUzcyUDVidEVLVXhxMVYzV2dXM092TGdTa3NGdnV0RjRxZFlnZlB5ZXRPR09xQUM1Smk4b0VyMjIzZFJ0TUQ4SDhMdzBBR19xWUJLOVI1N2ZxdUM2TVJzZlY1V2prMWxJYk1KTEJIUlVqb2M5UFk?oc=5",
-        "date": "Sat, 05 Dec 2026 08:00:00 GMT",
-        "source": "Haberler",
-        "flag": "🔴⚫",
-        "lang": "tr",
-        "category": "corumsporhaber",
-        "feedImage": null,
-        "image": "https://upload.wikimedia.org/wikipedia/tr/3/37/%C3%87orum_FK.png"
       }
     ],
-    "milli": [
+    "milli": [],
+    "superlig": [
       {
-        "title": "Kenan Yıldız tarihe geçiyor! PSG'nin teklifi belli oldu",
-        "summary": "Juventus'un ve A Milli Futbol Takımı'mızın golcülerinden Kenan Yıldız, PSG'ye transferiyle tarihe geçmeye hazırlanıyor.",
-        "link": "https://www.hurriyet.com.tr/sporarena/kenan-yildiz-tarihe-geciyor-psgnin-teklifi-belli-oldu-43430221",
-        "date": "Tue, 29 Dec 2026 10:31:00 Z",
+        "title": "Galatasaray'da Arda Ünyay ve Kazımcan Karataş için Süper Lig ekibi devrede!",
+        "summary": "Süper Lig ekibi, Galatasaray'da bu sezon forma şansı bulamayan Arda Ünyay ve Kazımcan Karataş için devreye girdi.",
+        "link": "https://www.hurriyet.com.tr/sporarena/galatasarayda-arda-unyay-ve-kazimcan-karatas-icin-super-lig-ekibi-devrede-43431828",
+        "date": "Wed, 30 Dec 2026 09:59:00 Z",
         "source": "Hürriyet",
         "flag": "🇹🇷",
         "lang": "tr",
         "cat": "tr",
-        "feedImage": "https://image.hurimg.com/i/hurriyet/90/620x350/6b3360619a7be0d9c9faf023.jpg",
-        "category": "milli",
-        "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b3360619a7be0d9c9faf023.jpg"
-      }
-    ],
-    "superlig": [
+        "feedImage": "https://image.hurimg.com/i/hurriyet/90/620x350/6b34d5734a716a5aead9555c.jpg",
+        "category": "superlig",
+        "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b34d5734a716a5aead9555c.jpg"
+      },
+      {
+        "title": "Göztepe ile Amerika hattında Juan trafiği",
+        "summary": "Trendyol Süper Lig ekiplerinden Göztepe'de transferin en gözde oyuncularından olan Brezilyalı golcü Juan Silva'ya talipler arttı.Devamı için tıklayınız",
+        "link": "https://www.sabah.com.tr/spor/futbol/2026/12/30/goztepe-ile-amerika-hattinda-juan-trafigi",
+        "date": "Wed, 30 Dec 2026 12:30:21 +0300",
+        "source": "Sabah Spor",
+        "flag": "🇹🇷",
+        "lang": "tr",
+        "cat": "tr",
+        "feedImage": "https://iasbh.tmgrup.com.tr/78fd44/1200/675/0/76/640/436?u=https://isbh.tmgrup.com.tr/sbh/2026/12/30/goztepe-ile-amerika-hattinda-juan-trafigi-1798623002257.jpg",
+        "category": "superlig",
+        "image": "https://iasbh.tmgrup.com.tr/78fd44/1200/675/0/76/640/436?u=https://isbh.tmgrup.com.tr/sbh/2026/12/30/goztepe-ile-amerika-hattinda-juan-trafigi-1798623002257.jpg"
+      },
+      {
+        "title": "Göztepe kalesini korumakta zorlandı!",
+        "summary": "Göztepe, Trendyol Süper Lig'de bu sezonun ilk 16 haftasında kalesini 3 kez gole kapatırken, geçtiğimiz sezon aynı süreçte 10 maçta kalesinde gol görmemişti.Devamı için tıklayınız",
+        "link": "https://www.sabah.com.tr/spor/futbol/2026/12/30/goztepe-kalesini-korumakta-zorlandi",
+        "date": "Wed, 30 Dec 2026 12:29:39 +0300",
+        "source": "Sabah Spor",
+        "flag": "🇹🇷",
+        "lang": "tr",
+        "cat": "tr",
+        "feedImage": "https://iasbh.tmgrup.com.tr/9e3c48/1200/675/0/0/800/450?u=https://isbh.tmgrup.com.tr/sbh/2026/12/30/goztepe-kalesini-korumakta-zorlandi-1798622915018.jpg",
+        "category": "superlig",
+        "image": "https://iasbh.tmgrup.com.tr/9e3c48/1200/675/0/0/800/450?u=https://isbh.tmgrup.com.tr/sbh/2026/12/30/goztepe-kalesini-korumakta-zorlandi-1798622915018.jpg"
+      },
+      {
+        "title": "Trabzonspor’dan son 5 sezonun en iyi savunma performansı",
+        "summary": "Trabzonspor, Trendyol Süper Lig’in ilk 16 haftasında kalesinde gördüğü 12 golle ligin en az gol yiyen takımı oldu. Bordo-mavili ekip, son 5 sezonun aynı dönemleri dikkate alındığında en iyi savunma performansına...Devamı için tıklayınız",
+        "link": "https://www.sabah.com.tr/spor/futbol/2026/12/30/trabzonspordan-son-5-sezonun-en-iyi-savunma-performansi",
+        "date": "Wed, 30 Dec 2026 12:28:07 +0300",
+        "source": "Sabah Spor",
+        "flag": "🇹🇷",
+        "lang": "tr",
+        "cat": "tr",
+        "feedImage": "https://iasbh.tmgrup.com.tr/b18411/1200/675/0/0/750/422?u=https://isbh.tmgrup.com.tr/sbh/2026/12/30/trabzonspordan-son-5-sezonun-en-iyi-savunma-performansi-1798622819107.jpg",
+        "category": "superlig",
+        "image": "https://iasbh.tmgrup.com.tr/b18411/1200/675/0/0/750/422?u=https://isbh.tmgrup.com.tr/sbh/2026/12/30/trabzonspordan-son-5-sezonun-en-iyi-savunma-performansi-1798622819107.jpg"
+      },
+      {
+        "title": "Süper Lig ekibi rotayı Fatih Tekke'ye çevirdi! Görüşmeler başladı",
+        "summary": "Trabzonspor'dan ayrıldıktan sonra geleceği merak edilen teknik direktör Fatih Tekke'nin yeni adresi belli oluyor.",
+        "link": "https://www.hurriyet.com.tr/sporarena/super-lig-ekibi-rotayi-fatih-tekkeye-cevirdi-gorusmeler-basladi-43431529",
+        "date": "Wed, 30 Dec 2026 07:40:00 Z",
+        "source": "Hürriyet",
+        "flag": "🇹🇷",
+        "lang": "tr",
+        "cat": "tr",
+        "feedImage": "https://image.hurimg.com/i/hurriyet/90/620x350/6b34b399df0e14785d7fd499.jpg",
+        "category": "superlig",
+        "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b34b399df0e14785d7fd499.jpg"
+      },
       {
         "title": "Onvo Antalyaspor-Trabzonspor maçının ardından flaş değerlendirme",
         "summary": "Trendyol Süper Lig'in son haftasında Onvo Antalyaspor'a konuk olan Trabzonspor, mücadeleyi 2-0 kazanarak kapanışı galibiyet ile yaptı. Mücadelenin ardından bordo mavililer için dikkat çeken bir değerlendirme...Devamı için tıklayınız",
@@ -408,175 +459,201 @@
     ],
     "transfer": [
       {
-        "title": "Şampiyona özeti: 10 kişilik Burnley, yerel lig galibiyeti için 437 günlük bekleyişe son verdi",
-        "summary": "Clarets, 2026'da kendi evinde kazandı ve Preston'ın West Brom'u 6-0 mağlup etmesine rağmen hâlâ dipte kalmasını sağladı. Max Alleyne, kaptanları Josh Cullen'ın Lincoln'ü 1-0 yenmek için oyundan atılmasının üstesinden gelerek Burnley'nin 437 günlük iç lig zaferi bekleyişini sona erdirdi. Manchester City'nin kiralık 21 yaşındaki defans oyuncusu, kariyerindeki ilk lig golünü 66. dakikada, Adam Reach'in Oliver Sonne'un sol kanattan yaptığı ortayı temizleyememesinin ardından ceza sahasının kenarından yaptığı şutla attı. Okumaya devam edin...",
-        "link": "https://www.theguardian.com/football/2026/dec/29/championship-roundup-10-man-burnley-end-437-day-wait-for-home-league-win",
-        "date": "Tue, 29 Dec 2026 23:53:50 GMT",
-        "source": "The Guardian",
-        "flag": "🗞️",
-        "lang": "en",
-        "cat": "en",
-        "feedImage": "https://i.guim.co.uk/img/media/fc9d6942a56d0bfaaa57da08476b08d706934756/322_0_4100_3279/master/4100.jpg?width=140&quality=85&auto=format&fit=max&s=4dbd4c23ed90030618bf7a9a5277b7d4",
-        "category": "transfer",
-        "image": "https://i.guim.co.uk/img/media/fc9d6942a56d0bfaaa57da08476b08d706934756/322_0_4100_3279/master/4100.jpg?width=140&quality=85&auto=format&fit=max&s=4dbd4c23ed90030618bf7a9a5277b7d4"
-      },
-      {
-        "title": "Makaleler: Everton ve Man Utd Stones'a meraklı",
-        "summary": "Çarşamba günkü gazetelerden öne çıkan haberler ve transfer söylentileri...",
-        "link": "https://www.skysports.com/football/news/12040/13628549/man-utd-and-everton-interested-in-bringing-john-stones-back-to-england-as-doubts-grow-over-lisandro-martinezs-united-future-paper-talk",
-        "date": "Tue, 29 Dec 2026 23:39:00 GMT",
-        "source": "Sky Sports",
-        "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-        "lang": "en",
-        "cat": "en",
+        "title": "Üç aylar ve ramazan için 81 ile talimat! İçişleri Bakanlığı'ndan yeni tedbirler",
+        "summary": "İçişleri Bakanlığı, üç aylar ve ramazanda yürütülecek faaliyetlerle alınacak tedbirlere ilişkin 81 il valiliğine yazı gönderdi. İçişleri Bakanı Mustafa Çiftçi imzasıyla valiliklere gönderilen \"Üç Aylar ve Ramazan Ayı\" başlıklı yazıya göre, üç ayların başlangıcından Ramazan Bayramı'na kadar yürütülecek faaliyetler, vali ve kaymakamların koordinasyonunda kamu kurum ve kuruluşları, yerel yönetimler ve sivil toplum kuruluşlarıyla işbirliği içerisinde gerçekleştirilecek. Lise Müdürü İsmail Bayram’ın ölümle biten yolculuğu ortaya çıktı: Kamerayı görünce bunu yaptı Bu kapsamda, protokol odaklı ve gösterişli organizasyonlar yerine gönül sofralarına ve hane ziyaretlerine ağırlık verilecek. Dar gelirli vatandaşlar, yetimler, öksüzler, çocuklar, gençler, yaşlılar, engelliler ve yabancı öğrenciler başta olmak üzere toplumun farklı kesimleriyle bir araya gelinmesine ve mahremiyetin korunmasına özen gösterilecek. Şehit aileleri, gaziler ve gazi ailelerine düzenli hane ziyaretleri gerçekleştirilecek, iftar ve buluşma programlarında şehit aileleri ile gazilere öncelik verilecek. SOSYAL YARDIMLAR ÜÇ AYLARIN GENELİNE YAYILACAK Sosyal Yardımlaşma ve Dayanışma Vakıflarının desteklerinin yanı sıra kamu kurumları, yerel yönetimler, özel sektör ve sivil toplum kuruluşlarının imkanları seferber edilerek ihtiyaç sahiplerine yönelik ayni ve nakdi yardımlar artırılacak. Yardımlar, belirli günlerle sınırlı kalmayarak recep ve şaban aylarından başlanarak ramazan ayında da tüm sürece yayılacak. İslam İşbirliği Teşkilatının 2013'te aldığı kararla \"Dünya Yetimler Günü\" olarak belirlenen ramazanın 15'inci gününde tüm il ve ilçelerde yetim iftarı programları düzenlenecek. Üç aylar boyunca yürütülecek ayni ve nakdi sosyal yardımlar ile ramazan ayı programlarında Roman vatandaşlara önem verilecek. Düzenle",
+        "link": "",
+        "date": "Wed, 30 Dec 2026 12:32:03  Z",
+        "source": "Milliyet",
+        "flag": "🇹🇷",
+        "lang": "tr",
+        "cat": "tr",
         "feedImage": null,
         "category": "transfer",
-        "image": "https://e0.365dm.com/26/08/1600x900/skysports-paper-talk-football_7317647.jpg?20260809160824&amp;outputformat&#x3D;webp"
+        "image": "https://images.unsplash.com/photo-1556056504-5c7696c4c28d?w=1200&q=85"
       },
       {
-        "title": "Chelsea Fofana'yı satmaya açık - Çarşamba günkü dedikodu",
-        "summary": "Chelsea, Wesley Fofana'yı satmaya açık, Manchester United'dan Amad Diallo talep görüyor ve Everton, Espanyol'un forvet oyuncusu Roberto Fernandez'i transfer etme yarışına liderlik ediyor.",
-        "link": "https://www.bbc.co.uk/sport/football/articles/cw800ygnnkzlo?at_medium=RSS&at_campaign=rss",
-        "date": "Tue, 29 Dec 2026 22:32:54 GMT",
-        "source": "BBC Sport",
-        "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-        "lang": "en",
-        "cat": "en",
+        "title": "7 ilde organize suç operasyonu! 81 şüpheli tutuklandı",
+        "summary": "Organize suç örgütlerine yönelik operasyonlarda yeni gelişme yaşandı. İçişleri Bakanlığı tarafından yapılan açıklamaya göre, Emniyet Genel Müdürlüğü KOM Başkanlığı ve Cumhuriyet Başsavcılıkları koordinesinde 7 ilde gerçekleştirilen operasyonlarda 153 şüpheli hakkında adli işlem başlatıldı. Şüphelilerden 81'i tutuklanırken 26 şüpheli adli kontrol şartıyla serbest bırakıldı. Diğer şüphelilerin işlemlerinin ise sürdüğü bildirildi. Lise Müdürü İsmail Bayram’ın ölümle biten yolculuğu ortaya çıktı: Kamerayı görünce bunu yaptı Bakanlık tarafından şu detaylar paylaşıldı; \"7 ilde organize suçlarla mücadele kapsamında düzenlenen operasyonlarda 153 şüpheli hakkında adli işlem yapıldı. Şüphelilerden 81'i tutuklandı. 26’sı hakkında adli kontrol hükümleri uygulandı. Diğerlerinin işlemleri devam ediyor. Emniyet Genel Müdürlüğü KOM Başkanlığı ve Cumhuriyet Başsavcılıkları koordinesinde yürütülen çalışmalar sonucu suç işlemek amacıyla silahlı örgüt kurmak ve bu örgüte üye olmak, haksız kazanç sağlamak amacıyla cebir ve tehdit uygulamak suçlarını işlediği tespit edilen şüphelilere yönelik 7 ilde operasyonlar düzenlendi. Tehdit ve cebirle vatandaşlarımızın hakkına göz dikenlere yönelik operasyonlarımıza kararlılıkla devam ediyoruz. Kahraman Polislerimizi, KOM Başkanlığımızı, Cumhuriyet Başsavcılıklarımızı ve emeği geçenleri tebrik ediyoruz.\" Galatasaray'da Singo'nun yerine stoper transferi! İşte gözden çıkarılan bonservis bedeli",
+        "link": "",
+        "date": "Wed, 30 Dec 2026 12:23:56  Z",
+        "source": "Milliyet",
+        "flag": "🇹🇷",
+        "lang": "tr",
+        "cat": "tr",
         "feedImage": null,
         "category": "transfer",
-        "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/537d/live/36c53180-03ba-11f2-94e4-85c06d6c7043.png"
+        "image": "https://images.unsplash.com/photo-1556056504-5c7696c4c28d?w=1200&q=85"
       },
       {
-        "title": "Arsenal 'özel yetenek' Dowman'ı kullanmalı - Arteta",
-        "summary": "Arsenal yöneticisi Mikel Arteta, genç Max Dowman'ın Arsenal'in Premier Lig'i korumak için \"kullanması gereken\" \"özel bir yetenek\" olduğunu söyledi.",
-        "link": "https://www.bbc.co.uk/sport/football/articles/cm3vvwn7z75wo?at_medium=RSS&at_campaign=rss",
-        "date": "Tue, 29 Dec 2026 22:31:51 GMT",
-        "source": "BBC Sport",
-        "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-        "lang": "en",
-        "cat": "en",
-        "feedImage": null,
-        "category": "transfer",
-        "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/bcda/live/c0f91dc0-03a7-11f2-a41a-23ad6c33c3a9.jpg"
-      },
-      {
-        "title": "Stoke, Bristol City galibiyetinin ardından ikinci sıraya yükseldi",
-        "summary": "Stoke, Bae Jun-ho, Bosun Lawal ve Justin Devenny'nin ikinci yarıda attığı gollerle Ashton Gate'de küme düşme adayları Bristol City'yi 3-0 yenerek Sky Bet Şampiyonası'ndan otomatik yükselme teklifini güçlendirdi.",
-        "link": "https://www.skysports.com/football/bristol-city-vs-stoke-city/report/560775",
-        "date": "Tue, 29 Dec 2026 21:45:00 GMT",
-        "source": "Sky Sports",
-        "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-        "lang": "en",
-        "cat": "en",
-        "feedImage": null,
-        "category": "transfer",
-        "image": "https://e0.365dm.com/26/12/1600x900/skysports-bristol-city-stoke_7443936.jpg?20261229211343&amp;outputformat&#x3D;webp"
-      },
-      {
-        "title": "Fenerbahçe'den transfer yetkisi açıklaması!",
-        "summary": "Fenerbahçe Kulübü, transferlere ilişkin tüm görüşmelerin Cihan Kamer ve Oğuz Çetin tarafından yürütüldüğünü duyurdu.Devamı için tıklayınız",
-        "link": "https://www.sabah.com.tr/spor/futbol/2026/12/29/fenerbahceden-transfer-yetkisi-aciklamasi",
-        "date": "Wed, 30 Dec 2026 00:11:19 +0300",
+        "title": "Trabzonspor'dan dev anlaşma! Turkcell sponsorluğundan gelecek kazanç belli oldu...",
+        "summary": "Trabzonspor Kulübü, Turkcell ile 2036 yılına dek sponsorluk anlaşması imzalandığını açıkladı. Bordo-mavililerin, söz konusu anlaşmadan kazanacağı gelir de belli oldu.Devamı için tıklayınız",
+        "link": "https://www.sabah.com.tr/spor/futbol/2026/12/30/trabzonspordan-dev-anlasma-turkcell-sponsorlugundan-gelecek-kazanc-belli-oldu",
+        "date": "Wed, 30 Dec 2026 15:10:00 +0300",
         "source": "Sabah Spor",
         "flag": "🇹🇷",
         "lang": "tr",
         "cat": "tr",
-        "feedImage": "https://iasbh.tmgrup.com.tr/09cbfd/1200/675/0/0/2048/1152?u=https://isbh.tmgrup.com.tr/sbh/2026/12/30/fenerbahceden-transfer-yetkisi-aciklamasi-1798578570120.jpg",
+        "feedImage": "https://iasbh.tmgrup.com.tr/905cb8/1200/675/0/0/2048/1151?u=https://isbh.tmgrup.com.tr/sbh/2026/12/30/trabzonspordan-dev-anlasma-turkcell-sponsorlugundan-gelecek-kazanc-belli-oldu-1798632522562.jpg",
         "category": "transfer",
-        "image": "https://iasbh.tmgrup.com.tr/09cbfd/1200/675/0/0/2048/1152?u=https://isbh.tmgrup.com.tr/sbh/2026/12/30/fenerbahceden-transfer-yetkisi-aciklamasi-1798578570120.jpg"
+        "image": "https://iasbh.tmgrup.com.tr/905cb8/1200/675/0/0/2048/1151?u=https://isbh.tmgrup.com.tr/sbh/2026/12/30/trabzonspordan-dev-anlasma-turkcell-sponsorlugundan-gelecek-kazanc-belli-oldu-1798632522562.jpg"
       },
       {
-        "title": "Fenerbahçe'den transfer döneminde dair açıklama!",
-        "summary": "Fenerbahçe, kulübün adını kullanarak yurt içi ve yurt dışındaki kulüplerle temas kurulduğunun tespit edildiğini ve futbolcu transferlerine ilişkin tüm görüşmelerin Cihan Kamer ve Oğuz Çetin tarafından yürütüldüğü açıkladı.",
-        "link": "https://www.hurriyet.com.tr/sporarena/fenerbahceden-transfer-doneminde-dair-aciklama-43431248",
-        "date": "Tue, 29 Dec 2026 20:47:00 Z",
+        "title": "Fenerbahçe'de Ademola Lookman sesleri! Nijeryalı yıldızdan yeşil ışık...",
+        "summary": "Son dakika transfer haberleri: Devre arası transfer döneminde öncelikli olarak hücum hattına takviye yapmayı planlayan Fenerbahçe'de yine Ademola Lookman sesleri yankılanmaya başladı. İşte çarpıcı iddianın...Devamı için tıklayınız",
+        "link": "https://www.sabah.com.tr/spor/futbol/2026/12/30/fenerbahcede-ademola-lookman-sesleri-nijeryali-yildizdan-yesil-isik",
+        "date": "Wed, 30 Dec 2026 15:01:57 +0300",
+        "source": "Sabah Spor",
+        "flag": "🇹🇷",
+        "lang": "tr",
+        "cat": "tr",
+        "feedImage": "https://iasbh.tmgrup.com.tr/c16fee/1200/675/0/0/2048/1151?u=https://isbh.tmgrup.com.tr/sbh/2026/12/30/fenerbahcede-ademola-lookman-sesleri-nijeryali-yildizdan-yesil-isik-1798630555111.jpg",
+        "category": "transfer",
+        "image": "https://iasbh.tmgrup.com.tr/c16fee/1200/675/0/0/2048/1151?u=https://isbh.tmgrup.com.tr/sbh/2026/12/30/fenerbahcede-ademola-lookman-sesleri-nijeryali-yildizdan-yesil-isik-1798630555111.jpg"
+      },
+      {
+        "title": "Fenerbahçe, Sörloth için görüşmelere başladı!",
+        "summary": "Fenerbahçe, ara transfer sezonunda Sörloth'u kadrosuna katmak için düğmeye bastı.",
+        "link": "https://www.hurriyet.com.tr/sporarena/fenerbahce-sorloth-icin-gorusmelere-basladi-43431926",
+        "date": "Wed, 30 Dec 2026 11:32:00 Z",
         "source": "Hürriyet",
         "flag": "🇹🇷",
         "lang": "tr",
         "cat": "tr",
-        "feedImage": "https://image.hurimg.com/i/hurriyet/90/620x350/6b3420be831842f0b00c83d4.jpg",
+        "feedImage": "https://image.hurimg.com/i/hurriyet/90/620x350/6b34eb260973c581451c2285.jpg",
         "category": "transfer",
-        "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b3420be831842f0b00c83d4.jpg"
+        "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b34eb260973c581451c2285.jpg"
       },
       {
-        "title": "Wayne Rooney'den Manchester United'a Osimhen formülü! Rashford'u önerdi",
-        "summary": "Manchester United'ın efsane futbolcularından Wayne Rooney, Galatasaray forması giyen Victor Osimhen'in transferi için eski kulübüne dikkat çeken bir öneride bulundu.",
-        "link": "https://www.hurriyet.com.tr/sporarena/wayne-rooneyden-manchester-uniteda-osimhen-formulu-rashfordu-onerdi-43431154",
-        "date": "Tue, 29 Dec 2026 17:51:03 Z",
-        "source": "Hürriyet",
-        "flag": "🇹🇷",
-        "lang": "tr",
-        "cat": "tr",
-        "feedImage": "https://image.hurimg.com/i/hurriyet/90/620x350/6b33f2dd831842f0b00c8384.jpg",
-        "category": "transfer",
-        "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b33f2dd831842f0b00c8384.jpg"
-      },
-      {
-        "title": "Beşiktaş, Hadj Moussa için kesenin ağzını açtı: 3 milyon euroluk pazarlık!",
-        "summary": "Beşiktaş'ın Feyenoord forması giyen Anis Hadj Moussa için yaptığı 25 milyon euroluk ilk teklif reddedilirken, iki kulübün 28 milyon euro değerindeki bir paket üzerinde anlaşma sağlamak için görüşmelerini sürdürdüğü öne sürüldü.",
-        "link": "https://www.hurriyet.com.tr/sporarena/besiktas-hadj-moussa-icin-kesenin-agzini-acti-3-milyon-euroluk-pazarlik-43431127",
-        "date": "Tue, 29 Dec 2026 16:58:11 Z",
-        "source": "Hürriyet",
-        "flag": "🇹🇷",
-        "lang": "tr",
-        "cat": "tr",
-        "feedImage": "https://image.hurimg.com/i/hurriyet/90/620x350/6b33e658831842f0b00c836a.jpg",
-        "category": "transfer",
-        "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b33e658831842f0b00c836a.jpg"
-      },
-      {
-        "title": "Alanyaspor, Metehan Mimaroğlu ile 1,5 yıllık sözleşme imzaladı!",
-        "summary": "Alanyaspor, devre arası transfer çalışmalarının ilkini 32 yaşındaki kanat oyuncusu Metehan Mimaroğlu ile gerçekleştirdi. Trabzonspor’dan transfer edilen futbolcu, turuncu-yeşilli kulüple 1,5 yıllık sözleşmeye imza attı.",
-        "link": "https://www.hurriyet.com.tr/sporarena/alanyaspor-metehan-mimaroglu-ile-1-5-yillik-sozlesme-imzaladi-43431119",
-        "date": "Tue, 29 Dec 2026 15:53:50 Z",
-        "source": "Hürriyet",
-        "flag": "🇹🇷",
-        "lang": "tr",
-        "cat": "tr",
-        "feedImage": "https://image.hurimg.com/i/hurriyet/90/620x350/6b33d78c831842f0b00c8362.jpg",
-        "category": "transfer",
-        "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b33d78c831842f0b00c8362.jpg"
-      },
-      {
-        "title": "Emre Belözoğlu'ndan transfer ve ayrılık açıklaması! Oosterwolde ve Asensio detayı",
-        "summary": "Fenerbahçe Teknik Direktörü Emre Belözoğlu, oyun gücünde gelişim olduğunu ve hiçbir hedeflerinden vazgeçmediklerini söyledi.",
-        "link": "https://www.hurriyet.com.tr/sporarena/emre-belozoglundan-transfer-ve-ayrilik-aciklamasi-oosterwolde-ve-asensio-detayi-43431091",
-        "date": "Tue, 29 Dec 2026 15:43:00 Z",
-        "source": "Hürriyet",
-        "flag": "🇹🇷",
-        "lang": "tr",
-        "cat": "tr",
-        "feedImage": "https://image.hurimg.com/i/hurriyet/90/620x350/6b33d503831842f0b00c834f.jpg",
-        "category": "transfer",
-        "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b33d503831842f0b00c834f.jpg"
-      },
-      {
-        "title": "Erkekler transfer dönemi Ocak 2027: Avrupa'nın en iyi beş ligindeki tüm fırsatlar",
-        "summary": "En son Premier Lig, La Liga, Bundesliga, Ligue 1 ve Serie A fırsatları ve kulüp bazında rehber Okumaya devam et...",
-        "link": "https://www.theguardian.com/football/ng-interactive/2026/dec/28/mens-transfer-window-january-2027-all-deals-from-europes-top-five-leagues",
-        "date": "Mon, 28 Dec 2026 10:00:19 GMT",
-        "source": "The Guardian",
-        "flag": "🗞️",
+        "title": "Scot Prem: Hibs Ocak ayı transfer planlarını açıklayınca ateş altındaki Mackay görevden alındı",
+        "summary": "",
+        "link": "https://www.skysports.com/football/live-blog/12040/13176154/scottish-premiership-news-transfers-rumours-gossip-and-more",
+        "date": "Wed, 30 Dec 2026 10:45:00 GMT",
+        "source": "Sky Sports",
+        "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
         "lang": "en",
         "cat": "en",
-        "feedImage": "https://i.guim.co.uk/img/media/e68959b0f02559d4cd8ed8dcc019cef86482f673/0_0_4915_3932/master/4915.jpg?width=140&quality=85&auto=format&fit=max&s=479959370d7427e355a605eb16637524",
+        "feedImage": null,
         "category": "transfer",
-        "image": "https://i.guim.co.uk/img/media/e68959b0f02559d4cd8ed8dcc019cef86482f673/0_0_4915_3932/master/4915.jpg?width=140&quality=85&auto=format&fit=max&s=479959370d7427e355a605eb16637524"
+        "image": "https://e0.365dm.com/26/12/1600x900/skysports-malky-mackay-hibs_7444288.jpg?20261230105756&amp;outputformat&#x3D;webp"
+      },
+      {
+        "title": "Galatasaray'da sürpriz! Osimhen'in yedeği, Beşiktaş'ın eski golcüsü",
+        "summary": "Galatasaray, ara transfer sezonunda Osimhen ile rekabet edebilecek bir golcü transferi yapmak istiyor. Bu bağlamda Cimbom, rotasını Beşiktaş'ın eski golcüsüne çevirdi.",
+        "link": "https://www.hurriyet.com.tr/sporarena/galatasarayda-surpriz-osimhenin-yedegi-besiktasin-eski-golcusu-43431853",
+        "date": "Wed, 30 Dec 2026 10:21:00 Z",
+        "source": "Hürriyet",
+        "flag": "🇹🇷",
+        "lang": "tr",
+        "cat": "tr",
+        "feedImage": "https://image.hurimg.com/i/hurriyet/90/620x350/6b34daa30973c581451c21ca.jpg",
+        "category": "transfer",
+        "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b34daa30973c581451c21ca.jpg"
+      },
+      {
+        "title": "Beşiktaş'ta Dusan Vlahovic endişesi! Dünya devleri sıraya girdi...",
+        "summary": "Son dakika transfer haberleri: Beşiktaş'ın dünyaca ünlü golcüsü Dusan Vlahovic için siyah-beyazlı taraftarları üzecek bir iddia gündeme geldi. Sırp yıldıza dev kulüplerin talip olduğu öne sürüldü. İşte...Devamı için tıklayınız",
+        "link": "https://www.sabah.com.tr/spor/futbol/2026/12/30/besiktasta-dusan-vlahovic-endisesi-dunya-devleri-siraya-girdi",
+        "date": "Wed, 30 Dec 2026 12:07:47 +0300",
+        "source": "Sabah Spor",
+        "flag": "🇹🇷",
+        "lang": "tr",
+        "cat": "tr",
+        "feedImage": "https://iasbh.tmgrup.com.tr/e8ed7c/1200/675/0/0/2048/1150?u=https://isbh.tmgrup.com.tr/sbh/2026/12/30/besiktasta-dusan-vlahovic-endisesi-dunya-devleri-siraya-girdi-1798618966025.jpg",
+        "category": "transfer",
+        "image": "https://iasbh.tmgrup.com.tr/e8ed7c/1200/675/0/0/2048/1150?u=https://isbh.tmgrup.com.tr/sbh/2026/12/30/besiktasta-dusan-vlahovic-endisesi-dunya-devleri-siraya-girdi-1798618966025.jpg"
+      },
+      {
+        "title": "Fenerbahçe'de ayrılık gerçekleşiyor! Anlaşmaya vardı",
+        "summary": "Fenerbahçe'de Mert Hakan Yandaş'ın ardından 2. ayrılık gerçekleşiyor.",
+        "link": "https://www.hurriyet.com.tr/sporarena/fenerbahcede-ayrilik-gerceklesiyor-anlasmaya-vardi-43431713",
+        "date": "Wed, 30 Dec 2026 08:41:00 Z",
+        "source": "Hürriyet",
+        "flag": "🇹🇷",
+        "lang": "tr",
+        "cat": "tr",
+        "feedImage": "https://image.hurimg.com/i/hurriyet/90/620x350/6b34c36b0973c581451c20f4.jpg",
+        "category": "transfer",
+        "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b34c36b0973c581451c20f4.jpg"
+      },
+      {
+        "title": "Galatasaray'dan Barış Alper Yılmaz kararı! İngiltere'ye gitmek için dil eğitimi alıyordu...",
+        "summary": "Son dakika transfer haberleri: İngiliz ekipleri, Galatasaray'ın yıldız ismi Barış Alper Yılmaz'ın peşine düşmüştü. Cimbom, adı sık sık transfer iddialarında yer alan futbolcusu için son kararını verdi....Devamı için tıklayınız",
+        "link": "https://www.sabah.com.tr/spor/futbol/2026/12/30/galatasaraydan-baris-alper-yilmaz-karari-ingiltereye-gitmek-icin-dil-egitimi-aliyordu",
+        "date": "Wed, 30 Dec 2026 11:06:59 +0300",
+        "source": "Sabah Spor",
+        "flag": "🇹🇷",
+        "lang": "tr",
+        "cat": "tr",
+        "feedImage": "https://iasbh.tmgrup.com.tr/572200/1200/675/0/0/2048/1151?u=https://isbh.tmgrup.com.tr/sbh/2026/12/30/1798616523161.jpg",
+        "category": "transfer",
+        "image": "https://iasbh.tmgrup.com.tr/572200/1200/675/0/0/2048/1151?u=https://isbh.tmgrup.com.tr/sbh/2026/12/30/1798616523161.jpg"
+      },
+      {
+        "title": "Fenerbahçe, 30 milyon Euro'ya anlaştı! Varela reddetti",
+        "summary": "Fenerbahçe, Monza forması giyen golcü futbolcu Gustavo Varela için İtalyan ekibi ile anlaşmaya vardı ancak oyuncu kanadında problem yaşanıyor.",
+        "link": "https://www.hurriyet.com.tr/sporarena/fenerbahce-30-milyon-euroya-anlasti-varela-reddetti-43431458",
+        "date": "Wed, 30 Dec 2026 07:49:29 Z",
+        "source": "Hürriyet",
+        "flag": "🇹🇷",
+        "lang": "tr",
+        "cat": "tr",
+        "feedImage": "https://image.hurimg.com/i/hurriyet/90/620x350/6b34b6e1831842f0b00c86b9.jpg",
+        "category": "transfer",
+        "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b34b6e1831842f0b00c86b9.jpg"
+      },
+      {
+        "title": "Galatasaray'ın gençleri yol ayrımında! Fenerbahçe ve Beşiktaş yasağı dikkat çekti",
+        "summary": "Galatasaray'da genç oyuncular Berat Luş ve Arda Ünyay ile yollar ayrılıyor. Transferdeki dikkat çeken detaylar belli oldu.Devamı için tıklayınız",
+        "link": "https://www.sabah.com.tr/spor/futbol/2026/12/30/galatasarayin-gencleri-yol-ayriminda-fenerbahce-ve-besiktas-yasagi-dikkat-cekti",
+        "date": "Wed, 30 Dec 2026 10:12:00 +0300",
+        "source": "Sabah Spor",
+        "flag": "🇹🇷",
+        "lang": "tr",
+        "cat": "tr",
+        "feedImage": "https://iasbh.tmgrup.com.tr/b3151e/1200/675/0/0/800/449?u=https://isbh.tmgrup.com.tr/sbh/2026/12/30/galatasarayin-gencleri-yol-ayriminda-fenerbahce-ve-besiktas-yasagi-dikkat-cekti-1798614641507.jpg",
+        "category": "transfer",
+        "image": "https://iasbh.tmgrup.com.tr/b3151e/1200/675/0/0/800/449?u=https://isbh.tmgrup.com.tr/sbh/2026/12/30/galatasarayin-gencleri-yol-ayriminda-fenerbahce-ve-besiktas-yasagi-dikkat-cekti-1798614641507.jpg"
       }
     ],
     "worldcup": [
       {
-        "title": "Kale Direklerini Hareket Ettirmek | Chukwu'dan Yohannes'a: Kadınlar Dünya Kupası'nda ilk kez oynayacak en iyi genç oyuncular",
-        "summary": "2027'nin ev sahibi Brezilya, Kaylane adında 18 yaşındaki bir sansasyona sahipken Felicia Schröder, Real Madrid ve İsveç'te rol alıyor. Gelecek yaz Brezilya'da düzenlenecek Dünya Kupası, ortaya çıkan en iyi genç yeteneklerden bazılarını sergilemeyi vaat ediyor. İşte turnuvaya ilk kez çıkmaya hazır görünen gençler. Okumaya devam edin...",
-        "link": "https://www.theguardian.com/football/2026/dec/29/chukwu-yohannes-best-young-players-2027-womens-world-cup-football",
-        "date": "Tue, 29 Dec 2026 10:00:46 GMT",
+        "title": "Test: 2026'daki Şampiyonayı ne kadar iyi hatırlıyorsunuz?",
+        "summary": "İstenmeyen EFL rekorlarından ve Dünya Kupası'nda oynayan Şampiyon oyunculardan, 2026 oldukça güzel bir yıl oldu - ama bunu ne kadar iyi hatırlıyorsunuz?",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cq39ggx7rd22o?at_medium=RSS&at_campaign=rss",
+        "date": "Wed, 30 Dec 2026 12:18:13 GMT",
+        "source": "BBC Sport",
+        "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+        "lang": "en",
+        "cat": "en",
+        "feedImage": null,
+        "category": "worldcup",
+        "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/a8a1/live/3b5c08a0-f9ff-11f1-8fa1-a54610e984de.jpg"
+      },
+      {
+        "title": "Güney Afrikalı bir genç nasıl İngiltere'nin 1966'nın kazananlarıyla oynamaya başladı?",
+        "summary": "İngiltere'nin 1966 Dünya Kupası'nı kazanan takımlarından birçoğu, 1970'lerde Güney Afrika'da konuk oyuncu olarak rol aldı ve genç Colin Gie'ye ilham verdi.",
+        "link": "https://www.bbc.co.uk/sport/football/articles/crz66p11d6j8o?at_medium=RSS&at_campaign=rss",
+        "date": "Wed, 30 Dec 2026 11:16:57 GMT",
+        "source": "BBC Sport",
+        "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+        "lang": "en",
+        "cat": "en",
+        "feedImage": null,
+        "category": "worldcup",
+        "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/2b5f/live/4a319540-02e0-11f2-93fb-ad5532332e86.jpg"
+      },
+      {
+        "title": "'Düşünmek beni hâlâ şok ediyor': Kathryn Nesbitt, tamamı kadınlardan oluşan hakem ekibiyle Dünya Kupası tarihine geçiyor",
+        "summary": "Futbol görevlisi olan kimyager, Kuzey Amerika'daki erkekler Dünya Kupası'ndaki çalışmaları nedeniyle hareketli bir yıl geçirdi. Şimdi ilk çocuğunu beklerken ara vermiş, engelleri aşarak geçirdiği kariyerini anlatıyor Kathryn Nesbitt'in hakemlik kariyerinin büyük bir kısmı yeni yollar açmayı gerektiriyor. 2013 yılındaki ilk göreviyle başlayan özgeçmişi seçkin başarılarla dolu. 2020'de Major League Soccer'da yılın yardımcı hakemi seçilen ve Kuzey Amerika'da erkekler şampiyonası maçında görev alan ilk kadın oldu. 2022'de erkekler Dünya Kupası eleme maçında görev alan ilk kadın oldu. 2023'te Dünya Kupası finalini yöneten ilk ABD hakem takımının bir parçasıydı. Bu yıl, bir erkekler Dünya Kupası'nda tamamı kadınlardan oluşan ve tamamı Amerikalılardan oluşan ilk ekip olarak köklü ekip arkadaşları Tori Penso ve Brooke Mayo ile çalışarak kendi ünlü ilklerini yaşadı. Okumaya devam edin...",
+        "link": "https://www.theguardian.com/football/2026/dec/30/kathryn-nesbitt-world-cup-female-referees",
+        "date": "Wed, 30 Dec 2026 10:00:18 GMT",
         "source": "The Guardian",
         "flag": "🗞️",
         "lang": "en",
         "cat": "en",
-        "feedImage": "https://i.guim.co.uk/img/media/efba34a5a2399d069aff8af01389801727640144/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=c2f006282cd324af5654d02d472a6fcb",
+        "feedImage": "https://i.guim.co.uk/img/media/edbbea511137608c2da32a7f9fdbfdf89a85cdf7/420_0_4295_3438/master/4295.jpg?width=140&quality=85&auto=format&fit=max&s=d50e8572ae1cf2d274a0ff0ef303a308",
         "category": "worldcup",
-        "image": "https://i.guim.co.uk/img/media/efba34a5a2399d069aff8af01389801727640144/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=c2f006282cd324af5654d02d472a6fcb"
+        "image": "https://i.guim.co.uk/img/media/edbbea511137608c2da32a7f9fdbfdf89a85cdf7/420_0_4295_3438/master/4295.jpg?width=140&quality=85&auto=format&fit=max&s=d50e8572ae1cf2d274a0ff0ef303a308"
       }
     ],
     "magazine": [
@@ -592,50 +669,102 @@
         "feedImage": "https://i.guim.co.uk/img/media/ff969e12cefbce51a451d87b35b184392890a800/862_198_3368_2694/master/3368.jpg?width=140&quality=85&auto=format&fit=max&s=37364257c7c7021266769ff41834ce96",
         "category": "magazine",
         "image": "https://i.guim.co.uk/img/media/ff969e12cefbce51a451d87b35b184392890a800/862_198_3368_2694/master/3368.jpg?width=140&quality=85&auto=format&fit=max&s=37364257c7c7021266769ff41834ce96"
-      },
-      {
-        "title": "Pogba efsanelere medyada Man Utd'u 'öldürmeyi' bırakma çağrısında bulundu",
-        "summary": "Eski Manchester United orta saha oyuncusu Paul Pogba, eski oyunculara, kulübün bu sezonki mücadeleleri sırasında medyada mevcut kadroyu \"öldürmeyi\" bırakmaları yönünde çağrıda bulundu.",
-        "link": "https://www.bbc.co.uk/sport/football/articles/c3lyyd8g4v44o?at_medium=RSS&at_campaign=rss",
-        "date": "Tue, 29 Dec 2026 11:39:58 GMT",
-        "source": "BBC Sport",
-        "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-        "lang": "en",
-        "cat": "en",
-        "feedImage": null,
-        "category": "magazine",
-        "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/091c/live/8708be50-0379-11f2-bee4-d9097f1e3b0d.jpg"
       }
     ],
     "general": [
       {
-        "title": "Everton, Manchester City'ye karşı golsüz beraberlikte kaçırdığı şanslar nedeniyle pişman oldu",
-        "summary": "İki takım arasındaki Premier Lig maçı golsüz biterken, Manchester City kalecisi Everton'u Hill Dickinson Stadı'nda hayal kırıklığına uğratırken Geronimo Rulli, Premier Lig'deki ilk maçında gol yememenin keyfini çıkarıyor.",
-        "link": "https://www.bbc.co.uk/sport/football/videos/cmx28rrryqqeo?at_medium=RSS&at_campaign=rss",
-        "date": "Tue, 29 Dec 2026 22:58:30 GMT",
+        "title": "İsrailli Arap milletvekilleri Beitar Kudüs maçında ırkçı tezahüratlar nedeniyle FIFA'ya şikayette bulundu",
+        "summary": "Ortak Liste, Bnei Sakhnin ve İsrail Futbol Federasyonu'nun Arap karşıtı kışkırtmalara karşı harekete geçmemesiyle ilgili maçtaki olayların araştırılması çağrısında bulundu İsrailli Arap milletvekilleri, Kudüs'teki bir maçın ırkçı tezahüratlar ve keffiyeye sarılı sahte domuz kafasının sergilenmesiyle gölgelenmesinin ardından futbolun uluslararası yönetim organı FIFA'ya resmi olarak şikayette bulundu. Uzun süredir Arap karşıtı istismarlarıyla ünlü olan Kudüs merkezli Beitar kulübü ile İsrail'in en başarılı Arap takımı olan Bnei Sakhnin arasında Salı günü oynanan karşılaşmada, Filistin köylerinin yakılması çağrısında bulunan ve önde gelen İsrailli Arap siyasetçi Ahmed Tibi'nin ölümünü anan sloganlar yer aldı. Okumaya devam edin...",
+        "link": "https://www.theguardian.com/world/2026/dec/30/israel-beitar-jerusalem-chants-fifa-complaint",
+        "date": "Wed, 30 Dec 2026 12:13:37 GMT",
+        "source": "The Guardian",
+        "flag": "🗞️",
+        "lang": "en",
+        "cat": "en",
+        "feedImage": "https://i.guim.co.uk/img/media/76a87486eb4ee4f8574b3f24dc11716a10f465f5/768_0_5663_4529/master/5663.jpg?width=140&quality=85&auto=format&fit=max&s=10d25f83e22b52eafa5780f4b7978d52",
+        "category": "general",
+        "image": "https://i.guim.co.uk/img/media/76a87486eb4ee4f8574b3f24dc11716a10f465f5/768_0_5663_4529/master/5663.jpg?width=140&quality=85&auto=format&fit=max&s=10d25f83e22b52eafa5780f4b7978d52"
+      },
+      {
+        "title": "Ertuğrul Doğan: 'Çıktığımız bu yoldan bizi hiçbir güç döndüremeyecektir!'",
+        "summary": "Trabzonspor Kulübü Başkanı Ertuğrul Doğan, bordo mavili kulübün ekonomik ve sportif açıdan önemli bir dönüşüm sürecinde olduğunu belirterek, “Trabzonspor’un menfaatleri doğrultusunda çıktığımız bu yoldan bizi hiçbir güç döndüremeyecektir” dedi.",
+        "link": "https://www.hurriyet.com.tr/sporarena/ertugrul-dogan-ciktigimiz-bu-yoldan-bizi-hicbir-guc-donduremeyecektir-43431890",
+        "date": "Wed, 30 Dec 2026 10:18:43 Z",
+        "source": "Hürriyet",
+        "flag": "🇹🇷",
+        "lang": "tr",
+        "cat": "tr",
+        "feedImage": "https://image.hurimg.com/i/hurriyet/90/620x350/6b34d9fd4a716a5aead95576.jpg",
+        "category": "general",
+        "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b34d9fd4a716a5aead95576.jpg"
+      },
+      {
+        "title": "Torreira, Galatasaray'dan ayrılığa sıcak bakıyor! Yönetimden net tavır",
+        "summary": "Galatasaray'ın Uruguaylı yıldızı Lucas Torreira'ya Serie A'dan talip çıktı ancak sarı kırmızılı yönetimin kararı net oldu.",
+        "link": "https://www.hurriyet.com.tr/sporarena/torreira-galatasaraydan-ayriliga-sicak-bakiyor-yonetimden-net-tavir-43431772",
+        "date": "Wed, 30 Dec 2026 09:52:11 Z",
+        "source": "Hürriyet",
+        "flag": "🇹🇷",
+        "lang": "tr",
+        "cat": "tr",
+        "feedImage": "https://image.hurimg.com/i/hurriyet/90/620x350/6b34d4080973c581451c217f.jpg",
+        "category": "general",
+        "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b34d4080973c581451c217f.jpg"
+      },
+      {
+        "title": "Trabzonspor Başkanı Ertuğrul Doğan'dan şampiyonluk açıklaması!",
+        "summary": "Trabzonspor Kulübü Başkanı Ertuğrul Doğan, bordo-mavili takımın hedefinin her zaman zirve olduğunu belirterek, \"Şampiyonluk, bu kulübün tarihsel kimliğinin ve varoluş felsefesinin ayrılmaz bir parçasıdır.\"...Devamı için tıklayınız",
+        "link": "https://www.sabah.com.tr/spor/futbol/2026/12/30/trabzonspor-baskani-ertugrul-dogandan-sampiyonluk-aciklamasi",
+        "date": "Wed, 30 Dec 2026 12:01:56 +0300",
+        "source": "Sabah Spor",
+        "flag": "🇹🇷",
+        "lang": "tr",
+        "cat": "tr",
+        "feedImage": "https://iasbh.tmgrup.com.tr/77dba6/1200/675/0/0/2048/1151?u=https://isbh.tmgrup.com.tr/sbh/2026/12/30/trabzonspor-baskani-ertugrul-dogandan-sampiyonluk-aciklamasi-1798621236618.jpg",
+        "category": "general",
+        "image": "https://iasbh.tmgrup.com.tr/77dba6/1200/675/0/0/2048/1151?u=https://isbh.tmgrup.com.tr/sbh/2026/12/30/trabzonspor-baskani-ertugrul-dogandan-sampiyonluk-aciklamasi-1798621236618.jpg"
+      },
+      {
+        "title": "Metin Öztürk'ten disiplin kararına tepki! 'Asla kabul edilemez'",
+        "summary": "Eski Galatasaray İkinci Başkanı Metin Öztürk, disiplin kurulunun aldığı kararların vicdanları yaraladığını, geleceğe de sakıncalı bir emsal bıraktığını söyledi.",
+        "link": "https://www.hurriyet.com.tr/sporarena/metin-ozturkten-disiplin-kararina-tepki-asla-kabul-edilemez-43431657",
+        "date": "Wed, 30 Dec 2026 08:26:31 Z",
+        "source": "Hürriyet",
+        "flag": "🇹🇷",
+        "lang": "tr",
+        "cat": "tr",
+        "feedImage": "https://image.hurimg.com/i/hurriyet/90/620x350/6b34c00e4a716a5aead95518.jpg",
+        "category": "general",
+        "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b34c00e4a716a5aead95518.jpg"
+      },
+      {
+        "title": "Ölümcül tekne kazasından sonra Santos'un Diogenes'i kayıp",
+        "summary": "Santos kalecisi Diogenes Vinicius da Silva, Rio de Janeiro'nun doğusunda üç kişinin ölümüyle sonuçlanan tekne kazası sonrasında kayıp.",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego?at_medium=RSS&at_campaign=rss",
+        "date": "Wed, 30 Dec 2026 08:23:09 GMT",
         "source": "BBC Sport",
         "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
         "lang": "en",
         "cat": "en",
         "feedImage": null,
         "category": "general",
-        "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/3dd0/live/87e7dca0-03da-11f2-b462-6bbda1ac84cb.jpg"
+        "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/b28d/live/6749b9e0-0426-11f2-9be4-255d8ae9759a.jpg"
       },
       {
-        "title": "Premier Lig haberleri: Arteta Dowman'la daha fazla oynayacağını ima etti, Pochettino masadan kaçındı",
-        "summary": "Arsenal menajeri, Manchester United'lı mevkidaşı sert bir itirafta bulunurken gencin 'kendini önemli hissetmesi gerektiğini' söyledi Okumaya devam et...",
-        "link": "https://www.theguardian.com/football/2026/dec/29/premier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing",
-        "date": "Tue, 29 Dec 2026 22:44:54 GMT",
-        "source": "The Guardian",
-        "flag": "🗞️",
+        "title": "'Yeni Van Dijk' Barça ve Chelsea'deki yenilgilerden sonra gelişiyor",
+        "summary": "Xavier Mbuyamba, Barcelona ve Chelsea'deki zorlukların üstesinden geldikten sonra kariyerini LASK'ta yeniden inşa ediyor.",
+        "link": "https://www.bbc.co.uk/sport/football/articles/c5m2l0xj87yno?at_medium=RSS&at_campaign=rss",
+        "date": "Wed, 30 Dec 2026 07:43:30 GMT",
+        "source": "BBC Sport",
+        "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
         "lang": "en",
         "cat": "en",
-        "feedImage": "https://i.guim.co.uk/img/media/f81d811dbf637976eb1326750ce34b5cd504a410/925_144_1137_910/master/1137.jpg?width=140&quality=85&auto=format&fit=max&s=b4ff9912c8c265934d6cb4fbc8ff94ff",
+        "feedImage": null,
         "category": "general",
-        "image": "https://i.guim.co.uk/img/media/f81d811dbf637976eb1326750ce34b5cd504a410/925_144_1137_910/master/1137.jpg?width=140&quality=85&auto=format&fit=max&s=b4ff9912c8c265934d6cb4fbc8ff94ff"
+        "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/da95/live/1a73daa0-e8de-11f1-a3b9-79c60ec9ab33.jpg"
       },
       {
-        "title": "Marmoush gol attı ama Tottenham Brighton'ın evinde kaldı",
+        "title": "Marmoush gol attı ancak Tottenham, Brighton'a karşı evinde kaldı",
         "summary": "Omar Marmoush, menajeri Roberto De Zerbi'nin son eleştirilerine Tottenham adına gol atarak yanıt verdi, ancak bu galibiyet için yeterli değil çünkü ev sahibi takım Premier Lig'de Brighton ile 1-1 berabere kaldı.",
         "link": "https://www.bbc.co.uk/sport/football/videos/cr0jx666v1yjo?at_medium=RSS&at_campaign=rss",
         "date": "Tue, 29 Dec 2026 22:29:05 GMT",
@@ -661,160 +790,82 @@
         "image": "https://e0.365dm.com/26/12/1600x900/skysports-man-city-everton_7444074.jpg?20261229222756&amp;outputformat&#x3D;webp"
       },
       {
-        "title": "Everton ile Manchester City yenişemedi!",
-        "summary": "Premier Lig’in 18. haftasında Everton ile Manchester City arasındaki maçta kazanan çıkmadı.Devamı için tıklayınız",
-        "link": "https://www.sabah.com.tr/spor/futbol/2026/12/29/everton-ile-manchester-city-yenisemedi",
-        "date": "Wed, 30 Dec 2026 01:22:48 +0300",
-        "source": "Sabah Spor",
+        "title": "Fenerbahçe'de Dzeko ve Tadic için neden veda töreni düzenlenmedi? İşte o flaş gerçek",
+        "summary": "Fenerbahçe'de Edin Dzeko ve Dusan Tadic için veda töreni düzenlenmemesi gündeme oturdu. Konuyla ilgili flaş gerçek ortaya çıktı. İşte detaylar...Devamı için tıklayınız",
+        "link": "https://www.fotomac.com.tr/fenerbahce/2025/05/31/fenerbahcede-dzeko-ve-tadic-icin-neden-veda-toreni-duzenlenmedi-iste-o-flas-gercek",
+        "date": "Sat, 31 May 2025 13:25:40 +0300",
+        "source": "Fotomaç",
         "flag": "🇹🇷",
         "lang": "tr",
         "cat": "tr",
-        "feedImage": "https://iasbh.tmgrup.com.tr/59d2c6/1200/675/0/0/2045/1150?u=https://isbh.tmgrup.com.tr/sbh/2026/12/30/everton-ile-manchester-city-yenisemedi-1798582941613.jpg",
+        "feedImage": "https://iaftm.tmgrup.com.tr/590bc8/1200/675/0/33/559/348?u=https://iftm.tmgrup.com.tr/2025/05/31/fenerbahcede-dzeko-ve-tadic-icin-neden-veda-toreni-duzenlenmedi-iste-o-flas-gercek-1748687047041.jpg",
         "category": "general",
-        "image": "https://iasbh.tmgrup.com.tr/59d2c6/1200/675/0/0/2045/1150?u=https://isbh.tmgrup.com.tr/sbh/2026/12/30/everton-ile-manchester-city-yenisemedi-1798582941613.jpg"
+        "image": "https://iaftm.tmgrup.com.tr/590bc8/1200/675/0/33/559/348?u=https://iftm.tmgrup.com.tr/2025/05/31/fenerbahcede-dzeko-ve-tadic-icin-neden-veda-toreni-duzenlenmedi-iste-o-flas-gercek-1748687047041.jpg"
       },
       {
-        "title": "Sağlıkta yeni dönem! Hasta ve çalışan hakları için yeni düzenleme Resmi Gazete'de",
-        "summary": "Buna göre, yeni düzenlemeyle sağlık kuruluşlarında Hasta ve Çalışan Hakları İletişim Birimleri oluşturulacak. Hasta ve çalışanların talep, şikayet, teşekkür, görüş ve önerilerini iletebilmeleri için dijital başvuru sistemi de kurulacak. Yönetmelik değişikliğiyle hasta ve çalışan haklarının korunması, başvuru ve değerlendirme süreçlerinin standartlaştırılması ve sağlık kuruluşlarında iletişimin güçlendirilmesi amaçlanıyor. İlginizi Çekebilir Yeni düzenlemeyle hasta hakları ile çalışan hakları ve güvenliğine ilişkin başvuru ve çözüm süreçleri, Hasta ve Çalışan Hakları İletişim Birimleri çatısı altında birleştirilecek. Birimler, kamu, özel ve üniversite hastaneleri, ağız ve diş sağlığı merkezleri, tıp merkezleri, poliklinikler, il ambulans servisi başhekimlikleri ile ilçe sağlık ve toplum sağlığı merkezlerinde hizmet verecek. Diğer sağlık kuruluşlarına ilişkin başvurular ise ilçe sağlık müdürlükleri ve toplum sağlığı merkezlerine yapılabilecek. Bu birimler aracılığıyla hastalar talep ve beklentilerini, sağlık çalışanları ise çalışma ortamlarının iyileştirilmesi, mesleki güvenliklerinin artırılması ve haklarının korunmasına yönelik bildirimlerini iletebilecek. BAŞVURULAR 30 GÜN İÇİNDE DEĞERLENDİRİLECEK İletişim birimlerinde çözüme kavuşturulamayan başvurular, ilgili sağlık kuruluşlarında oluşturulacak Hasta ve Çalışan Hakları Komisyonlarına, diğer kuruluşlarda ise il sağlık müdürlükleri bünyesindeki Hasta ve Çalışan Hakları Kurulu'na gönderilecek. 200 ve üzeri yataklı hastaneler ile 50 ve üzeri ünitli ağız ve diş sağlığı merkezlerinde komisyon kurulması zorunlu olacak. Birden fazla başhekimliği bulunan şehir hastanelerinde ise koordinatör başhekimliğe bağlı ayrıca komisyon oluşturulacak. Komisyonlar, başvuruları etik ilkeler ve ilgili mevzuat kapsamında inceleyerek 30 gün i",
-        "link": "",
-        "date": "Tue, 29 Dec 2026 22:11:55  Z",
-        "source": "Milliyet",
+        "title": "FENERBAHÇE HABERİ | Dusan Tadic İstanbul'dan ayrıldı!",
+        "summary": "Fenerbahçe'ye veda eden Dusan Tadic, İstanbul'dan ayrıldı. İşte detaylar... | Son dakika FB spor haberleriDevamı için tıklayınız",
+        "link": "https://www.fotomac.com.tr/fenerbahce/2025/05/31/fenerbahce-haberi-dusan-tadic-istanbuldan-ayrildi",
+        "date": "Sat, 31 May 2025 13:13:16 +0300",
+        "source": "Fotomaç",
         "flag": "🇹🇷",
         "lang": "tr",
         "cat": "tr",
-        "feedImage": null,
+        "feedImage": "https://iaftm.tmgrup.com.tr/465b43/1200/675/0/0/800/450?u=https://iftm.tmgrup.com.tr/2025/05/31/fenerbahce-haberi-dusan-tadic-istanbuldan-ayrildi-1748686987451.jpeg",
         "category": "general",
-        "image": "https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?w=1200&q=85"
+        "image": "https://iaftm.tmgrup.com.tr/465b43/1200/675/0/0/800/450?u=https://iftm.tmgrup.com.tr/2025/05/31/fenerbahce-haberi-dusan-tadic-istanbuldan-ayrildi-1748686987451.jpeg"
       },
       {
-        "title": "Hull City evinde 5 golle dağıldı! Kusursuz seri sona erdi",
-        "summary": "Premier Lig'in 18. haftasında Hull City, evinde Leeds United'a 5-0 mağlup oldu.",
-        "link": "https://www.hurriyet.com.tr/sporarena/hull-city-evinde-5-golle-dagildi-kusursuz-seri-sona-erdi-43431287",
-        "date": "Tue, 29 Dec 2026 22:06:00 Z",
-        "source": "Hürriyet",
+        "title": "Fenerbahçe'ye veda eden Edin Dzeko İstanbul'dan ayrıldı",
+        "summary": "Gelecek sezon Fenerbahçe'de forma giymeyecek olan Edin Dzeko, bugün İstanbul'dan ayrıldı. İşte detaylar...Devamı için tıklayınız",
+        "link": "https://www.fotomac.com.tr/fenerbahce/2025/05/31/fenerbahceye-veda-eden-edin-dzeko-istanbuldan-ayrildi",
+        "date": "Sat, 31 May 2025 12:49:57 +0300",
+        "source": "Fotomaç",
         "flag": "🇹🇷",
         "lang": "tr",
         "cat": "tr",
-        "feedImage": "https://image.hurimg.com/i/hurriyet/90/620x350/6b342efe831842f0b00c8403.jpg",
+        "feedImage": "https://iaftm.tmgrup.com.tr/0af459/1200/675/0/0/1280/720?u=https://iftm.tmgrup.com.tr/2025/05/31/fenerbahceye-veda-eden-edin-dzeko-istanbuldan-ayrildi-1748685266895.jpeg",
         "category": "general",
-        "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b342efe831842f0b00c8403.jpg"
+        "image": "https://iaftm.tmgrup.com.tr/0af459/1200/675/0/0/1280/720?u=https://iftm.tmgrup.com.tr/2025/05/31/fenerbahceye-veda-eden-edin-dzeko-istanbuldan-ayrildi-1748685266895.jpeg"
       },
       {
-        "title": "Moylan hat-trick yaparak Cardiff'in Birmingham'da yedi gollü destanı kazandığını gördü",
-        "summary": "Sky Bet Şampiyonası gerilim filminde 10 kişilik Cardiff, St Andrew's'ta Knighthead Park'ta Birmingham'ı 4-3 mağlup ederken Jack Moylan muhteşem bir hat-trick yaptı.",
-        "link": "https://www.skysports.com/football/birmingham-city-vs-cardiff-city/report/560774",
-        "date": "Tue, 29 Dec 2026 22:00:00 GMT",
-        "source": "Sky Sports",
-        "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-        "lang": "en",
-        "cat": "en",
-        "feedImage": null,
-        "category": "general",
-        "image": "https://e0.365dm.com/26/12/1600x900/skysports-efl-championship_7443998.jpg?20261229215139&amp;outputformat&#x3D;webp"
-      },
-      {
-        "title": "Hull City evinde 5 golle yıkıldı!",
-        "summary": "Hull City, Premier Lig’in 18. haftasında Leeds United’a 5-0 mağlup oldu.Devamı için tıklayınız",
-        "link": "https://www.sabah.com.tr/spor/futbol/2026/12/29/hull-city-evinde-5-golle-yikildi",
-        "date": "Wed, 30 Dec 2026 00:52:40 +0300",
-        "source": "Sabah Spor",
+        "title": "Galatasaray'dan flaş Okan Buruk kararı! Yeni sezonda...",
+        "summary": "Galatasaray, teknik direktör Okan Buruk yönetiminde sezonu çifte kupa ile noktalarken yönetimden sürpriz bir hamle geldi. İşte sarı kırmızılı takımda başarılı çalıştırıcı ile ilgili alınan karar... | Son...Devamı için tıklayınız",
+        "link": "https://www.fotomac.com.tr/galatasaray/2025/05/31/galatasaraydan-flas-okan-buruk-karari-yeni-sezonda",
+        "date": "Sat, 31 May 2025 10:36:12 +0300",
+        "source": "Fotomaç",
         "flag": "🇹🇷",
         "lang": "tr",
         "cat": "tr",
-        "feedImage": "https://iasbh.tmgrup.com.tr/1ec312/1200/675/0/82/2048/1234?u=https://isbh.tmgrup.com.tr/sbh/2026/12/30/hull-city-evinde-5-golle-yikildi-1798581140137.jpg",
+        "feedImage": "https://iaftm.tmgrup.com.tr/dc145a/1200/675/0/0/800/449?u=https://iftm.tmgrup.com.tr/2025/05/31/galatasaraydan-flas-okan-buruk-karari-yeni-sezonda-1748676939658.jpeg",
         "category": "general",
-        "image": "https://iasbh.tmgrup.com.tr/1ec312/1200/675/0/82/2048/1234?u=https://isbh.tmgrup.com.tr/sbh/2026/12/30/hull-city-evinde-5-golle-yikildi-1798581140137.jpg"
+        "image": "https://iaftm.tmgrup.com.tr/dc145a/1200/675/0/0/800/449?u=https://iftm.tmgrup.com.tr/2025/05/31/galatasaraydan-flas-okan-buruk-karari-yeni-sezonda-1748676939658.jpeg"
       },
       {
-        "title": "Tottenham ile Brighton puanları paylaştı!",
-        "summary": "Premier Lig’in 18. haftasında Tottenham ile Brighton arasındaki maçta kazanan çıkmadı.Devamı için tıklayınız",
-        "link": "https://www.sabah.com.tr/spor/futbol/2026/12/29/tottenham-ile-brighton-puanlari-paylasti",
-        "date": "Wed, 30 Dec 2026 00:47:03 +0300",
-        "source": "Sabah Spor",
+        "title": "UEFA Türk takımlarına ne kadar para ödedi? İşte ayrıntılar...",
+        "summary": "UEFA'nın bu sezon Avrupa'da mücadele eden Türk kulüplerine dağıttığı para ödülü belli oldu. Beşiktaş, Fenerbahçe, Galatasaray ve RAMS Başakşehir'in kasasına giren rakam açıklandı. İşte detaylar...Devamı için tıklayınız",
+        "link": "https://www.fotomac.com.tr/galatasaray/2025/05/31/uefa-turk-takimlarina-ne-kadar-para-odedi-iste-ayrintilar",
+        "date": "Sat, 31 May 2025 09:24:07 +0300",
+        "source": "Fotomaç",
         "flag": "🇹🇷",
         "lang": "tr",
         "cat": "tr",
-        "feedImage": "https://iasbh.tmgrup.com.tr/1f19a0/1200/675/0/0/2048/1151?u=https://isbh.tmgrup.com.tr/sbh/2026/12/30/tottenham-ile-brighton-puanlari-paylasti-1798580810231.jpg",
+        "feedImage": "https://iaftm.tmgrup.com.tr/1a425e/1200/675/0/0/1280/720?u=https://iftm.tmgrup.com.tr/2025/05/31/uefa-turk-takimlarina-ne-kadar-para-odedi-iste-ayrintilar-1748672579256.jpg",
         "category": "general",
-        "image": "https://iasbh.tmgrup.com.tr/1f19a0/1200/675/0/0/2048/1151?u=https://isbh.tmgrup.com.tr/sbh/2026/12/30/tottenham-ile-brighton-puanlari-paylasti-1798580810231.jpg"
+        "image": "https://iaftm.tmgrup.com.tr/1a425e/1200/675/0/0/1280/720?u=https://iftm.tmgrup.com.tr/2025/05/31/uefa-turk-takimlarina-ne-kadar-para-odedi-iste-ayrintilar-1748672579256.jpg"
       },
       {
-        "title": "Millwall gerilimde Portsmouth'u yenmek için karşılık verdi",
-        "summary": "The Den'deki heyecan verici Şampiyonluk mücadelesinde Millwall, Portsmouth'u 4-2 mağlup ederken Tairyk Arconte'nin son iki golü dramatik bir geri dönüşü tamamladı.",
-        "link": "https://www.skysports.com/football/millwall-vs-portsmouth/report/560779",
-        "date": "Tue, 29 Dec 2026 21:45:00 GMT",
-        "source": "Sky Sports",
-        "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-        "lang": "en",
-        "cat": "en",
-        "feedImage": null,
-        "category": "general",
-        "image": "https://e0.365dm.com/26/12/1600x900/skysports-efl-millwall-portsmouth_7443978.jpg?20261229214618&amp;outputformat&#x3D;webp"
-      },
-      {
-        "title": "Norwich Charlton'ı geçti",
-        "summary": "Anthony Musaba'nın zengin form damarı, ilk yarıdaki golü Norwich'i Carrow Road'da Charlton'a karşı zorlu bir 1-0 galibiyete yönlendirirken devam etti.",
-        "link": "https://www.skysports.com/football/norwich-city-vs-charlton-athletic/report/560780",
-        "date": "Tue, 29 Dec 2026 21:45:00 GMT",
-        "source": "Sky Sports",
-        "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-        "lang": "en",
-        "cat": "en",
-        "feedImage": null,
-        "category": "general",
-        "image": "https://e0.365dm.com/26/12/1600x900/skysports-efl-championship_7443971.jpg?20261229214244&amp;outputformat&#x3D;webp"
-      },
-      {
-        "title": "Kostoulas, Marmoush'un hızlı başlangıcından sonra Tottenham'da Brighton adına puan kazandı",
-        "summary": "Roberto De Zerbi yönetimindeki tüm ilerlemelerine rağmen Tottenham'da hala bir şeyler eksik. Geçen sezonun sonunda gelene kadar lanetli görünen bir stadyumda artık yedi maç yenilmedi ve Spurs hâlâ ilk altının çok yakınında bulunuyor. Ancak Omar Marmoush'un kurtarıcı vuruşu sayesinde eski işverenlerine karşı erken bir liderlik elde ettikten sonra, Brighton'ın heyecan verici genç oyuncusu Charalampos Kostoulas'ın tüm müsabakalarda sezonun 10. golünü atarak geride kaldılar ve ardından ikinci yarıda zafere ulaşmak için birçok şansı yakalayamadılar. Okumaya devam edin...",
-        "link": "https://www.theguardian.com/football/2026/dec/29/tottenham-brighton-premier-league-match-report",
-        "date": "Tue, 29 Dec 2026 21:42:01 GMT",
-        "source": "The Guardian",
-        "flag": "🗞️",
-        "lang": "en",
-        "cat": "en",
-        "feedImage": "https://i.guim.co.uk/img/media/48dcb460303b436dd56b50ef88104d75ab0a02af/1150_205_1874_1499/master/1874.jpg?width=140&quality=85&auto=format&fit=max&s=277d037be446dd381458977154b46aeb",
-        "category": "general",
-        "image": "https://i.guim.co.uk/img/media/48dcb460303b436dd56b50ef88104d75ab0a02af/1150_205_1874_1499/master/1874.jpg?width=140&quality=85&auto=format&fit=max&s=277d037be446dd381458977154b46aeb"
-      },
-      {
-        "title": "Sarunas Jasikevicius: Hayatta kaldığımız ve kazandığımız için mutluyum!",
-        "summary": "Fenerbahçe Tarfin Başantrenörü Sarunas Jasikevicius, Panathinaikos maçından sonra konuştu.Devamı için tıklayınız",
-        "link": "https://www.sabah.com.tr/spor/basketbol/2026/12/29/sarunas-jasikevicius-hayatta-kaldigimiz-ve-kazandigimiz-icin-mutluyum",
-        "date": "Tue, 29 Dec 2026 23:57:29 +0300",
-        "source": "Sabah Spor",
+        "title": "FENERBAHÇE HABERİ | Mourinho'nun ekibinde yaprak dökümü! 4 isim...",
+        "summary": "Jose Mourinho, gelecek sezonda Salvatore Foti, Stefano Raptetti, Luca Fatiga ve Giovanni Cerra ile yollarını ayıracak. Jose, 4 yeni isimle Fenerbahçe macerasına devam edecekDevamı için tıklayınız",
+        "link": "https://www.fotomac.com.tr/fenerbahce/2025/05/31/fenerbahce-haberi-mourinhonun-ekibinde-yaprak-dokumu-4-isim",
+        "date": "Sat, 31 May 2025 06:51:18 +0300",
+        "source": "Fotomaç",
         "flag": "🇹🇷",
         "lang": "tr",
         "cat": "tr",
-        "feedImage": "https://iasbh.tmgrup.com.tr/694ab8/1200/675/0/0/2048/1151?u=https://isbh.tmgrup.com.tr/sbh/2026/12/29/sarunas-jasikevicius-hayatta-kaldigimiz-ve-kazandigimiz-icin-mutluyum-1798577830536.jpg",
+        "feedImage": "https://iaftm.tmgrup.com.tr/7b15ca/1200/675/0/41/800/491?u=https://iftm.tmgrup.com.tr/2025/05/30/yardimcilari-degisiyor-1748629025688.jpeg",
         "category": "general",
-        "image": "https://iasbh.tmgrup.com.tr/694ab8/1200/675/0/0/2048/1151?u=https://isbh.tmgrup.com.tr/sbh/2026/12/29/sarunas-jasikevicius-hayatta-kaldigimiz-ve-kazandigimiz-icin-mutluyum-1798577830536.jpg"
-      },
-      {
-        "title": "Fenerbahçe Tarfin, Panathinaikos’u mağlup etti!",
-        "summary": "EuroLeague’in 20. haftasında Fenerbahçe Tarfin, Panathinaikos karşısında 76-72 galip geldi.Devamı için tıklayınız",
-        "link": "https://www.sabah.com.tr/spor/basketbol/2026/12/29/fenerbahce-tarfin-panathinaikosu-maglup-etti",
-        "date": "Tue, 29 Dec 2026 23:32:35 +0300",
-        "source": "Sabah Spor",
-        "flag": "🇹🇷",
-        "lang": "tr",
-        "cat": "tr",
-        "feedImage": "https://iasbh.tmgrup.com.tr/71d994/1200/675/0/0/2048/1151?u=https://isbh.tmgrup.com.tr/sbh/2026/12/29/fenerbahce-tarfin-panathinaikosu-maglup-etti-1798576267579.jpg",
-        "category": "general",
-        "image": "https://iasbh.tmgrup.com.tr/71d994/1200/675/0/0/2048/1151?u=https://isbh.tmgrup.com.tr/sbh/2026/12/29/fenerbahce-tarfin-panathinaikosu-maglup-etti-1798576267579.jpg"
-      },
-      {
-        "title": "Fenerbahçe'de Oosterwolde ayrılığı yakın! Roma devreye girdi",
-        "summary": "Roma, Jayden Oosterwolde için harekete geçti. İtalyan ekibi Fenerbahçe ile yeni temaslara başladı.",
-        "link": "https://www.hurriyet.com.tr/sporarena/fenerbahcede-oosterwolde-ayriligi-yakin-roma-devreye-girdi-43431189",
-        "date": "Tue, 29 Dec 2026 19:07:03 Z",
-        "source": "Hürriyet",
-        "flag": "🇹🇷",
-        "lang": "tr",
-        "cat": "tr",
-        "feedImage": "https://image.hurimg.com/i/hurriyet/90/620x350/6b3404b0831842f0b00c8393.jpg",
-        "category": "general",
-        "image": "https://image.hurimg.com/i/hurriyet/90/620x350/6b3404b0831842f0b00c8393.jpg"
+        "image": "https://iaftm.tmgrup.com.tr/7b15ca/1200/675/0/41/800/491?u=https://iftm.tmgrup.com.tr/2025/05/30/yardimcilari-degisiyor-1748629025688.jpeg"
       }
     ]
   },
@@ -9702,22 +9753,10 @@
         "league": "CL",
         "leagueName": "Şampiyonlar Ligi",
         "leagueFlag": "🏆",
-        "homeForm": [
-          "D",
-          "W",
-          "W",
-          "D",
-          "L"
-        ],
-        "awayForm": [
-          "W",
-          "W",
-          "W",
-          "W",
-          "W"
-        ],
-        "homeGoalAvg": "1.6",
-        "awayGoalAvg": "2.8",
+        "homeForm": null,
+        "awayForm": null,
+        "homeGoalAvg": null,
+        "awayGoalAvg": null,
         "headToHead": null,
         "analysis": {
           "winProbability": {
@@ -9769,22 +9808,10 @@
         "league": "CL",
         "leagueName": "Şampiyonlar Ligi",
         "leagueFlag": "🏆",
-        "homeForm": [
-          "L",
-          "L",
-          "L",
-          "L",
-          "W"
-        ],
-        "awayForm": [
-          "D",
-          "D",
-          "W",
-          "L",
-          "D"
-        ],
-        "homeGoalAvg": "1.4",
-        "awayGoalAvg": "1.0",
+        "homeForm": null,
+        "awayForm": null,
+        "homeGoalAvg": null,
+        "awayGoalAvg": null,
         "headToHead": null,
         "analysis": {
           "winProbability": {
@@ -9836,22 +9863,10 @@
         "league": "CL",
         "leagueName": "Şampiyonlar Ligi",
         "leagueFlag": "🏆",
-        "homeForm": [
-          "W",
-          "W",
-          "L",
-          "W",
-          "L"
-        ],
-        "awayForm": [
-          "D",
-          "W",
-          "W",
-          "D",
-          "L"
-        ],
-        "homeGoalAvg": "2.4",
-        "awayGoalAvg": "1.6",
+        "homeForm": null,
+        "awayForm": null,
+        "homeGoalAvg": null,
+        "awayGoalAvg": null,
         "headToHead": null,
         "analysis": {
           "winProbability": {
@@ -9903,28 +9918,11 @@
         "league": "CL",
         "leagueName": "Şampiyonlar Ligi",
         "leagueFlag": "🏆",
-        "homeForm": [
-          "L",
-          "W",
-          "W",
-          "D",
-          "W"
-        ],
-        "awayForm": [
-          "W",
-          "W",
-          "W",
-          "W",
-          "W"
-        ],
-        "homeGoalAvg": "2.2",
-        "awayGoalAvg": "3.4",
-        "headToHead": {
-          "homeWins": 0,
-          "draws": 0,
-          "awayWins": 0,
-          "total": 4
-        },
+        "homeForm": null,
+        "awayForm": null,
+        "homeGoalAvg": null,
+        "awayGoalAvg": null,
+        "headToHead": null,
         "analysis": {
           "winProbability": {
             "home": 33,
@@ -9975,22 +9973,10 @@
         "league": "CL",
         "leagueName": "Şampiyonlar Ligi",
         "leagueFlag": "🏆",
-        "homeForm": [
-          "D",
-          "W",
-          "D",
-          "L",
-          "W"
-        ],
-        "awayForm": [
-          "W",
-          "D",
-          "W",
-          "W",
-          "D"
-        ],
-        "homeGoalAvg": "1.2",
-        "awayGoalAvg": "1.8",
+        "homeForm": null,
+        "awayForm": null,
+        "homeGoalAvg": null,
+        "awayGoalAvg": null,
         "headToHead": null,
         "analysis": {
           "winProbability": {
@@ -10042,11 +10028,46 @@
         "league": "CL",
         "leagueName": "Şampiyonlar Ligi",
         "leagueFlag": "🏆",
-        "homeForm": null,
-        "awayForm": null,
-        "homeGoalAvg": null,
-        "awayGoalAvg": null,
-        "headToHead": null
+        "homeForm": [
+          "L",
+          "D",
+          "D",
+          "W",
+          "L"
+        ],
+        "awayForm": [
+          "D",
+          "W",
+          "W",
+          "L",
+          "D"
+        ],
+        "homeGoalAvg": "1.6",
+        "awayGoalAvg": "2.2",
+        "headToHead": null,
+        "analysis": {
+          "winProbability": {
+            "home": 35,
+            "draw": 21,
+            "away": 44
+          },
+          "favorite": "away",
+          "text": "Arsenal, deplasmanda olmasına rağmen %44 ile bir adım önde. Arsenal gol ortalaması yüksek (2.2) ancak savunmada zorlanıyor.",
+          "homeForm": [
+            "L",
+            "D",
+            "D",
+            "W",
+            "L"
+          ],
+          "awayForm": [
+            "D",
+            "W",
+            "W",
+            "L",
+            "D"
+          ]
+        }
       },
       {
         "id": 575300,
@@ -10074,28 +10095,11 @@
         "league": "CL",
         "leagueName": "Şampiyonlar Ligi",
         "leagueFlag": "🏆",
-        "homeForm": [
-          "W",
-          "L",
-          "L",
-          "D",
-          "W"
-        ],
-        "awayForm": [
-          "W",
-          "L",
-          "L",
-          "W",
-          "D"
-        ],
-        "homeGoalAvg": "1.8",
-        "awayGoalAvg": "1.4",
-        "headToHead": {
-          "homeWins": 0,
-          "draws": 3,
-          "awayWins": 0,
-          "total": 10
-        },
+        "homeForm": null,
+        "awayForm": null,
+        "homeGoalAvg": null,
+        "awayGoalAvg": null,
+        "headToHead": null,
         "analysis": {
           "winProbability": {
             "home": 46,
@@ -10146,22 +10150,10 @@
         "league": "CL",
         "leagueName": "Şampiyonlar Ligi",
         "leagueFlag": "🏆",
-        "homeForm": [
-          "W",
-          "L",
-          "W",
-          "L",
-          "D"
-        ],
-        "awayForm": [
-          "W",
-          "W",
-          "D",
-          "W",
-          "W"
-        ],
-        "homeGoalAvg": "2.2",
-        "awayGoalAvg": "2.4",
+        "homeForm": null,
+        "awayForm": null,
+        "homeGoalAvg": null,
+        "awayGoalAvg": null,
         "headToHead": null,
         "analysis": {
           "winProbability": {
@@ -10213,28 +10205,11 @@
         "league": "CL",
         "leagueName": "Şampiyonlar Ligi",
         "leagueFlag": "🏆",
-        "homeForm": [
-          "W",
-          "L",
-          "D",
-          "L",
-          "D"
-        ],
-        "awayForm": [
-          "W",
-          "L",
-          "L",
-          "L",
-          "W"
-        ],
-        "homeGoalAvg": "1.4",
-        "awayGoalAvg": "1.2",
-        "headToHead": {
-          "homeWins": 0,
-          "draws": 0,
-          "awayWins": 0,
-          "total": 2
-        },
+        "homeForm": null,
+        "awayForm": null,
+        "homeGoalAvg": null,
+        "awayGoalAvg": null,
+        "headToHead": null,
         "analysis": {
           "winProbability": {
             "home": 38,
